@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 13:56",
+ "generated_at": "2026-12-11 23:21",
  "health": {
   "GoLive": {
    "ok": true,
@@ -16,10 +16,8 @@
    "count": 18
   },
   "Ticket2U": {
-   "ok": false,
-   "error": "HTTP 403",
-   "stale": true,
-   "count": 15
+   "ok": true,
+   "count": 13
   },
   "NOL World": {
    "ok": true,
@@ -33,7 +31,7 @@
   },
   "Google News": {
    "ok": true,
-   "count": 103,
+   "count": 109,
    "error": null
   },
   "东方日报 娱乐": {
@@ -108,6 +106,25 @@
  ],
  "watch_artists": [],
  "news_checks": {
+  "TXT": {
+   "checked": "2026-12-11",
+   "country": "MY",
+   "deep": false,
+   "soldout_news": null,
+   "opened_news": null,
+   "count": 1,
+   "top": [
+    {
+     "title": "TXT第5度世界巡演 明年3月来马开唱 - 光华日报",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbEoxeVlDRWdidUY5Z0ZaZWZxMlBxTWpQdDYyVFVLdmlxSERtbHFrZy11U3V2NU56NklTRGZoQmZQRjJ5enRhMUhDaU9NQnFGNllZaTFPYWg3aUpjS0RKMHBoWW14ZlFtYUUzQXdMdGVvLWM3OWg0ZlBSTk1CTlc4WWZ1WDdUWVhwOWdJZ2kzZnFlZTZrcjlNWVRKSVpMZllzTE1jdzd2dUVfb0kyUElmSk9RclpLRkt0ZzE2dFZyRjBIMkZzdER6NzBSVVhBMnVNZ1UzMVhiUjloWmdsalpMcDB2M0p0RktqWlIzRFRnblR1VGc?oc=5",
+     "time": "2026-12-08"
+    }
+   ],
+   "platforms": [],
+   "sale_times": [],
+   "added": false,
+   "added_news": null
+  },
   "Higher Brothers": {
    "checked": "2026-12-11",
    "country": "MY",
@@ -195,25 +212,6 @@
      "title": "Thai teen rocker Nene Royal wins over audience at Avenged Sevenfold’s Singapore concert - The Straits Times",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV2QzdXNRbTgzRUpkOUl1Tl9LM043MUEyeFRuNld0SVpXNW11SXlZaHZoN0VpS2RjRS1GWC15YzI0RGtTT1l5bkpYTGhqWnE3ekotMEpublZKRDhtZmxYdGZaWDM3ajh4Z2RmT3c0cGZBNERaYXhBbUF4T2ZtaDFCdmNzeTJ6bndraHhQd1FGZ1FRRDhKY3ZoVnM2RnFibVlTaDJEVmpFQUM3QkdUZHVlRXh6UVRtdmxBaG1Bd1RZemdEVTlhMXoxc1lnTWdJTWYyTkh3X3pJZ2pjT1U?oc=5",
      "time": "2026-10-13"
-    }
-   ],
-   "platforms": [],
-   "sale_times": [],
-   "added": false,
-   "added_news": null
-  },
-  "TXT": {
-   "checked": "2026-12-11",
-   "country": "MY",
-   "deep": false,
-   "soldout_news": null,
-   "opened_news": null,
-   "count": 1,
-   "top": [
-    {
-     "title": "TXT第5度世界巡演 明年3月来马开唱 - 光华日报",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbEoxeVlDRWdidUY5Z0ZaZWZxMlBxTWpQdDYyVFVLdmlxSERtbHFrZy11U3V2NU56NklTRGZoQmZQRjJ5enRhMUhDaU9NQnFGNllZaTFPYWg3aUpjS0RKMHBoWW14ZlFtYUUzQXdMdGVvLWM3OWg0ZlBSTk1CTlc4WWZ1WDdUWVhwOWdJZ2kzZnFlZTZrcjlNWVRKSVpMZllzTE1jdzd2dUVfb0kyUElmSk9RclpLRkt0ZzE2dFZyRjBIMkZzdER6NzBSVVhBMnVNZ1UzMVhiUjloWmdsalpMcDB2M0p0RktqWlIzRFRnblR1VGc?oc=5",
-     "time": "2026-12-08"
     }
    ],
    "platforms": [],
@@ -1111,7 +1109,7 @@
    "added_news": null
   },
   "TOMORROW X TOGETHER": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1140,7 +1138,7 @@
    "added_news": null
   },
   "Westlife": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": {
@@ -1177,7 +1175,7 @@
    "added_news": null
   },
   "EXO": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1186,7 +1184,7 @@
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpRW1NcWpuNno1cnhna2VhWEdNclVHbEM5VHJmNWVocnQ0VlN1bEp0T2dnODljdVg0bTR4M0l4Skh0WUxfRjlRZ255dDcyTFNXc1BXdUQtSzVxY0hMUnpqQW43Zk83Z0FWT1M5Uk1GN0xkSnprWVFMV1diWQ?oc=5",
     "time": "2025-03-18"
    },
-   "count": 40,
+   "count": 39,
    "top": [
     {
      "title": "EXO’s Kai and Sehun to bring Silent City fancon tour to Kuala Lumpur - Malay Mail",
@@ -1210,7 +1208,7 @@
    "added_news": null
   },
   "Blue": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1239,12 +1237,12 @@
    "added_news": null
   },
   "Jay Chou": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 23,
+   "count": 22,
    "top": [
     {
      "title": "vivo X500 Pro Max Lands In Malaysia With A 200MP Zoom And Jay Chou Tickets Up For Grabs - TRP | The Rakyat Post",
@@ -1268,7 +1266,7 @@
    "added_news": null
   },
   "BOYNEXTDOOR": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1301,7 +1299,7 @@
    "added_news": null
   },
   "Steve Gadd": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1320,7 +1318,7 @@
    "added_news": null
   },
   "One Love": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1333,7 +1331,7 @@
    "added_news": null
   },
   "Young K": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1362,7 +1360,7 @@
    "added_news": null
   },
   "颜人中": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1375,13 +1373,13 @@
      "time": "2026-10-23"
     },
     {
-     "title": "颜人中1月2日开唱 邀大马歌迷共创MOMENTⁿ - Newswav",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOd3JfOHE3S25IQWFPSlhyMUliNkRpLVF0YTJJalNYcGx3cHlLa0Vnc2VoRjhXQlJjN1U4c1pxcDBMTWh0MmxUZ1M0M1BCeDdwVnRRQnlpdk1wQ2xYT0tSd2xhQlBFeTU5NXBTRlNabnE2cmpiZmNfdUxjVUdVNUg4QmlZQ2ltY1Z5SUpzUnNFUzEzekEzN2xVWTl2ZHg4YU9xMmM0V2VPcHA0anl5blQ5eWZqVGJmSUIyVW5UQjhMS19zc2VIY2pKM21xTU0xQ2pkeTAzZU5VNE5JT3o2d2hKTjh0em5LalN4OTN5NzYxR29fSk1WclZ4NnZqelVGcXpFVWdFN2xwR0xTZFhMTDRaSzBKMA?oc=5",
+     "title": "暌违两年再会大马颜人中《Moment》巡演明年1月唱进吉隆坡| 娱乐 | 東方網馬來西亞東方日報 - 马来西亚东方日报",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qLTVBZ3IyMlE4dlMycTRXV1NGNWl1VUJYRkQ5ZjNZNzUyREpIakRMZ2FsQXZLOWk3bnVGNnhvSHFETGJhNThyWG14Vm1iQlFrREhxNHVHYmJCVl8taEdOTnRWUFRSR1NHOU96ZUJyb0dwS0dIb09KMA?oc=5",
      "time": "2026-10-22"
     },
     {
-     "title": "暌违两年再会大马颜人中《Moment》巡演明年1月唱进吉隆坡| 娱乐 | 東方網馬來西亞東方日報 - 马来西亚东方日报",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qLTVBZ3IyMlE4dlMycTRXV1NGNWl1VUJYRkQ5ZjNZNzUyREpIakRMZ2FsQXZLOWk3bnVGNnhvSHFETGJhNThyWG14Vm1iQlFrREhxNHVHYmJCVl8taEdOTnRWUFRSR1NHOU96ZUJyb0dwS0dIb09KMA?oc=5",
+     "title": "颜人中1月2日开唱 邀大马歌迷共创MOMENTⁿ - Newswav",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOd3JfOHE3S25IQWFPSlhyMUliNkRpLVF0YTJJalNYcGx3cHlLa0Vnc2VoRjhXQlJjN1U4c1pxcDBMTWh0MmxUZ1M0M1BCeDdwVnRRQnlpdk1wQ2xYT0tSd2xhQlBFeTU5NXBTRlNabnE2cmpiZmNfdUxjVUdVNUg4QmlZQ2ltY1Z5SUpzUnNFUzEzekEzN2xVWTl2ZHg4YU9xMmM0V2VPcHA0anl5blQ5eWZqVGJmSUIyVW5UQjhMS19zc2VIY2pKM21xTU0xQ2pkeTAzZU5VNE5JT3o2d2hKTjh0em5LalN4OTN5NzYxR29fSk1WclZ4NnZqelVGcXpFVWdFN2xwR0xTZFhMTDRaSzBKMA?oc=5",
      "time": "2026-10-22"
     }
    ],
@@ -1391,7 +1389,7 @@
    "added_news": null
   },
   "DIOR 大穎": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": {
@@ -1432,7 +1430,7 @@
    }
   },
   "en王翊恩": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -1444,21 +1442,8 @@
    "added": false,
    "added_news": null
   },
-  "STARLIGHT": {
-   "checked": "2026-12-10",
-   "country": "MY",
-   "deep": false,
-   "soldout_news": null,
-   "opened_news": null,
-   "count": 0,
-   "top": [],
-   "platforms": [],
-   "sale_times": [],
-   "added": false,
-   "added_news": null
-  },
   "ULTRAMAN": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1482,7 +1467,7 @@
    "added_news": null
   },
   "A-Lin": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": {
@@ -1503,14 +1488,14 @@
      "time": "2026-12-07"
     },
     {
+     "title": "MY FM 演唱会大牌- 【 A-Lin《歌迹Journey》世界巡回演唱会⻢来⻄亚站】 &【《KAMPUNG GIRL 普通人》世界巡回演唱会— 吉隆坡站】 - my.com.my",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjh4WTd0YV9FeWFBaFhPaF92MElCNXdJTGRqUFpuV3NsckRXanhfakk2MG1tQmF1c09xZGpFZ3FuYk5iVDh3Y2lKVWFBLTEtQmlvLUtCTklvWURTeXhXMUNYQkNsV0VZdlYtR01GMDZ2OURUdU5lbVVzV080eTR2YndhMmQ0OTg0NWJYU3VLaGpyZXFzSW9uVWNsdllYaVVoNE9uaFM5aTR4NGxCeHVfOEF5OA?oc=5",
+     "time": "2026-12-01"
+    },
+    {
      "title": "A-Lin妈妈成功当选！ 亲姊晒现场开票画面报喜 - 马来西亚东方日报",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mV3FCSGZKR056M3E4S2NmdTdUQmw2RENnV0JnN09HWTNNdkVhQkNMazF5U0tPajFZRjJRQjZDUU5MdUpxRnNEd3h1RjVsZVRia2ZDLWl6b0p3QlpvMkc0d1V2Qmp3VkVyU1VFdjYyZXRkOUU5TnZBcQ?oc=5",
      "time": "2026-11-29"
-    },
-    {
-     "title": "A-Lin《歌迹 Journey》大马站两场售罄 10月30日追加释出视线遮挡区及少量门票 - 马来西亚东方日报",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoS28zTGFxVmYzTzBucDBuU05ybUMtdko2eTZoMnFjSHUzT2pkbXJXT3U1Zl9MLUJzclpyMlZzMHdaQlJUWS1kTGk2cThLVVVfUWl4dGNiZnJudml1ZEJfcU5kR2kwQW1GWFZvbHc4Q1VLQmh0NDJxYQ?oc=5",
-     "time": "2026-10-27"
     }
    ],
    "platforms": [],
@@ -1523,7 +1508,7 @@
    }
   },
   "经济好Easy": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1536,7 +1521,7 @@
    "added_news": null
   },
   "巫启贤": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -1549,7 +1534,7 @@
    "added_news": null
   },
   "那些年的歌4 演唱會 Songs": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -1562,7 +1547,7 @@
    "added_news": null
   },
   "SENGAT SELATAN\" SPIDER": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1575,7 +1560,7 @@
    "added_news": null
   },
   "JessC \"My Style\"     in Kuching 钟洁希": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1588,7 +1573,7 @@
    "added_news": null
   },
   "演唱会 Songs That Keep Us Together": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1601,7 +1586,7 @@
    "added_news": null
   },
   "TREVOR 郭家瑋": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1614,7 +1599,7 @@
    "added_news": null
   },
   "世上只有妈妈好 演唱会 A": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -1627,7 +1612,7 @@
    "added_news": null
   },
   "巫启贤 “ALL   BEST” 40周年金曲世界巡回演唱会 Eric Moo": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1954,96 +1939,6 @@
   }
  ],
  "events": [
-  {
-   "id": "t2u-52759",
-   "source": "Ticket2U",
-   "name": "STARLIGHT - Candlelight Dinner with Instrumental Concert",
-   "artist": null,
-   "type": "Concert",
-   "venue": "Starvalley Lakeside",
-   "city": "Selangor",
-   "dates": [
-    "2026-12-11 18:00"
-   ],
-   "sales": [],
-   "tiers": [],
-   "price_from": "RM 168.00",
-   "limit": null,
-   "sold_out": false,
-   "url": "https://www.ticket2u.com.my/event/52759/starlight-candlelight-dinner-with-instrumental-concert",
-   "country": "MY",
-   "first_seen": "2026-10-24 12:46",
-   "seat_maps": [],
-   "updates": {
-    "prices": "2026-12-08 19:00"
-   },
-   "artist_name": "STARLIGHT",
-   "fans": 0,
-   "region": "欧美",
-   "poster_img": "avatars/p-t2u-52759.jpg",
-   "avatar": "avatars/p-t2u-52759.jpg",
-   "avatar_kind": "poster",
-   "poster_portrait": false,
-   "platforms": [
-    {
-     "source": "Ticket2U",
-     "url": "https://www.ticket2u.com.my/event/52759/starlight-candlelight-dinner-with-instrumental-concert",
-     "id": "t2u-52759",
-     "sold_out": false,
-     "price_from": "RM 168.00"
-    }
-   ],
-   "hidden": null,
-   "news_added": null,
-   "added_status": null,
-   "sale_state": "ON_SALE",
-   "sale_evidence": []
-  },
-  {
-   "id": "t2u-53053",
-   "source": "Ticket2U",
-   "name": "THE SAMBAR SYNDICATE CERTIFIED SOUTH INDIAN NIGHT",
-   "artist": null,
-   "type": "Concert",
-   "venue": "Vox Live Kuala Lumpur",
-   "city": "WP Kuala Lumpur",
-   "dates": [
-    "2026-12-11 20:00"
-   ],
-   "sales": [],
-   "tiers": [],
-   "price_from": "RM 59.00",
-   "limit": null,
-   "sold_out": false,
-   "url": "https://www.ticket2u.com.my/event/53053/the-sambar-syndicate-certified-south-indian-night",
-   "country": "MY",
-   "first_seen": "2026-11-19 15:40",
-   "seat_maps": [],
-   "updates": {
-    "prices": "2026-12-03 05:42"
-   },
-   "artist_name": "SAMBAR SYNDICATE CERTIFIED SOUTH INDIAN NIGHT",
-   "fans": 0,
-   "region": "其他",
-   "poster_img": "avatars/p-t2u-53053.jpg",
-   "avatar": "avatars/p-t2u-53053.jpg",
-   "avatar_kind": "poster",
-   "poster_portrait": false,
-   "platforms": [
-    {
-     "source": "Ticket2U",
-     "url": "https://www.ticket2u.com.my/event/53053/the-sambar-syndicate-certified-south-indian-night",
-     "id": "t2u-53053",
-     "sold_out": false,
-     "price_from": "RM 59.00"
-    }
-   ],
-   "hidden": "歌手类别：其他（只看K-pop、华语、欧美，其他要 100 万粉丝以上）",
-   "news_added": null,
-   "added_status": null,
-   "sale_state": "ON_SALE",
-   "sale_evidence": []
-  },
   {
    "id": "fantopia-3q3sm8je",
    "country": "MY",
@@ -2425,8 +2320,43 @@
    "dates": [
     "2026-12-13 15:00"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2026-12-14 00:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/52736/christmas-in-penang"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "Child 12 and below",
+     "price": "RM 45.00",
+     "desc": "",
+     "sold_out": false
+    },
+    {
+     "name": "Adult",
+     "price": "RM 60.00",
+     "desc": "",
+     "sold_out": false
+    },
+    {
+     "name": "Balcony",
+     "price": "RM 75.00",
+     "desc": "",
+     "sold_out": false
+    },
+    {
+     "name": "4 adults discount package",
+     "price": "RM 220.00",
+     "desc": "",
+     "sold_out": false
+    }
+   ],
    "price_from": "RM 45.00",
    "limit": null,
    "sold_out": false,
@@ -2435,7 +2365,7 @@
    "first_seen": "2026-11-13 04:00",
    "seat_maps": [],
    "updates": {
-    "prices": "2026-12-08 19:00"
+    "prices": "2026-12-11 23:21"
    },
    "artist_name": "Christmas in",
    "fans": 0,
@@ -2524,6 +2454,70 @@
    ]
   },
   {
+   "id": "nol-26017620",
+   "country": "KR",
+   "source": "NOL World",
+   "name": "RAP HOUSE VOL.57",
+   "artist": null,
+   "type": "Rap/hiphop",
+   "venue": "Hongdae Flex Lounge",
+   "city": "Seoul",
+   "dates": [
+    "2026-12-18"
+   ],
+   "sales": [
+    {
+     "name": "开票",
+     "start": "2026-12-11 17:00",
+     "end": null,
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://world.nol.com/en/ticket/places/25000510/products/26017620"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "STANDING",
+     "price": "₩38,000"
+    }
+   ],
+   "limit": null,
+   "sold_out": false,
+   "url": "https://world.nol.com/en/ticket/places/25000510/products/26017620",
+   "first_seen": "2026-12-10 22:34",
+   "seat_maps": [],
+   "artist_name": "RAP HOUSE VOL.57",
+   "fans": 0,
+   "region": "K-pop",
+   "poster_img": "avatars/p-nol-26017620.jpg",
+   "avatar": "avatars/p-nol-26017620.jpg",
+   "avatar_kind": "poster",
+   "poster_portrait": true,
+   "platforms": [
+    {
+     "source": "NOL World",
+     "url": "https://world.nol.com/en/ticket/places/25000510/products/26017620",
+     "id": "nol-26017620",
+     "sold_out": false,
+     "price_from": null
+    }
+   ],
+   "hidden": null,
+   "news_added": null,
+   "added_status": null,
+   "opened_at": "2026-12-11 17:00",
+   "opened_approx": false,
+   "sale_state": "ON_SALE",
+   "sale_evidence": [
+    {
+     "src": "NOL World 售票轮次",
+     "text": "开票",
+     "time": "2026-12-11 17:00"
+    }
+   ]
+  },
+  {
    "id": "t2u-52940",
    "source": "Ticket2U",
    "name": "Gift A Seat: An Enchanted Christmas",
@@ -2534,8 +2528,25 @@
    "dates": [
     "2026-12-18 00:00"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2026-12-18 00:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/52940/gift-a-seat-an-enchanted-christmas"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "Gift A Seat",
+     "price": "RM 85.00",
+     "desc": "✓ Gives one CAT C seat \n✓ For a child (or their chaperone) supported by Breakthrough Network Centre\n✓ This is a gift, not your ticket\n✓ No e-ticket or QR code is issued to you\n✓ Gift 11+ seats and be thanked by name on screen (optional)\n✓ Only 50 seats available · Non-refundable",
+     "sold_out": false
+    }
+   ],
    "price_from": "RM 85.00",
    "limit": null,
    "sold_out": false,
@@ -2544,7 +2555,7 @@
    "first_seen": "2026-11-06 04:01",
    "seat_maps": [],
    "updates": {
-    "prices": "2026-12-08 19:00"
+    "prices": "2026-12-11 23:21"
    },
    "artist_name": "Gift A Seat",
    "fans": 0,
@@ -2579,8 +2590,43 @@
    "dates": [
     "2026-12-18 19:30"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2026-12-18 22:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/50852/an-enchanted-christmas-a-fundraising-musical"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "VIP",
+     "price": "RM 214.20",
+     "desc": "✓   Front-Row Seating, Closest to the Stage\n✓   Limited-Edition Event Tote Bag\n✓   Commemorative Concert Ticket\n✓   All complimentary merchandise to be collected on the night.\n✓   Free seating within zone, first-come, first-served\n✓   Student OR Under 18: 10% off, proof required at check-in",
+     "sold_out": true
+    },
+    {
+     "name": "CAT A",
+     "price": "RM 169.20",
+     "desc": "✓   Front-Centre Seating, Best view after VIP\n✓   Free seating within zone, first-come, first-served\n✓   Student OR Under 18: 10% off, proof required at check-in\n\n\n",
+     "sold_out": false
+    },
+    {
+     "name": "CAT B",
+     "price": "RM 124.20",
+     "desc": "✓   Middle-Section, Full View of the Stage\n✓   Free seating within zone, first-come, first-served\n✓   Student OR Under 18: 10% off, proof required at check-in",
+     "sold_out": false
+    },
+    {
+     "name": "CAT C",
+     "price": "RM 88.20",
+     "desc": "✓   Rear-Section Seating\n✓   Best Value for Families\n✓   Free seating within zone, first-come, first-served\n✓   Student OR Under 18: 10% off, proof required at check-in",
+     "sold_out": false
+    }
+   ],
    "price_from": "RM 98.00",
    "limit": null,
    "sold_out": false,
@@ -2589,7 +2635,7 @@
    "first_seen": "2026-11-07 03:47",
    "seat_maps": [],
    "updates": {
-    "prices": "2026-12-08 19:00"
+    "prices": "2026-12-11 23:21"
    },
    "artist_name": "An Enchanted Christmas",
    "fans": 0,
@@ -2614,70 +2660,6 @@
    "sale_evidence": []
   },
   {
-   "id": "nol-26017529",
-   "country": "KR",
-   "source": "NOL World",
-   "name": "Miguel Zenon / Luis Perdomo Masterclass",
-   "artist": null,
-   "type": "Jazz/Blues",
-   "venue": "SOUNDDOG",
-   "city": "Seoul",
-   "dates": [
-    "2026-12-19"
-   ],
-   "sales": [
-    {
-     "name": "开票",
-     "start": "2026-12-10 08:00",
-     "end": null,
-     "queue": null,
-     "available": true,
-     "code_required": false,
-     "url": "https://world.nol.com/en/ticket/places/26000908/products/26017529"
-    }
-   ],
-   "tiers": [
-    {
-     "name": "All Section",
-     "price": "₩50,000"
-    }
-   ],
-   "limit": null,
-   "sold_out": false,
-   "url": "https://world.nol.com/en/ticket/places/26000908/products/26017529",
-   "first_seen": "2026-12-07 16:31",
-   "seat_maps": [],
-   "artist_name": "Miguel",
-   "fans": 634485,
-   "region": "欧美",
-   "poster_img": "avatars/p-nol-26017529.jpg",
-   "avatar": "avatars/a-75004f149038.jpg",
-   "avatar_kind": "artist",
-   "poster_portrait": true,
-   "platforms": [
-    {
-     "source": "NOL World",
-     "url": "https://world.nol.com/en/ticket/places/26000908/products/26017529",
-     "id": "nol-26017529",
-     "sold_out": false,
-     "price_from": null
-    }
-   ],
-   "hidden": null,
-   "news_added": null,
-   "added_status": null,
-   "opened_at": "2026-12-10 08:00",
-   "opened_approx": false,
-   "sale_state": "ON_SALE",
-   "sale_evidence": [
-    {
-     "src": "NOL World 售票轮次",
-     "text": "开票",
-     "time": "2026-12-10 08:00"
-    }
-   ]
-  },
-  {
    "id": "t2u-53179",
    "source": "Ticket2U",
    "name": "SUPER KARAOKE PARTY @ KL: GIRLS' ENDLESS LOVELY NIGHT!",
@@ -2688,8 +2670,55 @@
    "dates": [
     "2026-12-19 19:00"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2026-12-19 20:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/53179/super-karaoke-party-kl-girls-endless-lovely-night-"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "VIP",
+     "price": "RM 325.00",
+     "desc": "* Auto Assign Seat\n* Includes Keychain Souvenir & Postcard\n* Prices exclude Processing Fee",
+     "sold_out": true
+    },
+    {
+     "name": "CAT 1",
+     "price": "RM 300.00",
+     "desc": "* Auto Assign Seat\n* Includes Keychain Souvenir & Postcard\n* Prices exclude Processing Fee",
+     "sold_out": true
+    },
+    {
+     "name": "CAT 2",
+     "price": "RM 250.00",
+     "desc": "* Auto Assign Seat\n* Includes Keychain Souvenir & Postcard\n* Prices exclude Processing Fee",
+     "sold_out": false
+    },
+    {
+     "name": "CAT 3",
+     "price": "RM 200.00",
+     "desc": "* Auto Assign Seat\n* Includes Keychain Souvenir & Postcard\n* Prices exclude Processing Fee",
+     "sold_out": false
+    },
+    {
+     "name": "UPPER",
+     "price": "RM 200.00",
+     "desc": "* Auto Assign Seat\n* Includes Keychain Souvenir & Postcard\n* Prices exclude Processing Fee",
+     "sold_out": false
+    },
+    {
+     "name": "LIMITED VIEW",
+     "price": "RM 150.00",
+     "desc": "* Auto Assign Seat\n* Includes Keychain Souvenir & Postcard\n* Prices exclude Processing Fee",
+     "sold_out": false
+    }
+   ],
    "price_from": "RM 0.00",
    "limit": null,
    "sold_out": false,
@@ -2698,7 +2727,7 @@
    "first_seen": "2026-11-26 05:46",
    "seat_maps": [],
    "updates": {
-    "prices": "2026-12-08 19:00"
+    "prices": "2026-12-11 23:21"
    },
    "artist_name": "SUPER KARAOKE PARTY @ KL",
    "fans": 0,
@@ -2999,8 +3028,55 @@
    "dates": [
     "2026-12-20 00:00"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2026-12-20 00:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/53078/comic-fiesta-2026-night-jam"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "VIP (Coda)",
+     "price": "RM 300.00",
+     "desc": "* With Meet and Greet\n* Auto Assign Seat\n* Prices exclude Processing Fee",
+     "sold_out": false
+    },
+    {
+     "name": "VIP (VK Blanka)",
+     "price": "RM 300.00",
+     "desc": "* With Meet and Greet\n* Auto Assign Seat\n* Prices exclude Processing Fee",
+     "sold_out": false
+    },
+    {
+     "name": "VIP (IKIZULIVE!)",
+     "price": "RM 300.00",
+     "desc": "* With Meet and Greet\n* Auto Assign Seat\n* Prices exclude Processing Fee",
+     "sold_out": true
+    },
+    {
+     "name": "CAT 1",
+     "price": "RM 200.00",
+     "desc": "* Auto Assign Seat\n* Prices exclude Processing Fee",
+     "sold_out": false
+    },
+    {
+     "name": "CAT 2",
+     "price": "RM 150.00",
+     "desc": "* Auto Assign Seat\n* Prices exclude Processing Fee",
+     "sold_out": false
+    },
+    {
+     "name": "CAT 3",
+     "price": "RM 100.00",
+     "desc": "* Auto Assign Seat\n* Prices exclude Processing Fee",
+     "sold_out": false
+    }
+   ],
    "price_from": "RM 100.00",
    "limit": null,
    "sold_out": false,
@@ -3009,7 +3085,7 @@
    "first_seen": "2026-11-23 15:51",
    "seat_maps": [],
    "updates": {
-    "prices": "2026-12-08 19:00"
+    "prices": "2026-12-11 23:21"
    },
    "artist_name": "Comic Fiesta   Night Jam",
    "fans": 0,
@@ -3143,70 +3219,6 @@
    "added_status": null,
    "sale_state": "ON_SALE",
    "sale_evidence": []
-  },
-  {
-   "id": "nol-26017530",
-   "country": "KR",
-   "source": "NOL World",
-   "name": "Jason Moran Masterclass",
-   "artist": null,
-   "type": "Jazz/Blues",
-   "venue": "SOUNDDOG",
-   "city": "Seoul",
-   "dates": [
-    "2026-12-21"
-   ],
-   "sales": [
-    {
-     "name": "开票",
-     "start": "2026-12-07 23:00",
-     "end": null,
-     "queue": null,
-     "available": true,
-     "code_required": false,
-     "url": "https://world.nol.com/en/ticket/places/26000908/products/26017530"
-    }
-   ],
-   "tiers": [
-    {
-     "name": "All Section",
-     "price": "₩50,000"
-    }
-   ],
-   "limit": null,
-   "sold_out": false,
-   "url": "https://world.nol.com/en/ticket/places/26000908/products/26017530",
-   "first_seen": "2026-12-07 16:31",
-   "seat_maps": [],
-   "artist_name": "Jason Moran",
-   "fans": 2765,
-   "region": "K-pop",
-   "poster_img": "avatars/p-nol-26017530.jpg",
-   "avatar": "avatars/a-7c43efd57486.jpg",
-   "avatar_kind": "artist",
-   "poster_portrait": true,
-   "platforms": [
-    {
-     "source": "NOL World",
-     "url": "https://world.nol.com/en/ticket/places/26000908/products/26017530",
-     "id": "nol-26017530",
-     "sold_out": false,
-     "price_from": null
-    }
-   ],
-   "hidden": null,
-   "news_added": null,
-   "added_status": null,
-   "opened_at": "2026-12-07 23:00",
-   "opened_approx": false,
-   "sale_state": "ON_SALE",
-   "sale_evidence": [
-    {
-     "src": "NOL World 售票轮次",
-     "text": "开票",
-     "time": "2026-12-07 23:00"
-    }
-   ]
   },
   {
    "id": "nol-26017557",
@@ -3501,7 +3513,9 @@
    "hidden": null,
    "news_added": null,
    "added_status": null,
-   "sale_state": "GENERAL_SALE_ANNOUNCED",
+   "opened_at": "2026-12-11 18:00",
+   "opened_approx": false,
+   "sale_state": "ON_SALE",
    "sale_evidence": [
     {
      "src": "NOL World 售票轮次",
@@ -3581,144 +3595,6 @@
    ]
   },
   {
-   "id": "nol-26016788",
-   "country": "KR",
-   "source": "NOL World",
-   "name": "Stray Kids World Tour 〈RUN IT SEOUL SPECIAL〉",
-   "artist": null,
-   "type": "Concerts",
-   "venue": "GOCHEOK SKY DOME",
-   "city": "Seoul",
-   "dates": [
-    "2027-01-01",
-    "2027-01-02"
-   ],
-   "sales": [
-    {
-     "name": "开票",
-     "start": "2026-12-09 18:00",
-     "end": null,
-     "queue": null,
-     "available": true,
-     "code_required": false,
-     "url": "https://world.nol.com/en/ticket/places/26001514/products/26016788"
-    }
-   ],
-   "tiers": [
-    {
-     "name": "SR Seats",
-     "price": "₩165,000"
-    },
-    {
-     "name": "R Seat",
-     "price": "₩143,000"
-    },
-    {
-     "name": "S Seat",
-     "price": "₩132,000"
-    }
-   ],
-   "limit": null,
-   "sold_out": false,
-   "url": "https://world.nol.com/en/ticket/places/26001514/products/26016788",
-   "first_seen": "2026-12-02 00:15",
-   "seat_maps": [],
-   "artist_name": "Stray Kids",
-   "fans": 1292519,
-   "region": "K-pop",
-   "poster_img": "avatars/p-nol-26016788.jpg",
-   "avatar": "avatars/a-fb2a664ab977.jpg",
-   "avatar_kind": "artist",
-   "poster_portrait": true,
-   "platforms": [
-    {
-     "source": "NOL World",
-     "url": "https://world.nol.com/en/ticket/places/26001514/products/26016788",
-     "id": "nol-26016788",
-     "sold_out": false,
-     "price_from": null
-    }
-   ],
-   "hidden": null,
-   "news_added": null,
-   "added_status": null,
-   "opened_at": "2026-12-09 18:00",
-   "opened_approx": false,
-   "sale_state": "ON_SALE",
-   "sale_evidence": [
-    {
-     "src": "NOL World 售票轮次",
-     "text": "开票",
-     "time": "2026-12-09 18:00"
-    }
-   ]
-  },
-  {
-   "id": "nol-26017503",
-   "country": "KR",
-   "source": "NOL World",
-   "name": "2026 So Soo Bin Concert 〈As I Always Will〉",
-   "artist": null,
-   "type": "Concerts",
-   "venue": "Sohyang Theatre Woori Bank Hall",
-   "city": "부산시",
-   "dates": [
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "sales": [
-    {
-     "name": "开票",
-     "start": "2026-12-09 19:00",
-     "end": null,
-     "queue": null,
-     "available": true,
-     "code_required": false,
-     "url": "https://world.nol.com/en/ticket/places/26000202/products/26017503"
-    }
-   ],
-   "tiers": [
-    {
-     "name": "All Section",
-     "price": "₩132,000"
-    }
-   ],
-   "limit": null,
-   "sold_out": false,
-   "url": "https://world.nol.com/en/ticket/places/26000202/products/26017503",
-   "first_seen": "2026-12-07 16:31",
-   "seat_maps": [],
-   "artist_name": "so soo bin",
-   "fans": 2879,
-   "region": "K-pop",
-   "poster_img": "avatars/p-nol-26017503.jpg",
-   "avatar": "avatars/a-e8950cb9ee2f.jpg",
-   "avatar_kind": "artist",
-   "poster_portrait": true,
-   "platforms": [
-    {
-     "source": "NOL World",
-     "url": "https://world.nol.com/en/ticket/places/26000202/products/26017503",
-     "id": "nol-26017503",
-     "sold_out": false,
-     "price_from": null
-    }
-   ],
-   "hidden": null,
-   "news_added": null,
-   "added_status": null,
-   "opened_at": "2026-12-09 19:00",
-   "opened_approx": false,
-   "sale_state": "ON_SALE",
-   "sale_evidence": [
-    {
-     "src": "NOL World 售票轮次",
-     "text": "开票",
-     "time": "2026-12-09 19:00"
-    }
-   ]
-  },
-  {
    "id": "nol-26017443",
    "country": "KR",
    "source": "NOL World",
@@ -3776,7 +3652,9 @@
    "hidden": null,
    "news_added": null,
    "added_status": null,
-   "sale_state": "GENERAL_SALE_ANNOUNCED",
+   "opened_at": "2026-12-11 18:00",
+   "opened_approx": false,
+   "sale_state": "ON_SALE",
    "sale_evidence": [
     {
      "src": "NOL World 售票轮次",
@@ -3796,8 +3674,61 @@
    "dates": [
     "2027-01-02 19:00"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2027-01-02 21:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/52601/颜人中「momentⁿ」世界巡回演唱会-吉隆坡站"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "Block 205.",
+     "price": "RM 892.40",
+     "desc": "Numbered Seating",
+     "sold_out": false
+    },
+    {
+     "name": "Block 206.",
+     "price": "RM 892.40",
+     "desc": "Numbered Seating",
+     "sold_out": false
+    },
+    {
+     "name": "Block 321.",
+     "price": "RM 692.40",
+     "desc": "Numbered Seating",
+     "sold_out": false
+    },
+    {
+     "name": "Block 322.",
+     "price": "RM 692.40",
+     "desc": "Numbered Seating",
+     "sold_out": false
+    },
+    {
+     "name": "Block 405.",
+     "price": "RM 492.40",
+     "desc": "Numbered Seating",
+     "sold_out": true
+    },
+    {
+     "name": "Block 418.",
+     "price": "RM 492.40",
+     "desc": "Numbered Seating",
+     "sold_out": true
+    },
+    {
+     "name": "Block 404.",
+     "price": "RM 292.40",
+     "desc": "Numbered Seating",
+     "sold_out": true
+    }
+   ],
    "price_from": "RM 288.00",
    "limit": null,
    "sold_out": false,
@@ -3805,6 +3736,9 @@
    "country": "MY",
    "first_seen": "2026-11-03 14:57",
    "seat_maps": [],
+   "updates": {
+    "prices": "2026-12-11 23:21"
+   },
    "artist_name": "颜人中",
    "fans": 269,
    "region": "华语",
@@ -3826,6 +3760,68 @@
    "added_status": null,
    "sale_state": "ON_SALE",
    "sale_evidence": []
+  },
+  {
+   "id": "nol-26017515",
+   "country": "KR",
+   "source": "NOL World",
+   "name": "imzoo Solo Concert 'You're Invited'",
+   "artist": null,
+   "type": "Concerts",
+   "venue": "KT＆G SangsangMadang Hongdae Live Hall",
+   "city": "Seoul",
+   "dates": [
+    "2027-01-03"
+   ],
+   "sales": [
+    {
+     "name": "开票",
+     "start": "2026-12-14 17:00",
+     "end": null,
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://world.nol.com/en/ticket/places/26001070/products/26017515"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "Reserved Seat",
+     "price": "₩66,000"
+    }
+   ],
+   "limit": null,
+   "sold_out": false,
+   "url": "https://world.nol.com/en/ticket/places/26001070/products/26017515",
+   "first_seen": "2026-12-11 23:21",
+   "seat_maps": [],
+   "artist_name": "imzoo Solo   'You're Invited",
+   "fans": 0,
+   "region": "K-pop",
+   "poster_img": "avatars/p-nol-26017515.jpg",
+   "avatar": "avatars/p-nol-26017515.jpg",
+   "avatar_kind": "poster",
+   "poster_portrait": true,
+   "platforms": [
+    {
+     "source": "NOL World",
+     "url": "https://world.nol.com/en/ticket/places/26001070/products/26017515",
+     "id": "nol-26017515",
+     "sold_out": false,
+     "price_from": null
+    }
+   ],
+   "hidden": null,
+   "news_added": null,
+   "added_status": null,
+   "sale_state": "GENERAL_SALE_ANNOUNCED",
+   "sale_evidence": [
+    {
+     "src": "NOL World 售票轮次",
+     "text": "开票",
+     "time": "2026-12-14 17:00"
+    }
+   ]
   },
   {
    "id": "fantopia-c2h998m1",
@@ -3918,70 +3914,6 @@
      "src": "Fantopia 售票轮次",
      "text": "2027/01/03 8:00pm",
      "time": "2026-07-14 12:00"
-    }
-   ]
-  },
-  {
-   "id": "nol-26017482",
-   "country": "KR",
-   "source": "NOL World",
-   "name": "2027 CHA WOOMIN FANMEETING [WRITTEN BY:TAKE 3]",
-   "artist": null,
-   "type": "팬미팅",
-   "venue": "큐브컨벤션센터",
-   "city": "Seoul",
-   "dates": [
-    "2027-01-09"
-   ],
-   "sales": [
-    {
-     "name": "开票",
-     "start": "2026-12-09 17:00",
-     "end": null,
-     "queue": null,
-     "available": true,
-     "code_required": false,
-     "url": "https://world.nol.com/en/ticket/places/26001528/products/26017482"
-    }
-   ],
-   "tiers": [
-    {
-     "name": "All Section",
-     "price": "₩88,000"
-    }
-   ],
-   "limit": null,
-   "sold_out": false,
-   "url": "https://world.nol.com/en/ticket/places/26001528/products/26017482",
-   "first_seen": "2026-12-05 04:55",
-   "seat_maps": [],
-   "artist_name": "CHA WOOMIN FANMEETING",
-   "fans": 0,
-   "region": "K-pop",
-   "poster_img": "avatars/p-nol-26017482.jpg",
-   "avatar": "avatars/p-nol-26017482.jpg",
-   "avatar_kind": "poster",
-   "poster_portrait": true,
-   "platforms": [
-    {
-     "source": "NOL World",
-     "url": "https://world.nol.com/en/ticket/places/26001528/products/26017482",
-     "id": "nol-26017482",
-     "sold_out": false,
-     "price_from": null
-    }
-   ],
-   "hidden": null,
-   "news_added": null,
-   "added_status": null,
-   "opened_at": "2026-12-09 17:00",
-   "opened_approx": false,
-   "sale_state": "ON_SALE",
-   "sale_evidence": [
-    {
-     "src": "NOL World 售票轮次",
-     "text": "开票",
-     "time": "2026-12-09 17:00"
     }
    ]
   },
@@ -4366,8 +4298,49 @@
    "dates": [
     "2027-01-15 20:30"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2027-01-15 21:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/52647/konsert-malam-drama-manusia"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "VIP BOX A, VIP BOX B, VIP BOX C 等 8 区",
+     "price": "RM 537.14",
+     "sold_out": false
+    },
+    {
+     "name": "DUSTA VIP",
+     "price": "RM 418.32",
+     "sold_out": false
+    },
+    {
+     "name": "BABAK PERTAMA VIP",
+     "price": "RM 407.92",
+     "sold_out": false
+    },
+    {
+     "name": "CUKUP DERITA ITU",
+     "price": "RM 314.32",
+     "sold_out": false
+    },
+    {
+     "name": "JUVANA",
+     "price": "RM 293.52",
+     "sold_out": false
+    },
+    {
+     "name": "TITIAN CINTA, BIARKAN LAH",
+     "price": "RM 210.32",
+     "sold_out": false
+    }
+   ],
    "price_from": "RM 198.00",
    "limit": null,
    "sold_out": false,
@@ -4376,7 +4349,7 @@
    "first_seen": "2026-10-17 23:40",
    "seat_maps": [],
    "updates": {
-    "prices": "2026-12-08 19:00"
+    "prices": "2026-12-11 23:21"
    },
    "artist_name": "MALAM DRAMA MANUSIA",
    "fans": 0,
@@ -4399,6 +4372,88 @@
    "added_status": null,
    "sale_state": "ON_SALE",
    "sale_evidence": []
+  },
+  {
+   "id": "nol-26017706",
+   "country": "KR",
+   "source": "NOL World",
+   "name": "MAYTO LIVE IN SEOUL 2027",
+   "artist": null,
+   "type": "rock/metal",
+   "venue": "JS Art Hall",
+   "city": "Seoul",
+   "dates": [
+    "2027-01-16"
+   ],
+   "sales": [
+    {
+     "name": "开票",
+     "start": "2026-12-14 08:00",
+     "end": null,
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://world.nol.com/en/ticket/places/26001287/products/26017706"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "VIP",
+     "price": "₩90,000"
+    },
+    {
+     "name": "일반_Mayto",
+     "price": "₩56,000"
+    },
+    {
+     "name": "일반_Heteeth",
+     "price": "₩56,000"
+    },
+    {
+     "name": "일반_Choha",
+     "price": "₩56,000"
+    },
+    {
+     "name": "일반_Kiraki",
+     "price": "₩56,000"
+    },
+    {
+     "name": "일반_D’sc",
+     "price": "₩56,000"
+    }
+   ],
+   "limit": null,
+   "sold_out": false,
+   "url": "https://world.nol.com/en/ticket/places/26001287/products/26017706",
+   "first_seen": "2026-12-11 23:21",
+   "seat_maps": [],
+   "artist_name": "MAYTO   SEOUL",
+   "fans": 0,
+   "region": "K-pop",
+   "poster_img": "avatars/p-nol-26017706.jpg",
+   "avatar": "avatars/p-nol-26017706.jpg",
+   "avatar_kind": "poster",
+   "poster_portrait": true,
+   "platforms": [
+    {
+     "source": "NOL World",
+     "url": "https://world.nol.com/en/ticket/places/26001287/products/26017706",
+     "id": "nol-26017706",
+     "sold_out": false,
+     "price_from": null
+    }
+   ],
+   "hidden": null,
+   "news_added": null,
+   "added_status": null,
+   "sale_state": "GENERAL_SALE_ANNOUNCED",
+   "sale_evidence": [
+    {
+     "src": "NOL World 售票轮次",
+     "text": "开票",
+     "time": "2026-12-14 08:00"
+    }
+   ]
   },
   {
    "id": "fantopia-tw7l59ka",
@@ -4628,56 +4683,56 @@
    ]
   },
   {
-   "id": "nol-26015983",
+   "id": "nol-26017348",
    "country": "KR",
    "source": "NOL World",
-   "name": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON",
+   "name": "2027 can’t be blue concert [BLUE REEL]",
    "artist": null,
    "type": "Concerts",
-   "venue": "NAVER ARENA at INSPIRE",
-   "city": "인천시",
+   "venue": "NOL THEATER HAPJEONG TONGYANG LIFE INSURANCE HALL",
+   "city": "Seoul",
    "dates": [
-    "2027-01-22",
+    "2027-01-23",
     "2027-01-24"
    ],
    "sales": [
     {
      "name": "开票",
-     "start": "2026-12-08 19:00",
+     "start": "2026-12-15 18:00",
      "end": null,
      "queue": null,
      "available": true,
      "code_required": false,
-     "url": "https://world.nol.com/en/ticket/places/26001436/products/26015983"
+     "url": "https://world.nol.com/en/ticket/places/26001536/products/26017348"
     }
    ],
    "tiers": [
     {
-     "name": "Sailor Seat",
-     "price": "₩209,000"
+     "name": "STANDING",
+     "price": "₩99,000"
     },
     {
-     "name": "General Seat",
-     "price": "₩165,000"
+     "name": "RESERVED SEAT",
+     "price": "₩99,000"
     }
    ],
    "limit": null,
    "sold_out": false,
-   "url": "https://world.nol.com/en/ticket/places/26001436/products/26015983",
-   "first_seen": "2026-11-25 16:49",
+   "url": "https://world.nol.com/en/ticket/places/26001536/products/26017348",
+   "first_seen": "2026-12-11 23:21",
    "seat_maps": [],
-   "artist_name": "ATEEZ",
-   "fans": 676344,
+   "artist_name": "can’t be blue",
+   "fans": 500,
    "region": "K-pop",
-   "poster_img": "avatars/p-nol-26015983.jpg",
-   "avatar": "avatars/a-2d78fa255ca7.jpg",
+   "poster_img": "avatars/p-nol-26017348.jpg",
+   "avatar": "avatars/a-b1d7810bc312.jpg",
    "avatar_kind": "artist",
    "poster_portrait": true,
    "platforms": [
     {
      "source": "NOL World",
-     "url": "https://world.nol.com/en/ticket/places/26001436/products/26015983",
-     "id": "nol-26015983",
+     "url": "https://world.nol.com/en/ticket/places/26001536/products/26017348",
+     "id": "nol-26017348",
      "sold_out": false,
      "price_from": null
     }
@@ -4685,14 +4740,12 @@
    "hidden": null,
    "news_added": null,
    "added_status": null,
-   "opened_at": "2026-12-08 19:00",
-   "opened_approx": false,
-   "sale_state": "ON_SALE",
+   "sale_state": "GENERAL_SALE_ANNOUNCED",
    "sale_evidence": [
     {
      "src": "NOL World 售票轮次",
      "text": "开票",
-     "time": "2026-12-08 19:00"
+     "time": "2026-12-15 18:00"
     }
    ]
   },
@@ -5201,6 +5254,68 @@
    ]
   },
   {
+   "id": "nol-26017705",
+   "country": "KR",
+   "source": "NOL World",
+   "name": "kanekoayano Live in Seoul 2027",
+   "artist": null,
+   "type": "visiting concert",
+   "venue": "Musinsa Garage",
+   "city": "Seoul",
+   "dates": [
+    "2027-01-27"
+   ],
+   "sales": [
+    {
+     "name": "开票",
+     "start": "2026-12-17 13:00",
+     "end": null,
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://world.nol.com/en/ticket/places/26001555/products/26017705"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "STANDING · advanced booking price",
+     "price": "₩88,000"
+    }
+   ],
+   "limit": null,
+   "sold_out": false,
+   "url": "https://world.nol.com/en/ticket/places/26001555/products/26017705",
+   "first_seen": "2026-12-11 23:21",
+   "seat_maps": [],
+   "artist_name": "Kaneko Ayano",
+   "fans": 1824,
+   "region": "K-pop",
+   "poster_img": "avatars/p-nol-26017705.jpg",
+   "avatar": "avatars/a-fb4a92072704.jpg",
+   "avatar_kind": "artist",
+   "poster_portrait": true,
+   "platforms": [
+    {
+     "source": "NOL World",
+     "url": "https://world.nol.com/en/ticket/places/26001555/products/26017705",
+     "id": "nol-26017705",
+     "sold_out": false,
+     "price_from": null
+    }
+   ],
+   "hidden": null,
+   "news_added": null,
+   "added_status": null,
+   "sale_state": "GENERAL_SALE_ANNOUNCED",
+   "sale_evidence": [
+    {
+     "src": "NOL World 售票轮次",
+     "text": "开票",
+     "time": "2026-12-17 13:00"
+    }
+   ]
+  },
+  {
    "id": "nol-26017268",
    "country": "KR",
    "source": "NOL World",
@@ -5636,8 +5751,54 @@
    "dates": [
     "2027-01-30 20:30"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2027-01-30 21:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/53101/-sengat-selatan-spider"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "SOFA (COUPLE SEAT)",
+     "price": "RM 444.00",
+     "sold_out": true
+    },
+    {
+     "name": "Arena 1, Arena 2, Arena 3 等 4 区",
+     "price": "RM 288.00",
+     "sold_out": false
+    },
+    {
+     "name": "Arena 5, Arena 6, Arena 7 等 4 区",
+     "price": "RM 258.00",
+     "sold_out": false
+    },
+    {
+     "name": "Upper Lvl (Center)",
+     "price": "RM 188.00",
+     "sold_out": false
+    },
+    {
+     "name": "Upper Lvl (L), Upper Lvl (R)",
+     "price": "RM 168.00",
+     "sold_out": false
+    },
+    {
+     "name": "Upper Lvl (LEFT), Upper Lvl (RIGHT)",
+     "price": "RM 128.00",
+     "sold_out": false
+    },
+    {
+     "name": "Standing",
+     "price": "RM 88.00",
+     "sold_out": false
+    }
+   ],
    "price_from": "RM 88.00",
    "limit": null,
    "sold_out": false,
@@ -5646,7 +5807,7 @@
    "first_seen": "2026-11-24 07:58",
    "seat_maps": [],
    "updates": {
-    "prices": "2026-12-08 19:00"
+    "prices": "2026-12-11 23:21"
    },
    "artist_name": "SENGAT SELATAN\" SPIDER",
    "fans": 0,
@@ -5986,7 +6147,9 @@
    "hidden": null,
    "news_added": null,
    "added_status": null,
-   "sale_state": "GENERAL_SALE_ANNOUNCED",
+   "opened_at": "2026-12-11 20:00",
+   "opened_approx": false,
+   "sale_state": "ON_SALE",
    "sale_evidence": [
     {
      "src": "NOL World 售票轮次",
@@ -6103,6 +6266,74 @@
    "added_status": null,
    "sale_state": "ON_SALE",
    "sale_evidence": []
+  },
+  {
+   "id": "nol-26017578",
+   "country": "KR",
+   "source": "NOL World",
+   "name": "2027 우리들의 발라드 전국투어 콘서트 - 성남",
+   "artist": null,
+   "type": "Concerts",
+   "venue": "Seongnam Arts Center, Opera House",
+   "city": "경기",
+   "dates": [
+    "2027-02-27"
+   ],
+   "sales": [
+    {
+     "name": "开票",
+     "start": "2026-12-11 16:00",
+     "end": null,
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://world.nol.com/en/ticket/places/26000878/products/26017578"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "R Seat",
+     "price": "₩143,000"
+    },
+    {
+     "name": "S Seat",
+     "price": "₩132,000"
+    }
+   ],
+   "limit": null,
+   "sold_out": false,
+   "url": "https://world.nol.com/en/ticket/places/26000878/products/26017578",
+   "first_seen": "2026-12-11 23:21",
+   "seat_maps": [],
+   "artist_name": "우리들의 발라드 전국투어 콘서트",
+   "fans": 0,
+   "region": "K-pop",
+   "poster_img": "avatars/p-nol-26017578.jpg",
+   "avatar": "avatars/p-nol-26017578.jpg",
+   "avatar_kind": "poster",
+   "poster_portrait": true,
+   "platforms": [
+    {
+     "source": "NOL World",
+     "url": "https://world.nol.com/en/ticket/places/26000878/products/26017578",
+     "id": "nol-26017578",
+     "sold_out": false,
+     "price_from": null
+    }
+   ],
+   "hidden": null,
+   "news_added": null,
+   "added_status": null,
+   "opened_at": "2026-12-11 16:00",
+   "opened_approx": false,
+   "sale_state": "ON_SALE",
+   "sale_evidence": [
+    {
+     "src": "NOL World 售票轮次",
+     "text": "开票",
+     "time": "2026-12-11 16:00"
+    }
+   ]
   },
   {
    "id": "fantopia-jppf48k0",
@@ -6466,6 +6697,14 @@
     {
      "name": "PS5",
      "price": "RM 398"
+    },
+    {
+     "name": "VIP SEATED (RESTRICTED VIEW)",
+     "price": "RM 1,098"
+    },
+    {
+     "name": "PS2 (RESTRICTED VIEW)",
+     "price": "RM 798"
     }
    ],
    "seat_maps": [
@@ -6681,8 +6920,49 @@
    "dates": [
     "2027-03-20 20:00"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2027-03-20 23:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/52040/sid-sriram-live-in-johor-bahru"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "MIP",
+     "price": "RM 1,399.00",
+     "desc": "- Elevated Premium Armchair Seating\n- Goodie Bag\n- Official Event T-Shirt\n- Photo Session with Artist\n- Exclusive Pre-Show Lounge Access\n- Complimentary Free-Flow Beverages\n- Complimentary Arena Parking\n\n",
+     "sold_out": false
+    },
+    {
+     "name": "VIP",
+     "price": "RM 499.00",
+     "desc": "- Elevated Banquet Seating\n- Goodie Bag\n- Official Event T-Shirt",
+     "sold_out": false
+    },
+    {
+     "name": "GOLD",
+     "price": "RM 189.00",
+     "desc": "Free Seating",
+     "sold_out": false
+    },
+    {
+     "name": "SILVER",
+     "price": "RM 139.00",
+     "desc": "Free Seating",
+     "sold_out": false
+    },
+    {
+     "name": "ROCKZONE",
+     "price": "RM 139.00",
+     "desc": "Free Standing",
+     "sold_out": false
+    }
+   ],
    "price_from": "RM 99.00",
    "limit": null,
    "sold_out": false,
@@ -6691,7 +6971,7 @@
    "first_seen": "2026-09-29 08:34",
    "seat_maps": [],
    "updates": {
-    "prices": "2026-12-08 19:00"
+    "prices": "2026-12-11 23:21"
    },
    "artist_name": "Sid Sriram",
    "fans": 18285,
@@ -6726,8 +7006,67 @@
    "dates": [
     "2027-03-27 20:00"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2027-03-27 21:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/53160/hiphop-tamizha-mirugam-mode-world-tour"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "MIP",
+     "price": "RM 2,044.48",
+     "desc": "- Covered Seating\n- Reserved Single-Seat Sofa\n- Welcome Drink\n- Exclusive Premium Goodie Bag\n- Lounge Access\n- Priority Meet & Greet\n- MIP Host\n- Souvenir Pass, Lanyard& Digital Photo",
+     "sold_out": false
+    },
+    {
+     "name": "VIP",
+     "price": "RM 1,024.48",
+     "desc": "- Covered Seating\n- Reserved Banquet Chair\n- Bottled Water\n- Goodie Bag & Concert Souvenir\n- Lounge Access\n- Artist Meet & Greet\n- Check-In\n- Souvenir Pass, Lanyard & Digital Photo",
+     "sold_out": false
+    },
+    {
+     "name": "CAT 1",
+     "price": "RM 269.68",
+     "desc": "Fan Pit Standing",
+     "sold_out": false
+    },
+    {
+     "name": "CAT 2",
+     "price": "RM 198.28",
+     "desc": "Side + Middle Standing",
+     "sold_out": false
+    },
+    {
+     "name": "CAT 3",
+     "price": "RM 157.48",
+     "desc": "Rear Standing",
+     "sold_out": false
+    },
+    {
+     "name": "CAT 4",
+     "price": "RM 269.68",
+     "desc": "Covered Seating",
+     "sold_out": false
+    },
+    {
+     "name": "CAT 5",
+     "price": "RM 198.28",
+     "desc": "Side Open Seating",
+     "sold_out": false
+    },
+    {
+     "name": "CAT 6",
+     "price": "RM 157.48",
+     "desc": "Rear Open Seating",
+     "sold_out": false
+    }
+   ],
    "price_from": "RM 99.00",
    "limit": null,
    "sold_out": false,
@@ -6736,7 +7075,7 @@
    "first_seen": "2026-11-28 05:24",
    "seat_maps": [],
    "updates": {
-    "prices": "2026-12-08 19:00"
+    "prices": "2026-12-11 23:21"
    },
    "artist_name": "Hiphop Tamizha",
    "fans": 21786,
@@ -7106,8 +7445,54 @@
    "dates": [
     "2027-05-01 20:30"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2027-05-01 21:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/52975/slam-x-exists-the-greatest-hits"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "Sofa Seat",
+     "price": "RM 2,500.00",
+     "sold_out": false
+    },
+    {
+     "name": "Arena1, Arena2, Arena3",
+     "price": "RM 488.00",
+     "sold_out": false
+    },
+    {
+     "name": "Arena4, Arena5, Arena6",
+     "price": "RM 428.00",
+     "sold_out": false
+    },
+    {
+     "name": "Block 301, Block 302, Block 303",
+     "price": "RM 388.00",
+     "sold_out": false
+    },
+    {
+     "name": "Block 307, Block 318, Block 319",
+     "price": "RM 368.00",
+     "sold_out": false
+    },
+    {
+     "name": "Block 304, Block 305, Block 306 等 6 区",
+     "price": "RM 288.00",
+     "sold_out": false
+    },
+    {
+     "name": "Block 401, Block 402, Block 403 等 11 区",
+     "price": "RM 228.00",
+     "sold_out": false
+    }
+   ],
    "price_from": "RM 228.00",
    "limit": null,
    "sold_out": false,
@@ -7116,7 +7501,7 @@
    "first_seen": "2026-11-27 05:39",
    "seat_maps": [],
    "updates": {
-    "prices": "2026-12-08 19:00"
+    "prices": "2026-12-11 23:21"
    },
    "artist_name": "SLAM x EXISTS",
    "fans": 0,
@@ -7611,8 +7996,55 @@
    "dates": [
     "2027-07-17 20:30"
    ],
-   "sales": [],
-   "tiers": [],
+   "sales": [
+    {
+     "name": "售票",
+     "start": null,
+     "end": "2027-07-17 21:00",
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://www.ticket2u.com.my/event/53140/siti-nordiana-x-spin-selubung-rindu-live-in-kuala-lumpur"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "SELUBUNG RINDU",
+     "price": "RM 488.00",
+     "desc": "includes:\n-Exclusive Meet & Greet\n-Exclusive Signed Poster\n-Exclusive Lanyard\n-Exclusive VIP Card",
+     "sold_out": false
+    },
+    {
+     "name": "MEMORI BERKASIH",
+     "price": "RM 388.00",
+     "desc": "",
+     "sold_out": false
+    },
+    {
+     "name": "MENGUSUNG RINDU",
+     "price": "RM 358.00",
+     "desc": "",
+     "sold_out": false
+    },
+    {
+     "name": "RESEPI BERKASIH",
+     "price": "RM 288.00",
+     "desc": "",
+     "sold_out": false
+    },
+    {
+     "name": "TRAGEDI CINTA",
+     "price": "RM 258.00",
+     "desc": "",
+     "sold_out": false
+    },
+    {
+     "name": "SEJUTA MAAF",
+     "price": "RM 188.00",
+     "desc": "",
+     "sold_out": true
+    }
+   ],
    "price_from": "RM 188.00",
    "limit": null,
    "sold_out": false,
@@ -7621,7 +8053,7 @@
    "first_seen": "2026-12-06 15:47",
    "seat_maps": [],
    "updates": {
-    "prices": "2026-12-08 19:00"
+    "prices": "2026-12-11 23:21"
    },
    "artist_name": "Siti Nordiana x SPIN",
    "fans": 0,
@@ -8156,6 +8588,236 @@
  ],
  "leads": [
   {
+   "id": "news-7a1607577614c5be",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Portal Berita RTM",
+   "title": "Spider pulang Ke ‘taman permainan’, konsert besar pertama di Johor - Portal Berita RTM",
+   "text": null,
+   "time": "2026-12-11 19:01",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORmhGd3Jlb1hSRXkxeHlzOHRDTTBXTEpUdjNfSVI1cGNYX2RTT1pNUnE1VGVGQlZrUTJja0ZwNTZuNEk3dGcxYlc1S0ZsSXcxelpISXNzdFZTRk9GRjdRSG9aR0stYjhoX2M3QUJVSzdzNTlfZm9Ld1Q0OU9RZUdtUEtMd2hnQXN2Smt4SDJBZ1lfT2NNMHJXTDc4VmNqVkk1M2JmWVRoQXo2b2FVU1hNTEE5Z1ZFMnBtUkZNVVpYak0tV05zczNMb19TcEQ3OFdXRG5lX1hB?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-cd0f6641bb6f8fa3",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Facebook",
+   "title": "Polis Laksana Kawalan Trafik Berperingkat Sempena Konsert BTS #mgflash \n\nPolis akan melaksanakan kawalan trafik secara berperingkat di sekitar Stadium Nasional Bukit Jalil sempena konsert kumpulan popular Korea Selatan, BTS, esok dan Ahad ini.\n\nTiada penutupan jalan akan dilaksanakan sebelum atau semasa konsert, sebaliknya kawalan tertumpu kepada pemantauan aliran trafik. Lencongan hanya akan dilakukan selepas konsert tamat bagi membantu melancarkan pergerakan kenderaan.\n\n#malaysiagazette #KonsertBTSMalaysia - Facebook",
+   "text": null,
+   "time": "2026-12-11 18:58",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUkw0SkdxY0ZRX2JUMGFlWkFxSEVQeTN3d1MyZUlBdmZ3R3dlUHk5TG1nRHVzUmNveEpfRFU4WXBmRDFhcTlTNFMySHh1TUstU1JYR0NBSlhWR3pDczUtenRDYm4xUGlzVEhreUFBWVpvYl9oRV9LZkdkU3BJMVFTak5CUFZkQVg3ZkJRUHpQa05wdGNpazNKQXZpRTJyZUhGUk1jRjVaMFk0MVlIYnQ3OGowbXFPTVVPUG1OV01EZFBsUndxa3ZaQ2lyLW54bzJiYm5paVF6dEF3Yk9qbm00?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [
+    "golive-175"
+   ],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": null,
+   "listed": true
+  },
+  {
+   "id": "news-fba7d1a32677a8a3",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "says.com",
+   "title": "Dari Iron Man Ke Endgame, Konsert Orkestra 23 Filem Marvel Infinity Saga Ke KL Jun 2027 - says.com",
+   "text": null,
+   "time": "2026-12-11 18:42",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSjE4dElfOWpfVzhTYU93enhFSjktVFFwdWVMdlBTTEFsYkRZRExBWHJHcTJXcGFRY2V1V1M3SV9qOXVsVnZjdFJmRkQ4ZUxSTnVCSExVSGVPR0ZzNHo4b1JnNHp2a0lxVEs4NXdVUVlWUEpZd3dvN3lWbk55THYxVkIzcUJGcmpjX09YNC1ZOVJKRFh2VkJRYURtRjhlSmE1VlJMSnFwNVVWd25qaXllOWo4TkU?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-6ec966ef07929628",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Vietnam.vn",
+   "title": "Berapakah gaji yang diterima oleh Toc Tien dan HIEUTHUHAI kerana membuat persembahan di konsert untuk 30,000 orang? - Vietnam.vn",
+   "text": null,
+   "time": "2026-12-11 18:39",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDQ1YXVrRXhCSnBUOF94TjJCZDluSTNLVmZEZzVpaG1lUGozVmNuQllrZGNOZFBBM1NVd3d0RjdjTGNOYmVKYVVvZ01aZEQ5WTVfVkdyWFhvODlBamJ2RXZfOE4xX1FsdktQZ0xkT05iOExYeF9hbVBRUmY1SmE1MDNERzBlaW9yTjVRSjdhaW1ONDJVaU1fQm5R?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "artist": "Toc Tien",
+   "artist_fans": 379,
+   "artist_region": "其他",
+   "artist_photo": "avatars/a-05aae854d7d5.jpg",
+   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
+   "listed": false
+  },
+  {
+   "id": "news-ba9ddb3e9ab7f78a",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "光明日报",
+   "title": "BTS时隔11年再来马开唱隆地标亮紫灯IJN也应援| 即时 | 国内 | 2026-12-11 - 光明日报",
+   "text": null,
+   "time": "2026-12-11 18:36",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPQ0U2ZjhvWFVGWk0wT0d4X1hmRHBzRzhzejhRYjVOaFJHVmxOd2o3Z1JCWmJGUlNkd0Y5NV9WZFkzSW9jeno5SUpsbzl6bVVrR1A4Y2t1WmRVM2k2cUcxTXMxamI3MFlhNnFoM3VmZ2NkTEFYbHBYSTJPYjRzN1c0ZG5zS256QU1reXZIa2I1UEtDYUFkSzVvOGpac2xiWVo0TDBPNl9sVFl4ei1tWnBYeWRWNUpObENVTnpKenRFRU52aG9DVEhfWk0yNEQwbkJTU1h5Q1pEWXFfa3hENUxKa2paSDFDdTBTVkJOd0pfbkVCNXVWanhEVGRtN3drS3pDRVdPSTRSQzdWdS1JMXFNcWRlNjk1Zw?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [
+    "golive-175"
+   ],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": null,
+   "listed": true
+  },
+  {
+   "id": "news-8ab85a3221af4db1",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "TV Sabah News",
+   "title": "Konsert Noktah Rindu pindah ke SICC demi keselesaan penonton - TV Sabah News",
+   "text": null,
+   "time": "2026-12-11 18:02",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjhqV3ZncW5NWWo0WTVpaUxSNzNNWldIVDhxcEF5WGhiNnlKUDZZdTN1NFctcy00TUc4THc3WVNIMXdVeWxwRFNHcW1mV0FhRWh6b01VcHVVbW1MNjAxaXU2NExMME1YMXpxMDQzdGowZm5tdlRxcjdodjVxc0xXVmtVS2RhUThTYUtURFBB?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-7dc5595056096328",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "says.com",
+   "title": "Stesen LRT Bukit Jalil Dibuka Sampai 1.30 Pagi Sempena Konsert BTS Hujung Minggu Ini - says.com",
+   "text": null,
+   "time": "2026-12-11 17:22",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVBRR1p3ZEJJaG1zVEJGVmhfQVBCQmJTazl0SlRneThuMHo0YmQtektoSmxCRHN6YzZ2dGJZMHp5TXBYWDF1S0tRUEZYTXozNDV4RDBfXzhXaUwyTHFRTGtiVS1RNW4zMThqU2M0ZElGelI4Wi1Gc1BmVFlBSTRmS3JMVGdEUlpmNkYzZVlzdnBrOHhDMnM4Rk45U21FckI0ay1WQkY4SEV5VzI4S09scmhR?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [
+    "golive-175"
+   ],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": null,
+   "listed": true
+  },
+  {
+   "id": "news-0f299761d0e05c82",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Newswav",
+   "title": "Konsert Noktah Rindu pindah ke SICC demi keselesaan penonton - Newswav",
+   "text": null,
+   "time": "2026-12-11 17:21",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbGxMRFpoUEFhcUVGV2puUEZaNzRFN1VqbmtHekZUa1FfZ1pXbm8tdnVkSHFNbzNkc3B1UGdkbGlIRFZUTkUyYW9Fc1EwZVo3VmRNMDY0Z0c3aVUwOVRGQnk3bzg0a3VsSm9QRlJPNktoMTJENjZqSGpGSkpCVVgwZ0g5R2VoRFJPSHhiV0NIRTVVWnFYX0RLVHUyeW1ld1FxYmNv?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-26ca95e11479234f",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Utusan Borneo",
+   "title": "Konsert Noktah Rindu beralih ke SICC, utamakan keselamatan penonton - Utusan Borneo",
+   "text": null,
+   "time": "2026-12-11 16:01",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGZTRGo2UWJoVDJyYTlMMmJCdWhlSVlVRlZONE1Yc0EtTDJKaDdPSVNkODlKU0t6WHhvWGk5OUxDZDVJZUUwdkViSk5kaGd3OXNKZGM5eDRSYnFHdGJvYk1faEZJNG10dko5TXNuZDdUTTVMNW91SG5SSkdlQThDUWV3Smp0dnk5Y2dQbVJUYlhkYmlFVE13andHOUcwbWNyNi1ZX0l5cWZiOEdYTlE?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-dde170ce2bb62590",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Instagram",
+   "title": "Untungnyaaa terjumpa BTS! Siapa dah tak sabar nak konsert esok? Share ciked! 💜 Kredit: Threads zulgaz Jangan lupa untuk Like, Comment, Share dan Follow Lobak Merah! 🧡 Terima Kasih! #fyp #news #trends #berita - Instagram",
+   "text": null,
+   "time": "2026-12-11 16:00",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpa1prdEIxWnNHQXVQcl9NYWw5ZTVrZWctYjRaZ0NvYUNoQTVCMU5WTFpPMWNOWFRZejBNT05Vci02dXdzSHEtUUFmRzEtN0UxdmJUZ0ZB?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [
+    "golive-175"
+   ],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": null,
+   "listed": true
+  },
+  {
+   "id": "news-0c8f567fb1c9b383",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "光华日报",
+   "title": "《中年好声音4》四强携手王郑浚仁回马开唱 许云妮笑言“光宗耀祖”欲扮冯程程 - 光华日报",
+   "text": null,
+   "time": "2026-12-11 14:55",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdUNnOEx3OTJlTXdSd0U5T0loQ01ZRVZtY1gwb1kxbWhJUnJ3aXRNX2w0MzdfdUFPU2RraVlNTDFldWJ6LXR4Wm5rWFhfX1MyUXdUd2VJY2h1ajQtMXYwYmJtQ01tNGhCeXl2d2Q3TzFQWi0teDdxOWJGSU0xaTBPX0t6RUZuV3AxdEpnVktZSHhyUmRpR3Z0eFM0WXRJMUFSWjZQVlZGYWZ0b3B6QUctZ09IOUJfNVM4ODhzVzJqQmVkZ2lJajBvYzFiTE5KTFIxUU84Z2E3NkFKRFprQTBqZWNtdU9JU21jMTF0Z3RWQ2s4cHVtQkM3djJFQk1XWEd6X200UEY5dVBxQkZic2JhMHV3X3k2dlRRSWJWNktwbG1UZ2xyR1B5NmFLTzRGWkd4MGpHa1J2dU5WUW9tRTVyMnNkNERVdWY5TmZLcVJLQkZDWDFFLVdHRWFR?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-40ee644559c67fa3",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "says.com",
+   "title": "Heading To The BTS Concert? Bukit Jalil LRT Will Stay Open Until 1.30am This Weekend - says.com",
+   "text": null,
+   "time": "2026-12-11 13:59",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYVRYcDFsRjU2bVdpd0FQbllzZTl1ZFdjLWoyZWx4b2ZxcTBZY1pMWFhYQ0dPLVZHMDV1S091SEkwLVp6YUZCNmJjNy1qQlNPN2hCMEZuV2NhNE1NWU9aNWZ3amJUSGlYY0lKd2hHTU04aHVFSm4ybXc2ZW1kaFlXd2xlSjFwdmVMRDB3Qy0tYVFBa1p1R3ZGMDEya3VhNEZydU5tbUVrUkZoZXRxOTBzUEh6OA?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [
+    "golive-175"
+   ],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": null,
+   "listed": true
+  },
+  {
    "id": "news-c3de97def4fce8f2",
    "kind": "新闻",
    "country": "MY",
@@ -8174,6 +8836,24 @@
    "platforms": [],
    "hidden": null,
    "listed": true
+  },
+  {
+   "id": "news-76acc655b00bc1da",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Vietnam.vn",
+   "title": "Konsert V 2026 menghimpunkan lebih 20 artis dan menawarkan lebih 30,000 tiket percuma. - Vietnam.vn",
+   "text": null,
+   "time": "2026-12-11 12:47",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWloTDJqdzdsNVFQVnQ0clZ3WUx2cVVIT09YdlBiaTRwV1lwV2RnZVZzRzdHam5iczhnNERodHB3Z3d1VGk0aGJKOTYxeDExbnl5bFlYRVlEWG1oS2RYNUdNcE9qUnFMNTlSaC1LV0pBX2RRTkR5dWk5NmVmeWZKU3FDR2dpMnF4MlNYenlCNl9WTGhwbTNMTTFJVQ?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
   },
   {
    "id": "news-28543afe840598c0",
@@ -8348,6 +9028,46 @@
    "listed": false
   },
   {
+   "id": "news-c42fc92b026f0810",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "马来西亚东方日报",
+   "title": "《中年好声音4》大马帮明年2月吉隆坡合体开唱 王郑浚仁惊喜助阵 - 马来西亚东方日报",
+   "text": null,
+   "time": "2026-12-11 11:00",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YVDB3cWZ6dTRfaWN6THBhZzJpWjF3WDJmZWxCbllsVDVMdXdqbGwzdzhSZVhfOXIwRlhhREd5bUdLMGdCbUtYeWlfdXdSU0NFWUkwckNmRVA3LVVKbEszSEJpZ2FfUzB3STl6TENRSmZtNmc0ajlVWA?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-5be147c868505138",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Newswav",
+   "title": "TXT Kuala Lumpur 2027: Steal the Wind Tickets, Prices and Presale - Newswav",
+   "text": null,
+   "time": "2026-12-11 10:00",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYzNkelE1ZVRJQ0tySkFDamROaGpoSHUwWndnY1Nra2RfV0s2d25TeTFMbmRXQmJCbmhSMVpZYUotaERvaERBRmRhbDlzWWl5VTdIOGE2WlEyUDZfN3pfaUhLUW0zblkyWUdBUGxKRzlQZURFUXgyM3dYLVE4TWRFT3Z4VkpfN195VGhlekw4Y2NVblIzeEJYc1VvMGt0VzIyRi1pbWtJYw?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "artist": "TXT",
+   "artist_fans": 10818,
+   "artist_region": "欧美",
+   "artist_photo": "avatars/a-3a9f3478bc9a.jpg",
+   "hidden": null,
+   "listed": false
+  },
+  {
    "id": "news-d76e211430eb4689",
    "kind": "新闻",
    "country": "MY",
@@ -8358,6 +9078,24 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQdFBRdW92RDlkSk9qUjJHX2xPYlJLa2lwZGpvOWRtSTEtY0xGdkJwZEV3Nl9iLXlKZXVTTUdaZlpVV0FuaHQ0dm5XRFRIejltYjRMaVpONGI1dnpfdW93emVqMEEwR05sS0hMcVlMUQ?oc=5",
    "hints": [],
    "first_seen": "2026-12-11 13:56",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-9e33331f89a0745f",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Media Selangor",
+   "title": "Awas tiket konsert palsu, BNM dedah tiga taktik penipuan - Media Selangor",
+   "text": null,
+   "time": "2026-12-11 06:02",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mbV9la2ZRQkg4b2UyLWNkbXlIOExKdmlUUDRyZlBqOE14YTNFS0dYNEVoLVVlZVF0a3JwU084SlRickczdDdhOC0xdktlcWdvY2tpLU9B?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
    "matches": [],
    "sale_times": [],
    "status": "rumor",
@@ -8401,6 +9139,28 @@
    "status": "rumor",
    "platforms": [],
    "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-70535830057e9e82",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Vietnam.vn",
+   "title": "VTV mengadakan konsert percuma untuk lebih 30,000 orang, menampilkan HIEUTHUHAI dan Ho Ngoc Ha. - Vietnam.vn",
+   "text": null,
+   "time": "2026-12-11 01:01",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNllkWnA4MThrSmdITVVwN0tFRk5YbGJjZkdQcjBzUVlmN1l1RFNRel9wMzRTUVUxSUJ4dks4bHBDSWx3MDJVRWlZWVBOd3ZjVTlLLWZoN3RrRlZoXzZMTXljX1NIcWo0VXJUdFpGM1RCVzAwSzNtZkUzU2ZSb2JPamliM3FIbzhuNV93dVhCVEFMNDVoV1BDNFd4SQ?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "artist": "Ho Ngoc Ha",
+   "artist_fans": 7070,
+   "artist_region": "其他",
+   "artist_photo": "avatars/a-b837cf2e5a88.jpg",
+   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
    "listed": false
   },
   {
@@ -8621,7 +9381,7 @@
   {
    "id": "news-3c38e08009dfd68f",
    "kind": "新闻",
-   "country": "SG",
+   "country": "MY",
    "from": "The Star Performing Arts Centre",
    "title": "Siti Nordiana x SPIN : “Selubung Rindu ” Live in Singapore - The Star Performing Arts Centre",
    "text": null,
@@ -8638,6 +9398,24 @@
    "artist_region": "其他",
    "artist_photo": "avatars/a-76750adf950a.jpg",
    "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
+   "listed": false
+  },
+  {
+   "id": "news-8a9837a37d60a41f",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Vietnam.vn",
+   "title": "Pasaran konsert Vietnam lebih hangat berbanding sebelum ini. - Vietnam.vn",
+   "text": null,
+   "time": "2026-12-10 16:00",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54YzJDTERTQnJ2dktmQmFCSEtwR0g1T2pxYzZHdXI4d20xM1ZDQlFFdUpXSzMzM0lidjFoT0Rfd2MzZG1jbU9zMGxQbTJ6Y1pwUGdVOGtHWWdaSzl0V01WWnFVOFpyQ25tcktoRjJZTXpuem9tcW8yUw?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
    "listed": false
   },
   {
@@ -9172,6 +9950,46 @@
    "listed": true
   },
   {
+   "id": "news-6b0d44fc647fe7db",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Vietnam.vn",
+   "title": "Konsert V 2026 akan datang ke Selatan Vietnam buat kali pertama, memberikan lebih 30,000 tiket percuma. - Vietnam.vn",
+   "text": null,
+   "time": "2026-12-09 16:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXN5U1RkQktHY0poaV8xVVVpN21YbVNXX1FLWUJuZ29OeThQS3pSUEJpUTRMMnJVdTRaLXVyVWVYWHFGcEcwNTI4STJiVmY4ODd4eHFKQWVrVUc4RVMtVWJTMDV5ZmVXcEpRY2VmR2ZoSzNNTUROLUZDTWlvakFPODRrTUtLcHg0OC1KX3lJVkZnbkk?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-abdf4d4f11d0332f",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Vietnam.vn",
+   "title": "Konsert V menawarkan kemasukan percuma dan menampilkan 20 artis termasuk Ho Ngoc Ha, HIEUTHUHAI dan Phuong My Chi. - Vietnam.vn",
+   "text": null,
+   "time": "2026-12-09 16:00",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdkRNTXM0azBXeUJVZ25qVmFodXp5OGxIdHNTUUg5cEFldzltUFVxb3c1X2NNVUJGaEU0VHNEeDFXSzRIMHVtdXduY2hib2ZqcXZyeE1YcjlmVGdIV1ZoSERtZXJLTXd5WHc1UW1GX1BmY3dseU1aV2ozOUJDM0Nka2UwT3FYaGo5LTMwQVcza280S1BheHoxdXNsVFNnQlpmMkVLMXVmTlY?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "artist": "Ho Ngoc Ha",
+   "artist_fans": 7070,
+   "artist_region": "其他",
+   "artist_photo": "avatars/a-b837cf2e5a88.jpg",
+   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
+   "listed": false
+  },
+  {
    "id": "news-b1f2851bc1a42b66",
    "kind": "新闻",
    "country": "SG",
@@ -9328,6 +10146,26 @@
    "platforms": [],
    "hidden": "认不出是哪位明星（待人工或 AI 分析）",
    "listed": false
+  },
+  {
+   "id": "news-9b6535be8bcf7b50",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "诗华日报",
+   "title": "en王翊恩“LISTEN”巡演大马站 延至明年2月21日移师云顶加码福利 - 诗华日报",
+   "text": null,
+   "time": "2026-12-09 09:09",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10LUpBeHFqVFlCMktjYVZBb3pNT1BMdHlSRUpVSnVJSEFKa3VRR2JYRkQ4cGJ4d0dUZzhUZGRUa3VPaVBkY212S2JiRGJaUQ?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-11 23:21",
+   "matches": [
+    "fantopia-m460t0qz"
+   ],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": null,
+   "listed": true
   },
   {
    "id": "news-cab2ecc736575ca9",
@@ -11602,12 +12440,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": null,
+   "listed": false,
    "artist": "EDGE",
    "artist_fans": 45779,
    "artist_region": "欧美",
-   "artist_photo": "avatars/a-a0f2c69a18ea.jpg",
-   "hidden": null,
-   "listed": false
+   "artist_photo": "avatars/a-a0f2c69a18ea.jpg"
   },
   {
    "id": "news-19e9e8639b309cfd",
