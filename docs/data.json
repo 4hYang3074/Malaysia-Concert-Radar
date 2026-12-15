@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 18:07",
+ "generated_at": "2026-12-16 03:38",
  "health": {
   "GoLive": {
    "ok": true,
-   "count": 7
+   "count": 5
   },
   "Fantopia": {
    "ok": true,
@@ -31,12 +31,12 @@
   },
   "Google News": {
    "ok": true,
-   "count": 146,
+   "count": 140,
    "error": null
   },
   "东方日报 娱乐": {
    "ok": true,
-   "count": 17
+   "count": 16
   },
   "人工线索": {
    "ok": true,
@@ -106,21 +106,60 @@
  ],
  "watch_artists": [],
  "news_checks": {
+  "B.T.S": {
+   "checked": "2026-12-16",
+   "country": "SG",
+   "deep": false,
+   "soldout_news": {
+    "title": "New wave of BTS’ Singapore concert tickets sold out within 35 minutes of release - The Straits Times",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWNRMWZlYUdjaXRZcm5sUjRjTGFmTHZmUXRPTHJqVFl3amJDaklaWTFTTUFZRlU5QVBsTXBKcW1iUV9rVVBGcjRlR3hxUlJHSml5R1BkdmdoVUp6bFVzLXJwX19rN0JhbXJrZmN3SjVVTjcwaFRGYTdNU1dkc0NrSkRvX0VqeFdxTmJRUGNYWTE1cFZ0LW1kaGJFdjdFR1lyOENBZ3NzYjJERGkwN0FBWDg1Mkh0Y1YzUk9QY0xmbzJMRWp1dXc?oc=5",
+    "time": "2026-12-01"
+   },
+   "opened_news": {
+    "title": "BTS新加坡演唱会新一批门票开售35分钟内售罄 - The Straits Times",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWpDX1c0QXo4UlVuYmllTk9rUXQwSEVGeVc5RWZzX0RfS3o4cEpPeTZsTTk0M0ZQZE12T0E5YW9nX1BpZmpsUm0zNVlnREVOVDlId2c1dFU3eDluc3BJUTZFb2ZSNnBUMTRwRDRoRGNKc1lXWUpiMXNQbnA3MUNRSktvSmJka1hOV25RVVV0d2REOWg1NlZtRE5jamNaNzdqbld0UUdjQUxIdGZsMGdRM3hzdU1QRFcxQmtaT0V6Q3BrTnR6dFI5WkFCcEVyWVFX?oc=5",
+    "time": "2026-12-01"
+   },
+   "count": 42,
+   "top": [
+    {
+     "title": "BTS in Singapore: Ticket advisories, bag restrictions, concert timings and what to know before going - CNA",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYThVMURUVzVPTURpc2hZQ19rMnRQSXpsQS1XWFYwbl9DZ2FoaFRpbWJlek9wVncxYjZqbnN1VUZ6aEpHeUFoS0QwLVFTVG9VcXJRZzY3NlM3Tk9JaGtWQ09QRENJSjE3LVNtVUx1c1NfNkl5YnljUkcyOWJLdUVqeUtkbDdLVnpQZmxtdVIxdTd5U3Y4R2dKaXNuTHhGZGt2elpnRnlNNmxkbkFLTmNFXzc5enpmMjNvcnpwN0JGVlp5ZS1XMVE?oc=5",
+     "time": "2026-12-15"
+    },
+    {
+     "title": "BTS arrive in Singapore for concerts as V shares farewell photo from Kuala Lumpur - 联合早报",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmQ3QU1sT0xuaFFDX0k0Z3BqY3RwMDRwNUV6R0xmb2IyVVd5V1lQdjJaNmNEUkN4aGhlRE5nemVNOTBJTnloUkN3cW9uVzdIajFBRTNkcG82SmJnbW5TME5XTnJhNzdLMFVIWXc2ZVpoRlBPcm5oVnRmSmdWcFloblFGR3k1bWRzX3lVekRJalc1ZG42b0lpdG4xek16ZTF1TlF6WFBQSmZRZ19EWWc?oc=5",
+     "time": "2026-12-15"
+    },
+    {
+     "title": "BTS to close Arirang world tour with record 7 concerts at Tokyo’s National Stadium in April 2027 - The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcGtCaEJPQkpsdFg4RkFQY2lKTXpSemczNW5QOHEtbWpiRmNxNnpvOGtza0Vrbi1QNloyZFlqZ01RNk1WMnYzTnBuakNMN24tLUE2THVpOFV3V0J2bkhFeThNNFNrTXJ4RDg0eXZOa1JuT1NfYmdxSjZMOUlOSnpuQmpQY2xuMzBVUFlFcmN4U1VQQTY3SGowbTJrRV9Zay1Ka1pxdHRBMy1OX0FhY3Bhanl1Szh2WENzSF9xZXVtb1lYQ2dkVVZVOQ?oc=5",
+     "time": "2026-12-15"
+    }
+   ],
+   "platforms": [
+    "Ticketmaster SG"
+   ],
+   "sale_times": [],
+   "added": false,
+   "added_news": null
+  },
   "F.A.N.S.": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": {
-    "title": "Malaysian BTS fans go all out to turn Kuala Lumpur purple ahead of this weekend's sold-out concerts - CNA",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0swUDNXQmtvdFk0c3NYanRQaVh3TDhBdVgwQWY3cTN4MkVhT0lTYzdHQmxRYjA5azZFOGFNLXlWb3dxS1ZMdU5lc1pfOEt6SVlKbk5DR2hPaTFjVFI5eEpaZlpTaHRRSFE4ZXNQZ1RwbXVfa0NSZEpNOC1fM0JhU0l2elFxOGxaMjR4ODN5eDhwTzVOLW5KRlQweXIwZGNTS2JJOVh6VTdIWVJQb0Z3RHF6ZC1DcWM?oc=5",
-    "time": "2026-12-11"
+    "title": "The Weeknd’s KL presale sells out in two hours, fans gear up for next battle - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00THFHV1pHYW9mTjRwUXdsZmVFTjh0X1plY280QlcxVkdDal8yWGxNZ0ZIZlhXczYwZ0t3THBmR3A4ekd3U2pqMDlqWnFTY01oeVE1ZWRjMzBFTWxLYlY1aTgwM2dkRXZ3Zlp1MjZSU3hkRHpnb0JBVEZqSUJldHc?oc=5",
+    "time": "2026-05-18"
    },
    "opened_news": {
-    "title": "‘When the buying stops, so does the scamming’: Live Nation Malaysia cautions fans after reseller sites list BTS KL tickets before presales - Malay Mail",
-    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOVHdydmk5RlZpWDVLYVpYZFNlQTE2d0JIQmZvdTBFRTFZMTEtZGlCbFFMa1lCUi11RXk0TXF6TS1jZlUwaWs4ZVlTN1pfZTZPZHBtdzM4Q3gxVE5OMHBaNUEySWtSR2tkcm9fNkJvWGNDbEFfN2dNLVBzLXdZak13cFJCTEhnX19VWkhoSTZQbFV2NVVQTkJsMHh2WklyOW45ckQ0Nk9MLXNwQWtVdFRsSXNBZFFEblI0d2U0RjdRMFh0VjBtcXZzWExrZm1FT2lIYThhUlM4QWhTcTRtRG93RFJRZjloYW1iWDVnbkVZVEd5bGNoMlJTOHQwcnZKbTdObjhpR2FIdHdIS3IxUmxBSGhUY01Xdjd4YnVJ0gGgAkFVX3lxTE1RQ0NHVUV5MHE5REhUWTlUeWdkblR0M0NwTlA4cDRQaWs4MG9pX2Z3SWFRLXRVajdwcjN6aS13b0p0QlJhQjVYMDlvRElmaGo3bF9UdmI1dTYxcmxiOUs4WVZ2NmtTYld2elFFc2R1RVEwVzEwc2dLZ1lfeml2ZTB4bWN3bmlNVXVBaEtOd3Q5OUJIQzhmekxMZFJMOUFKaWV6bnVHVGVxdTdqOWtodERpblM0WFNLZHBWWXpSRU5EUjJBSlFkVkplMUVzdzAyWElzSU9YQXdPM2IyU0tPbnluSVBic3RaTWxUeF9LeDdUc3IwRzZvVk94Q1Yta1FsSUIwbUVzZlotVmVoUTJoVFZBQUFTMHRQdXRCV1lYbEdDOQ?oc=5",
-    "time": "2026-06-03"
+    "title": "The Weeknd’s KL presale sells out in two hours, fans gear up for next battle - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00THFHV1pHYW9mTjRwUXdsZmVFTjh0X1plY280QlcxVkdDal8yWGxNZ0ZIZlhXczYwZ0t3THBmR3A4ekd3U2pqMDlqWnFTY01oeVE1ZWRjMzBFTWxLYlY1aTgwM2dkRXZ3Zlp1MjZSU3hkRHpnb0JBVEZqSUJldHc?oc=5",
+    "time": "2026-05-18"
    },
-   "count": 42,
+   "count": 43,
    "top": [
     {
      "title": "BTS Breaks Malaysia Concert Attendance Records With 184,000 Fans At Bukit Jalil - MYC! Malaysian Youth Community",
@@ -143,45 +182,8 @@
    "added": false,
    "added_news": null
   },
-  "B.T.S": {
-   "checked": "2026-12-15",
-   "country": "MY",
-   "deep": false,
-   "soldout_news": {
-    "title": "#SHOWBIZ: BlackPink's Lisa joins BTS backstage at sold-out Bangkok tour ahead of KL shows - NST Online",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNFNjbFIxbDczYUhEZlB4TTFfdG5oTU55UlZ5QnVCVzhPNS13Q0Vpb012WHN2X0NLS0ZtZEZNNTB2YndXVjdnMklram9LVUdKZ1VJR0F3dmlWV1UtMllnc2NYLWpDRFVoTVAxUllyckFtakFyaWI1UHF0cnQxZGgwd1NjamhKb1d6WTlmYlBPaWFZNGt2M1pkYlFvSHFLWTM2REtYRkllUHNhZmNzcDVDRk1FVUJQd3pGZjJGR0hR0gHDAUFVX3lxTFA3MkNhVV9kMUFtY3NRdmFVZDhsNDdoQnFZdHF3T2tzSkFTZ3FqT2lCV19pYk1rdVFKTnpDcm1pT3RIa0ZUR2l6VW9RdTRCVjhrVlRCN1diWXFnNnNsWlQ2VFZDSkhwM3hDUGxqNENScmtGbElJR1ZrME5CRUUwdUpiS2RGQnBQb1A2M2Zvel9PQ2JPRHBCcHFJYmJTUFdJc3FjWDhaT0ZJWnlRcTdkdG1JajN1ZnF6cm9NdnM5WGVkSk5ubw?oc=5",
-    "time": "2026-12-09"
-   },
-   "opened_news": {
-    "title": "#SHOWBIZ: BlackPink's Lisa joins BTS backstage at sold-out Bangkok tour ahead of KL shows - NST Online",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNFNjbFIxbDczYUhEZlB4TTFfdG5oTU55UlZ5QnVCVzhPNS13Q0Vpb012WHN2X0NLS0ZtZEZNNTB2YndXVjdnMklram9LVUdKZ1VJR0F3dmlWV1UtMllnc2NYLWpDRFVoTVAxUllyckFtakFyaWI1UHF0cnQxZGgwd1NjamhKb1d6WTlmYlBPaWFZNGt2M1pkYlFvSHFLWTM2REtYRkllUHNhZmNzcDVDRk1FVUJQd3pGZjJGR0hR0gHDAUFVX3lxTFA3MkNhVV9kMUFtY3NRdmFVZDhsNDdoQnFZdHF3T2tzSkFTZ3FqT2lCV19pYk1rdVFKTnpDcm1pT3RIa0ZUR2l6VW9RdTRCVjhrVlRCN1diWXFnNnNsWlQ2VFZDSkhwM3hDUGxqNENScmtGbElJR1ZrME5CRUUwdUpiS2RGQnBQb1A2M2Zvel9PQ2JPRHBCcHFJYmJTUFdJc3FjWDhaT0ZJWnlRcTdkdG1JajN1ZnF6cm9NdnM5WGVkSk5ubw?oc=5",
-    "time": "2026-12-09"
-   },
-   "count": 60,
-   "top": [
-    {
-     "title": "World-Class BTS Concert In Bukit Jalil, Record-Breaking Attendees But Rubbish Everywhere? - TRP | The Rakyat Post",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHJ3VC1OV2c4aVlJNWcxU0xkcThaT1pYNXBwSlVxb0tEVWxFalFqMk5Fb1VMZW5TMWMxU0gxNmI0M3lSR3lqOHFsRDZITnhmemZ3QzFOYzVOVjVySlRhWDRmajlSazVfcDB2dnhxMWpLRlE5NVl4NWZVbXNLd0NJVEMySnFuWHJ4UElXdjNyRFNVdHBjcjRxa2U2YTlTLUUwM0xucVdKa1I5SkhJdTQ5ZkVuX0gzMkxFZjZUSnM5MDhuY0Z2OFpVaXVwOWk5MC1YZ1E?oc=5",
-     "time": "2026-12-15"
-    },
-    {
-     "title": "More Than 180,000 Concertgoers Attend BTS’ ARIRANG Concerts at Bukit Jalil’s National Stadium - Newswav",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMkljeUQySEZ3SE1Jb1hsTDJycElscThaQnA5cGxIQnJtVFJPSEpDMXVXbHlXVUw3cURpdmpUN2RJMnQwS1NBT3dvOHBERzFScm1mWUx3b3VfR2YyRG1FQkhrLWpOMDQ3ZGstZ2ZTejd5Q1NSXzB3eWJ5eVo4LU5SU0RUTlF3d25aMkZRZkszdDJlTjVYR01RcHp5ekJLNEQ3UFhkVjNsTXFhRnExM0d2UVUya1pQSTQ?oc=5",
-     "time": "2026-12-15"
-    },
-    {
-     "title": "BTS Breaks Malaysia Concert Attendance Records With 184,000 Fans At Bukit Jalil - MYC! Malaysian Youth Community",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHd6aGdyVlFNSUx5a2pSeWNqUG1VUTduVGh1cXdHNHZIYmtodG5WckVud0FaejBrVjZ1QWp1bVNFTHpuZTYzS0lIeVdJR1JSOGhxRkRGSTRxUnVOOWxibjN2V1FOQnlPNkNxZzlhOWwwTk8tcDBwN05ZbHk5OHNoMWdPUHRFYVhRa1IycWNHZ0VhOVJLNkI0VkVKcTlVaGRmSnJJNWRDeVdkLVk?oc=5",
-     "time": "2026-12-15"
-    }
-   ],
-   "platforms": [],
-   "sale_times": [],
-   "added": false,
-   "added_news": null
-  },
   "Logistics": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -210,7 +212,7 @@
    "added_news": null
   },
   "FIFTY FIFTY": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -239,7 +241,7 @@
    "added_news": null
   },
   "Jimin": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -263,12 +265,12 @@
    "added_news": null
   },
   "Jackson Wang": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 20,
+   "count": 21,
    "top": [
     {
      "title": "(Video) Jackson Wang Spotted Hanging Out At Kyo & Luck Bros Kopi After KL Concert - Hype.MY",
@@ -276,14 +278,14 @@
      "time": "2025-10-27"
     },
     {
+     "title": "Jackson Wang returns to Kuala Lumpur with second solo tour - The Sun Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaVR2UkVTbmN4T3RFN1ZMTDJGOGlqVzVjSEN0UkRFX3BXX29Cd002bFU3eVB2QzR5Y3ZCUmVwOW5YVjBNMVdveG5DQUxFcTJ6NjNVcklOa25MM2xQYnVTM1VBdzl0SEdOb3lJTFl2REhxdXBITXJxNGtIVmpWLUV6UTQ2WUFGZTlFYW1NOVZaVlBjbTZVWV9DcWFBVnpEbUk?oc=5",
+     "time": "2025-10-25"
+    },
+    {
      "title": "Jackson Wang in Malaysia 2025 concert guide: How to get there, setlist, and more - Lifestyle Asia Hong Kong",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQend0ZG5EcXJsSGtKT1MyTGZCNGQ3UmRIZzkwOGFKTVZaSk1WVXpwTUhQVS1zQmdxRDhlaGxrZlhLNFZEQWFMcTlRTHpRSW1qdlREUy1uZ3huMWd6TlV1aEd1UGtkaXozRDF6amprbXBwbDJ2aGs1MEpSZWRfdFMyZmdrT3daUGtwQzNLY3VnamIzZWxGRG5xYjNYNWtkdU5Jb2YyNkNHYWpuTDY0cU9sT25JU0U5ZDNIUFJNV1lCQzJ0d1YxM29sYTNQSG16UEtmRUHSAdcBQVVfeXFMTXlDV21VUkZDNkNjSGNsX01JR3JHMjVCV2JfSG5XODEzZlktNS0takpMUVJzaVpUU2FoRkZUSU9wQk9XVjdpRWctanJLVmlPY0tZSDhDbXczS3ZLLS1lSVZGejNtS2pKdjRZcFloSEhpbURIZDBZRU5yWXpEXzNpbk1rY3FRLUw0cFFvZ3BxZGxaZzZzX3RPVHdnZkR4T0JsMWNuTUppdDJ0VkJoOW1yS0tBSTg3Vks4eXNhZGt1LTdJZm0wV0JtWlkyVEFGVU9nX2l4NXZYS0k?oc=5",
      "time": "2025-10-17"
-    },
-    {
-     "title": "Jackson Wang Malaysia 2025 Concert: Venue, Ticket Prices, And Everything Else - Travel and Leisure Asia",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOci03aGNNLXZiVmV4TWh6U3JpYzhNUEJ6cVZtVzFLTnRUZGpIQV9qd3NWZE02Q0d2R0s2Vmc2aTJ5cEtndWNfcTBwVDV0RjR4Tjl0OEtSZkhtN1ZVT0ZYMWlCU1N6WEZLWHRkckRCdHZ6X2ROcVY1b3NWT2kxTld4SWliNEtxOG5PdlYyeWNqS2dTMEZkbVg4VWh3eTF3N1FoalMyRXlPTDJCcEQ1Q0NxSFFyNk1DTWJ3d3NGb9IBwgFBVV95cUxQZ2o3X19RY0pBRXlLbjRGRko0SDBIQ3M3MHcyajVPYTM4ZW1mTlRuUTVPcVA2SUJEZVN3N3NiYmJSZ2xPemEwYUplcTkzc0N3ZGlITV82ZjN0WFMyRHRjSTlzdW1sa3ZudlBYajRfWnFzbVdLQjNoc0lOTklhYVptWUpuZnhoLTNXZVZDLS1yNWZRLWpDVFZaTnRxSTI4M1RFaFNRVnVTSHh3YlFERWNVQzg1S1dIRjVhdU53T0tvQUJtdw?oc=5",
-     "time": "2025-09-18"
     }
    ],
    "platforms": [],
@@ -292,7 +294,7 @@
    "added_news": null
   },
   "VND": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -305,7 +307,7 @@
    "added_news": null
   },
   "June": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -334,7 +336,7 @@
    "added_news": null
   },
   "Dark Horse": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -353,7 +355,7 @@
    "added_news": null
   },
   "Coldplay": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": {
@@ -366,7 +368,7 @@
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV01xZFI0M2pwSkxBdFpvZUNidktkcXc5M1lvUHh5OWJqUVd2SnQ4WkV4d3pzMnRhVWY5SjNBV2JCeTBhU3ZkRlVtSUZuV2FPaE9FU19MUFZRNDVKekJ1UlJpLUx6MzZjcHF5TXgzMVVmNjBxZXNUYkpmdVVLdS1GalJCSVhheldtRjAzQ0Z0Y3BmQkp1dE1uYllkakd5QkpqN3laNHVKSXNOeGtZQmgyS01ndnRiZG52ME1xbWVwdjJHWGo0NjlvY3dDZkJMa3Zy?oc=5",
     "time": "2023-05-12"
    },
-   "count": 68,
+   "count": 67,
    "top": [
     {
      "title": "首场9.2万观众雨中朝圣 BTS大马演唱会人数破Coldplay纪录 - 娱乐 - 大马娱乐 - Sin Chew Daily",
@@ -394,7 +396,7 @@
    }
   },
   "Bruno Mars": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": {
@@ -431,12 +433,12 @@
    "added_news": null
   },
   "K-Pop": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 7,
+   "count": 5,
    "top": [
     {
      "title": "K-pop concert Malaysia - TRP | The Rakyat Post",
@@ -444,14 +446,14 @@
      "time": "2026-12-14"
     },
     {
-     "title": "K-Pop Girl Group KIIRAS To Hold Their First-Ever Fan Concert In KL This January - says.com",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TeTVHM0lzNFA3RHZ0NGpLMVM0dzk0aEFhcXNScDFZcHhrcWh2aDhQMUZ0dkZHcFlXbWNNOHp3OWZXY1Z0ZWE4?oc=5",
-     "time": "2026-12-09"
+     "title": "盘点登上TM Stadium Nasional KPOP艺人！BTS、BIGBANG、IU接力开唱！ - Newswav",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ2hCOFZTZWxqRVB4TTFqZHBvSWRaWXFRWnI4ZjZkUFhoTHYyeHB1Z0JVcnVxM0hCTi15ZWh2ZkhOazZGU1k0SE1rR2laQlBCekZGY1RGRGV6N0gtQ3h0dG81R1dwOVRYVjVWVGF5OWpYQXdNcHVUSXNFcG1UN212TEd5eGtGTUhMWDg1RzF1eXMtekJNbnpyczVpbmUtZDI5akVqTHFnOVZYcVlVa0RrOEdmemtnTXVRV3F2T3dGOU8wWUtCc3U5cHFZREE0bDBaN0Y4TTkwS0h2RnlDbkJhOFN6RE8wMmx5SnBINF9RZ3oxSVVfY1VrUDBPSDZmRGc?oc=5",
+     "time": "2026-11-24"
     },
     {
-     "title": "#SHOWBIZ: K-pop queen IU confirms two-night March 2027 world tour concerts in KL - NST Online",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQlJtaS1lS0NxNVhGQ2FWMmFtVXZlUm1GcnBQd1M5UjM5d214NkZ3Y0dEZUVzVEtVdkE2Q1pKaEtZS0FGRlo1R2diOU1hT3hnUlhDQl9BLXUwMkdmVFRZa2NyR0FLSlJXQ3YtUGltODhHdVNHQzBZcFVmTTM2NlBmc2Y5YktkaUNJTWhWbnp0R0psVGN5bXRoUnpoU0Z6NmNZa19GbjZmekpBUXZjSHc2WlJ5UGYxdGRBdm5R0gHAAUFVX3lxTE9mblZZZEZkaXVqbmQxQXNXcGhvYzZiSHYwSXNGb0NVYVpZSTJPRlhzWGVBNFFURGJQazZ5QWVsUktPc1dtNDExWm4xT0VlaEJVbXNuSEh0Z1cwNEd2WndoMXhJendGYlg2VmNGTnNyU1RjWExVbjVKeTQtekp5QURCeXJqc0cxSXNLaFZVUHdJdjVYbENHTE9YNHZhZUhrUU9OWW1DMWxpR0YxdVpTcDZmeTdlMmpLNzdsTzBDM09UVg?oc=5",
-     "time": "2026-11-25"
+     "title": "#SHOWBIZ: K-pop stars NCT 127 bring 10th-anniversary tour to KL in January - NST Online",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVG9rUVQ2N0VPYUU3Y2VtVEZpcE9CTkprZWRZb1N1QkR5N053cjFTcnozaXRyQTdmV05HY3Y4SXhUXzVvYVQwS29uUHVvSlNlRVpUbnI3akpWZmpmdDFOWEFFRVVwZ2JkeGRqR1RxbHVTOG9IWlZCQ2JXdmQxOWpfbENkeEkzWGhXWlRMUG1YUkpNeGc3N2hvcVJoYzZfd3FYa1J3d1NPUTNTa1VVclF3XzZCaVpBU05fV3dkcnE3MNIBxAFBVV95cUxQRktSUmtBVFZtWGxOX1RoeURvQWR6V1RqS2JUMURzeEhCR3JVNmJHZzB3R05zWjhLZXRBQXBXNUMtLVBQYlRYNmFEUm5MVmpteHIxX2hCMUVIV2dDTHlxRjdBaUdjOU11dTN5MDVGczZIRVVHX25Mazl2WlV3Y3VGOU5DS2hOTmFwZ2VqMnBWYmU5V2NTSEUtNFUydFZNSTROc1BoOUg3Nzl4TFEzRVNIT2dQaXNFVWxxTGJnZ3VBM3ZORnJW?oc=5",
+     "time": "2026-11-14"
     }
    ],
    "platforms": [],
@@ -460,7 +462,7 @@
    "added_news": null
   },
   "Azealia Banks": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -473,7 +475,7 @@
    "added_news": null
   },
   "Limp Bizkit": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -502,7 +504,7 @@
    "added_news": null
   },
   "TXT": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -525,7 +527,20 @@
    "added_news": null
   },
   "Higher Brothers": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
+   "country": "MY",
+   "deep": false,
+   "soldout_news": null,
+   "opened_news": null,
+   "count": 0,
+   "top": [],
+   "platforms": [],
+   "sale_times": [],
+   "added": false,
+   "added_news": null
+  },
+  "Jana": {
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -538,7 +553,7 @@
    "added_news": null
   },
   "Yahoo": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -547,7 +562,7 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM1Qweld0U3dialZRLUFMamZzRFRqVDJaSjNqcTdyNkR6c3pYcUdKMmE5LWJZTVhiT2ZGc08tRDFsNndvTUh6RDNNNWNqSWQ3TllwWW5VMEQydWczT1VrME91VTVRUXpfVlpsX3ZlaEdiQ0RFb1hRT0xmaVZIT3pOVDgxNWY1WS11?oc=5",
     "time": "2026-10-07"
    },
-   "count": 22,
+   "count": 23,
    "top": [
     {
      "title": "KL’s over, Singapore’s next and Japan’s waiting: BTS keeps the Arirang party going for a record tour - Yahoo",
@@ -571,16 +586,21 @@
    "added_news": null
   },
   "Avenged Sevenfold": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 1,
+   "count": 2,
    "top": [
     {
      "title": "Thai teen rocker Nene Royal wins over audience at Avenged Sevenfold’s Singapore concert - The Straits Times",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV2QzdXNRbTgzRUpkOUl1Tl9LM043MUEyeFRuNld0SVpXNW11SXlZaHZoN0VpS2RjRS1GWC15YzI0RGtTT1l5bkpYTGhqWnE3ekotMEpublZKRDhtZmxYdGZaWDM3ajh4Z2RmT3c0cGZBNERaYXhBbUF4T2ZtaDFCdmNzeTJ6bndraHhQd1FGZ1FRRDhKY3ZoVnM2RnFibVlTaDJEVmpFQUM3QkdUZHVlRXh6UVRtdmxBaG1Bd1RZemdEVTlhMXoxc1lnTWdJTWYyTkh3X3pJZ2pjT1U?oc=5",
+     "time": "2026-10-13"
+    },
+    {
+     "title": "Nene Royal performs on stage during Avenged Sevenfold concert in Singapore - The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VbUlQMXg5SGZPWC03SDBXeUgyRjg2aTRDbEY2Um9oLXZMaEg1SGNpR3RnaHdqdW5oYUgxeTVYclB3QXFLUTFmSnVLaVdHWlJLSXBicFFEcDRBSGtMY3c?oc=5",
      "time": "2026-10-13"
     }
    ],
@@ -590,7 +610,7 @@
    "added_news": null
   },
   "RAIN": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -603,13 +623,13 @@
      "time": "2026-12-12"
     },
     {
-     "title": "Rain阔别2年重返大马 明年410吉隆坡开唱 - China Press",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNDBpYXNGaUVuSXA3TTlKZ0NLako1WUtBQTJtYzAyYkF4QkIwZmRDZndpWGxTUlFSNHlHek15dF9VU3FiQ29mOUp2YUVNc2l2R0x3XzRjdmRubnkwQUlKRUlOWl9fa1JaUC1meGx2eFM1WEJQWlN1Uy1oN3hvbWtZWXZvMWE1X0hrT3hCMjUxM1lERVZ6X3h6c3R6YnhaYThkWGhjeVFxRDZwWEFQTWxWYkM1UVBjZGZHUEF2QXVWaWdQanRTSEFyZlFMVnl6cUUyQV9wX2pYME1BdjhWLThkV0R6UlVtRVRuUVdldjQtYU9Kd0lQUGFRMHNVSXN5SlFpT1FJVkJB?oc=5",
+     "title": "时隔两年再来马开唱 RAIN明年4月会大马歌迷 - 马来西亚东方日报",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nYmp5a0tTUGVQTHVuT2FRRFc0YWxNTXVYTE5CVlJHVzN2WnB2d2tZWk1WSFFyQXhMN1lZcWc1SHpXRXFSRjh1bWhqRndISEk5VkJxNmVZbmdocFM3ODRyMnBNUWo4alY2ZHRJdDNmUVVTdnVLb1FlbA?oc=5",
      "time": "2026-12-08"
     },
     {
-     "title": "时隔两年再来马开唱 RAIN明年4月会大马歌迷 - 马来西亚东方日报",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nYmp5a0tTUGVQTHVuT2FRRFc0YWxNTXVYTE5CVlJHVzN2WnB2d2tZWk1WSFFyQXhMN1lZcWc1SHpXRXFSRjh1bWhqRndISEk5VkJxNmVZbmdocFM3ODRyMnBNUWo4alY2ZHRJdDNmUVVTdnVLb1FlbA?oc=5",
+     "title": "Rain阔别2年重返大马 明年410吉隆坡开唱 - China Press",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNDBpYXNGaUVuSXA3TTlKZ0NLako1WUtBQTJtYzAyYkF4QkIwZmRDZndpWGxTUlFSNHlHek15dF9VU3FiQ29mOUp2YUVNc2l2R0x3XzRjdmRubnkwQUlKRUlOWl9fa1JaUC1meGx2eFM1WEJQWlN1Uy1oN3hvbWtZWXZvMWE1X0hrT3hCMjUxM1lERVZ6X3h6c3R6YnhaYThkWGhjeVFxRDZwWEFQTWxWYkM1UVBjZGZHUEF2QXVWaWdQanRTSEFyZlFMVnl6cUUyQV9wX2pYME1BdjhWLThkV0R6UlVtRVRuUVdldjQtYU9Kd0lQUGFRMHNVSXN5SlFpT1FJVkJB?oc=5",
      "time": "2026-12-08"
     }
    ],
@@ -619,7 +639,7 @@
    "added_news": null
   },
   "Eve": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -632,7 +652,7 @@
    "added_news": null
   },
   "izna": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -656,7 +676,7 @@
    "added_news": null
   },
   "Asia": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -685,7 +705,7 @@
    "added_news": null
   },
   "Tiffany": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -704,12 +724,12 @@
    "added_news": null
   },
   "EDGE": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 12,
+   "count": 13,
    "top": [
     {
      "title": "Tourism Malaysia steps up promotion in Asean, long-haul markets for VM2027 - The Edge Malaysia",
@@ -717,14 +737,14 @@
      "time": "2026-12-10"
     },
     {
+     "title": "SC rules EPF, Batu Kawan not presumed to act in concert for RM940 mil CCM deal - The Edge Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTSjBLTm9pTE5NMTdoZktzUU5PdHR5c2tEd2s4R1oyRnYzeDB0WC1mbE81d3hjX3NjWGE1TlFCX3FOY053NjZNWjZycFF0VEUy?oc=5",
+     "time": "2026-12-04"
+    },
+    {
      "title": "Business Of Sports: Life after LIV: rebels find refuge on DP World Tour - The Edge Malaysia",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uV2dmd0FkTWVtRjN3dnlRVXJiR2JERW9Qbnl1ODEyenVMYzc5UTRlU0duR29EU1FLZUR5a0NRdmpEcks1VGVvV3N1UndGLUV0?oc=5",
      "time": "2026-12-03"
-    },
-    {
-     "title": "Anwar takes Macron on informal tour of Petaling Street area - The Edge Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TMThBUFFwcGpXMlZQOEx5ZWE2ZllzSTRZQ3dsTUg3YTQxTEUtTkY1anZ1b0lCcVNGMUtxVjhiRnlHZ2s5QkpJaGEyT2NLUWZv?oc=5",
-     "time": "2026-11-17"
     }
    ],
    "platforms": [],
@@ -733,7 +753,7 @@
    "added_news": null
   },
   "Jennifer Lopez": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -746,20 +766,15 @@
    "added_news": null
   },
   "李荣浩": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 2,
+   "count": 1,
    "top": [
     {
-     "title": "李荣浩睽违三年再度来马 明年2月吉隆坡开唱 - 马来西亚东方日报",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01QU9BbEN2RGxHMGk0MGo1al94dUlXRW1ueE1CenZrWGxMZXVyWE90ZWNqTlZhQ2pIRWJMdzl2Wl90WEFudzRadlAwTkQzbmI5YjZnbUJSdTB5ZTl3NXVGRURxaXVOdVNkb3p6MXdWbGxGemg5MUFWaQ?oc=5",
-     "time": "2026-12-05"
-    },
-    {
-     "title": "时隔3年重返大马舞台 李荣浩明年1月27日开唱 - 娱乐 - 大马娱乐 - Sin Chew",
+     "title": "时隔3年重返大马舞台 李荣浩明年1月27日开唱 - 娱乐 - 大马娱乐 - Sin Chew Daily",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qVm1haU9sZ0FnNGVpZXowWFYxOUtOVFVMU1R1blFiRUVlNG5xVG9ocnBPakQ5bi0taGRORHhoWFJRRmFaNjYzVVRvNlNUUjEtd3A4T2IyU09nUEZDSmpsOVcxeHFCcVdXM24yNjUwcw?oc=5",
      "time": "2026-12-04"
     }
@@ -770,7 +785,7 @@
    "added_news": null
   },
   "H.E.A.T": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -783,13 +798,18 @@
    "added_news": null
   },
   "Free": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 3,
+   "count": 4,
    "top": [
+    {
+     "title": "BTS Singapore Concert Transport Guide 2026: Free Shuttle Buses, Bicycle Rentals and Grab Promo Codes - TripZilla",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenNSVUdZMDBwRFlYVmJidlI4Zm8xenhfaHVVUWUwM2dOcXhIRVI0NGxGT3JPbjBqMWNYakNZbm5qTmE2LXo4SFowN0NvTEVCcjhBVnlraFRnaUZQeHVLYTRmTE81S2w4VXBoN2FOQ2dLOVdsZVNMWHlrU3psaVQzN3ljQUdYd19U?oc=5",
+     "time": "2026-12-15"
+    },
     {
      "title": "BTS concerts in Singapore: Grab to offer free shuttle buses and ride discounts on all four nights - CNA",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNkx3RzVvTXVnSXJFOEhlc284OUNTbWZiSFYxY2owcEdJck55Um5teElMdkNYemdDYmZQTWczdGxUSGVoOVpTNE5aTzZta2U2M0poT3JTOWtnektoajRLbGsxc1dxZDYta0IwTzdIQ1NzanY2d29qV0VteWc4WU1zWlUzRGlpa3Q4YUptd1ZMSjlNajkzRzVIMGFMS245NHp4TzhpVmJfTGxCOGxGTlE1cmEzOWEtajd3bjVvVQ?oc=5",
@@ -799,11 +819,6 @@
      "title": "Shilla Duty Free Singapore celebrates 12th anniversary with Babymonster concert giveaway - DFNI",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ1I2YmYzQjExMm9udllVQTZOQnZnU2haZ0JVbGROVXdnMkdZSlRZOGV0anh3NjFzVHl1MFBnUVNXMUpVdWZyMUxHSk9XSTBKbEVBNjhWQ1AxaDR0clhFV1JLSWVoUmVjZFlsdHZkdWJsa2pqVEVTejFVMC1ETUc4Vm5hUTlSRkZuaUlxM19yUzI5anpMMG9VYmhsclpENWJmSGg3eVhNaDF5WFk5bkM2QXhuN2Z2c1lWVzVZbGVFRTEwWTRzZ3ZOdm4wdk93aWtIbjdQMl9n?oc=5",
      "time": "2026-10-08"
-    },
-    {
-     "title": "Samsung TV owners in Singapore can watch Aespa's latest concert for free from Sep 26 - CNA",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1YyaTY3Unh2R2daLVRCeEc2aXhhN0hEdWJYbk1mR2FWak5QMkJvaUNtbXU3Y3BkeUdsS1YzWlJVYjVZMnBnY3NCU2w3Tkc3VWkzUVJpVFJiaDhDN2RFWkMzaEdKRXdwV25RUkNIZ2o4UkV2Qlh4SFd5N2hOZ09uNGJSMTZITkFqbEhMNXhQTV95QjdEVnZUUm43RXFFa2hHeHU2NjZLNzFCVFd3bGJDcEp3?oc=5",
-     "time": "2026-09-25"
     }
    ],
    "platforms": [],
@@ -812,18 +827,13 @@
    "added_news": null
   },
   "谭咏麟": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 11,
+   "count": 9,
    "top": [
-    {
-     "title": "马星邀客户伙伴赴谭咏麟演唱会共享音乐盛宴| 市场快讯| 東方網馬來西亞東方日報 - 马来西亚东方日报",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2amh4S1plaFV3NGN6dG5wNkI2RFZsbFZ0SWZSUHdDVFZoV0UtSXJBaVc0bElLN0pkZnNjMnVoZEI0UTJpUFNzNER2anNFTlU0TEs0YnlXNHdjNDJHa0xBVXhtOC1EZjljQ0wzVWIyRDRsdWg3M1E?oc=5",
-     "time": "2026-12-04"
-    },
     {
      "title": "来马开唱不小心扭伤 谭咏麟上台前服用止痛药 | 娱乐 - 马来西亚东方日报",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WdDUyQVdIcnJURnlmbEVwbW1Feml0OHFTUWx0OXByT2RxRko3a0dNOWJNM0lQaEVDTVE0WWZzVVBEeHhqWFNmaG5GSi1yaVhKWmpkSkRZTXJkT1cydzUzaTNVSWIxbnJjblZXOXRNUDlZVGwxcm5wUQ?oc=5",
@@ -833,6 +843,11 @@
      "title": "谭咏麟演唱会酿塞车！不到1公里车程耗1个半小时 花100令吉停车 | 娱乐 - 马来西亚东方日报",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jc05IY21MSm5VMk5id1Flc3doU0dzTEpyNE1yQXlseXdSeDdCNVo2U241OGV4Y09uR1NldDRkQ1ZFTVhDX3ZEYkZILVhoYnYwWGROM0lTWVJ5Uk9tYl93OU50RWlXdXBNelhHaXpIN093Tzd6OGFoYQ?oc=5",
      "time": "2026-11-30"
+    },
+    {
+     "title": "演唱会前的安静时刻，谭咏麟在吉隆坡后台为演出祈福|谭咏麟|演唱会|马来西亚_新浪新闻 - 新浪网",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55Z1FsQUo3d0NRS0ladW9BVE94cldqaVI0QnA2UHhmeXJCMWxXckpVWUxZU3ljYUk0Zzc4dFJITG4tcUJGZnZCX0FreUZOdWkyWkdxcUIzUGJ2czhZSFVZYUpCdw?oc=5",
+     "time": "2026-11-28"
     }
    ],
    "platforms": [],
@@ -841,7 +856,7 @@
    "added_news": null
   },
   "BABYMONSTER": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -870,7 +885,7 @@
    "added_news": null
   },
   "TAEMIN": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -889,7 +904,7 @@
    "added_news": null
   },
   "Jason Mraz": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -922,7 +937,7 @@
    "added_news": null
   },
   "Memento Mori": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -941,7 +956,7 @@
    "added_news": null
   },
   "丁禹兮": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -960,7 +975,7 @@
    "added_news": null
   },
   "INFINITE": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -993,7 +1008,7 @@
    "added_news": null
   },
   "Yuja Wang": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -1006,18 +1021,13 @@
    "added_news": null
   },
   "IU": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 9,
+   "count": 8,
    "top": [
-    {
-     "title": "#SHOWBIZ: K-pop queen IU confirms two-night March 2027 world tour concerts in KL - NST Online",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQlJtaS1lS0NxNVhGQ2FWMmFtVXZlUm1GcnBQd1M5UjM5d214NkZ3Y0dEZUVzVEtVdkE2Q1pKaEtZS0FGRlo1R2diOU1hT3hnUlhDQl9BLXUwMkdmVFRZa2NyR0FLSlJXQ3YtUGltODhHdVNHQzBZcFVmTTM2NlBmc2Y5YktkaUNJTWhWbnp0R0psVGN5bXRoUnpoU0Z6NmNZa19GbjZmekpBUXZjSHc2WlJ5UGYxdGRBdm5R0gHAAUFVX3lxTE9mblZZZEZkaXVqbmQxQXNXcGhvYzZiSHYwSXNGb0NVYVpZSTJPRlhzWGVBNFFURGJQazZ5QWVsUktPc1dtNDExWm4xT0VlaEJVbXNuSEh0Z1cwNEd2WndoMXhJendGYlg2VmNGTnNyU1RjWExVbjVKeTQtekp5QURCeXJqc0cxSXNLaFZVUHdJdjVYbENHTE9YNHZhZUhrUU9OWW1DMWxpR0YxdVpTcDZmeTdlMmpLNzdsTzBDM09UVg?oc=5",
-     "time": "2026-11-25"
-    },
     {
      "title": "IU Announces 2027 World Tour With Two-Night Kuala Lumpur Concert In March - MYC! Malaysian Youth Community",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWnZVWENGMVFUSXF4Tk5WcXNQQnBEOFZrRlNpUDZOajNzNGp2SGRvLTI5RFduRVZBVWlpNUNKaHdZSDhUbEhtLXY2bGNMX3VZOEswT2QxUXBzZnpfaVBzSkRkZWExRXpmNDJVWXhRNVF5ZFAwX2hGUEVvdTVra2phU19XQ2VDY3dKNFR5d1dCaW9CbGVVTkZYUEh0VW41dy02UmtZdQ?oc=5",
@@ -1027,6 +1037,11 @@
      "title": "盘点登上TM Stadium Nasional KPOP艺人！BTS、BIGBANG、IU接力开唱！ - Newswav",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ2hCOFZTZWxqRVB4TTFqZHBvSWRaWXFRWnI4ZjZkUFhoTHYyeHB1Z0JVcnVxM0hCTi15ZWh2ZkhOazZGU1k0SE1rR2laQlBCekZGY1RGRGV6N0gtQ3h0dG81R1dwOVRYVjVWVGF5OWpYQXdNcHVUSXNFcG1UN212TEd5eGtGTUhMWDg1RzF1eXMtekJNbnpyczVpbmUtZDI5akVqTHFnOVZYcVlVa0RrOEdmemtnTXVRV3F2T3dGOU8wWUtCc3U5cHFZREE0bDBaN0Y4TTkwS0h2RnlDbkJhOFN6RE8wMmx5SnBINF9RZ3oxSVVfY1VrUDBPSDZmRGc?oc=5",
      "time": "2026-11-24"
+    },
+    {
+     "title": "IU to bring 2027 world tour to Kuala Lumpur for two-night concert - Malay Mail",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVzJsZmI3Q3ZFellMdDhqV1hWcFB6LU01NEVEcm5Bd0VVQTNkNk1XRzVtR25WUHVhclZtYi1rdDg3MGtIb3RQOTA4MUZxSm9IRzBQY0FRWG9BNHRFZmYtVF9tYkJGVkI2QkxldUhnSnUxM3k1WXFjSG0yM1NWVkc0bWZFYXJkQWkwQktuZ0JHbVNlUzdJbzJjZks1WVlFMnZsdVlDaG44UVRPTko4WU5EVGdJUDI2ZmdtSkxpa1RrTdIBxAFBVV95cUxQZS1nODAyREJkcUJLZzlzeDhtRVdOUlBZUnVWQklFZ21CTEx4d18xRW52SndKenN6NElKcUdIMmg0NFBMaGJidHdIV083cHE4aDZ6X1ZLdXFtdkpZV2ZXNmZSSHlsMlVhQW5peUp6LW1oZVMyYVpPeWJ3LXpBZWZVMzdnbUZhWlVzN1dVT1BLWkhzODNvOHRxM0FNQzJXRHp0NlI2QkUtX1lWQXoya3JEbjdRRGEwMEhHM3ZQZkdVY0t1ZUEz?oc=5",
+     "time": "2026-11-23"
     }
    ],
    "platforms": [],
@@ -1035,7 +1050,7 @@
    "added_news": null
   },
   "Simple Plan": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -1054,7 +1069,7 @@
    "added_news": null
   },
   "Magazine": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -1073,7 +1088,7 @@
    "added_news": null
   },
   "Dari": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1086,7 +1101,7 @@
    "added_news": null
   },
   "My Chemical Romance": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": {
@@ -1099,7 +1114,7 @@
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMUNJM2REVllSaTdFbFAxTS1TWTBaMEpvSG5MeS1Ncklra0h6b2UtcVhrS2tUZ3UyOVp2VElheW5ZWmp5d1hrTlR3YjhFMF83NXlZZmhjZk1LNGdWNUwxT3J5SnhicEFCVnppRHFDbFpCVlBjZXVaM0p6RmVGREdXUTdtSlVKSThFUVNpOXNCR2p5MXhDRzQxNlhMWUZ2UkVQalc0N3FWME14YXFRVGlB?oc=5",
     "time": "2025-07-11"
    },
-   "count": 21,
+   "count": 22,
    "top": [
     {
      "title": "My Chemical Romance’s KL return drew nearly 130,000 fans over two nights, biggest stop on Southeast Asia tour, says organiser - Malay Mail",
@@ -1127,7 +1142,7 @@
    }
   },
   "Park Ji Hoon": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -1140,7 +1155,7 @@
    "added_news": null
   },
   "Magnum Opus": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -1153,7 +1168,7 @@
    "added_news": null
   },
   "Black Friday": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -1256,35 +1271,6 @@
    "opened_news": null,
    "count": 0,
    "top": [],
-   "platforms": [],
-   "sale_times": [],
-   "added": false,
-   "added_news": null
-  },
-  "Tempo": {
-   "checked": "2026-12-14",
-   "country": "SG",
-   "deep": false,
-   "soldout_news": null,
-   "opened_news": null,
-   "count": 5,
-   "top": [
-    {
-     "title": "IU to Hold Singapore Concert at National Stadium in March 2027 - Tempo.co English",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPamxzTVotQ0tPQzUtSXVhaDVZU0MzY2RxcXE1LW1scVBIRUJVb01HX3BpRWtqTDdsRDNYVG9aeEZsT1FXaHZlM0lFalViVFQzQl9kZXgzS2xqV3kxSFRDUEdiSTdBUWMxSGkwVjJqU2F1aXVvR2xOaGVpZnlDYzNQWVI3WVIwTThDUzhjeDF5d0c3NEx6VlFDUG5xbw?oc=5",
-     "time": "2026-11-23"
-    },
-    {
-     "title": "(x)clusive!: izna Set the Tempo with Their WHO DAT GIRL? Concert in Singapore - (x)clusive.sg",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Mdm5HY3FKQjRtVTBzS2RPai1fUzVvUGx0bmFtenZCQ2I1VE1lcDVnSTBxeU84UHZQYTRvX1BKTm4xbzdBZS1FTUxVWTJ6SWExVkZRd1Zzcm0wUGJPT0wtUlhnZzUxVlBPQ0RaYWFVU3NUUQ?oc=5",
-     "time": "2026-11-15"
-    },
-    {
-     "title": "Paramore's Hayley Williams Brings Solo Tour to Singapore in 2027 - Tempo.co English",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGpxUzRKSUctSzktTjRKb3lUQ2hDOEJka2szT3dvelczQmVVMTZlZkc1ZGJyT1FfY1hiVTZYaFdSODg5bFdaRFo1TzFXVkhrLVVXZ2l6czZuazB0anA4Tnl6OTh6dGxVZ0drRjM2Yi1PVzFvVHBtQk5qREtfRzl0aHQzV1JRZktTRHB5c3RodXEwellobTYtV3ZaYmU?oc=5",
-     "time": "2026-11-13"
-    }
-   ],
    "platforms": [],
    "sale_times": [],
    "added": false,
@@ -2166,70 +2152,6 @@
    ]
   },
   {
-   "id": "nol-26017620",
-   "country": "KR",
-   "source": "NOL World",
-   "name": "RAP HOUSE VOL.57",
-   "artist": null,
-   "type": "Rap/hiphop",
-   "venue": "Hongdae Flex Lounge",
-   "city": "Seoul",
-   "dates": [
-    "2026-12-18"
-   ],
-   "sales": [
-    {
-     "name": "开票",
-     "start": "2026-12-11 17:00",
-     "end": null,
-     "queue": null,
-     "available": true,
-     "code_required": false,
-     "url": "https://world.nol.com/en/ticket/places/25000510/products/26017620"
-    }
-   ],
-   "tiers": [
-    {
-     "name": "STANDING",
-     "price": "₩38,000"
-    }
-   ],
-   "limit": null,
-   "sold_out": false,
-   "url": "https://world.nol.com/en/ticket/places/25000510/products/26017620",
-   "first_seen": "2026-12-10 22:34",
-   "seat_maps": [],
-   "artist_name": "RAP HOUSE VOL.57",
-   "fans": 0,
-   "region": "K-pop",
-   "poster_img": "avatars/p-nol-26017620.jpg",
-   "avatar": "avatars/p-nol-26017620.jpg",
-   "avatar_kind": "poster",
-   "poster_portrait": true,
-   "platforms": [
-    {
-     "source": "NOL World",
-     "url": "https://world.nol.com/en/ticket/places/25000510/products/26017620",
-     "id": "nol-26017620",
-     "sold_out": false,
-     "price_from": null
-    }
-   ],
-   "hidden": null,
-   "news_added": null,
-   "added_status": null,
-   "opened_at": "2026-12-11 17:00",
-   "opened_approx": false,
-   "sale_state": "ON_SALE",
-   "sale_evidence": [
-    {
-     "src": "NOL World 售票轮次",
-     "text": "开票",
-     "time": "2026-12-11 17:00"
-    }
-   ]
-  },
-  {
    "id": "t2u-52940",
    "source": "Ticket2U",
    "name": "Gift A Seat: An Enchanted Christmas",
@@ -2251,17 +2173,10 @@
      "url": "https://www.ticket2u.com.my/event/52940/gift-a-seat-an-enchanted-christmas"
     }
    ],
-   "tiers": [
-    {
-     "name": "Gift A Seat",
-     "price": "RM 85.00",
-     "desc": "✓ Gives one CAT C seat \n✓ For a child (or their chaperone) supported by Breakthrough Network Centre\n✓ This is a gift, not your ticket\n✓ No e-ticket or QR code is issued to you\n✓ Gift 11+ seats and be thanked by name on screen (optional)\n✓ Only 50 seats available · Non-refundable",
-     "sold_out": true
-    }
-   ],
+   "tiers": [],
    "price_from": "RM 85.00",
    "limit": null,
-   "sold_out": true,
+   "sold_out": false,
    "url": "https://www.ticket2u.com.my/event/52940/gift-a-seat-an-enchanted-christmas",
    "country": "MY",
    "first_seen": "2026-11-06 04:01",
@@ -2281,14 +2196,14 @@
      "source": "Ticket2U",
      "url": "https://www.ticket2u.com.my/event/52940/gift-a-seat-an-enchanted-christmas",
      "id": "t2u-52940",
-     "sold_out": true,
+     "sold_out": false,
      "price_from": "RM 85.00"
     }
    ],
    "hidden": "歌手类别：其他（只看K-pop、华语、欧美，其他要 100 万粉丝以上）",
    "news_added": null,
    "added_status": null,
-   "sale_state": "SOLD_OUT",
+   "sale_state": "ON_SALE",
    "sale_evidence": []
   },
   {
@@ -3181,75 +3096,6 @@
    ]
   },
   {
-   "id": "nol-26017443",
-   "country": "KR",
-   "source": "NOL World",
-   "name": "〉2027 SEO EUNKWANG CONCERT 〈LIGHTS ON〉 in Seoul",
-   "artist": null,
-   "type": "Concerts",
-   "venue": "Olympic Hall",
-   "city": "Seoul",
-   "dates": [
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "sales": [
-    {
-     "name": "开票",
-     "start": "2026-12-11 18:00",
-     "end": null,
-     "queue": null,
-     "available": true,
-     "code_required": false,
-     "url": "https://world.nol.com/en/ticket/places/26001527/products/26017443"
-    }
-   ],
-   "tiers": [
-    {
-     "name": "VIP Seat",
-     "price": "₩187,000"
-    },
-    {
-     "name": "General Seat",
-     "price": "₩154,000"
-    }
-   ],
-   "limit": null,
-   "sold_out": false,
-   "url": "https://world.nol.com/en/ticket/places/26001527/products/26017443",
-   "first_seen": "2026-12-09 07:36",
-   "seat_maps": [],
-   "artist_name": "SEO EUNKWANG",
-   "fans": 364,
-   "region": "K-pop",
-   "poster_img": "avatars/p-nol-26017443.jpg",
-   "avatar": "avatars/a-c4482bafb05d.jpg",
-   "avatar_kind": "artist",
-   "poster_portrait": true,
-   "platforms": [
-    {
-     "source": "NOL World",
-     "url": "https://world.nol.com/en/ticket/places/26001527/products/26017443",
-     "id": "nol-26017443",
-     "sold_out": false,
-     "price_from": null
-    }
-   ],
-   "hidden": null,
-   "news_added": null,
-   "added_status": null,
-   "opened_at": "2026-12-11 18:00",
-   "opened_approx": false,
-   "sale_state": "ON_SALE",
-   "sale_evidence": [
-    {
-     "src": "NOL World 售票轮次",
-     "text": "开票",
-     "time": "2026-12-11 18:00"
-    }
-   ]
-  },
-  {
    "id": "t2u-52601",
    "source": "Ticket2U",
    "name": "颜人中「MOMENTⁿ」世界巡回演唱会 - 吉隆坡站",
@@ -3264,7 +3110,7 @@
     {
      "name": "售票",
      "start": null,
-     "end": "2027-01-02 21:00",
+     "end": "2026-12-16 12:00",
      "queue": null,
      "available": true,
      "code_required": false,
@@ -3508,6 +3354,68 @@
      "src": "Fantopia 售票轮次",
      "text": "2027/01/03 8:00pm",
      "time": "2026-07-14 12:00"
+    }
+   ]
+  },
+  {
+   "id": "nol-26017755",
+   "country": "KR",
+   "source": "NOL World",
+   "name": "2027 GENUS LIVE IN SEOUL 〈RUSH WEEK〉",
+   "artist": null,
+   "type": "Concerts",
+   "venue": "K-POP STAGE",
+   "city": "Seoul",
+   "dates": [
+    "2027-01-09"
+   ],
+   "sales": [
+    {
+     "name": "开票",
+     "start": "2026-12-16 19:00",
+     "end": null,
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://world.nol.com/en/ticket/places/25000691/products/26017755"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "All Section",
+     "price": "₩39,000"
+    }
+   ],
+   "limit": null,
+   "sold_out": false,
+   "url": "https://world.nol.com/en/ticket/places/25000691/products/26017755",
+   "first_seen": "2026-12-16 03:38",
+   "seat_maps": [],
+   "artist_name": "GENUS   SEOUL 〈RUSH WEEK〉",
+   "fans": 0,
+   "region": "K-pop",
+   "poster_img": "avatars/p-nol-26017755.jpg",
+   "avatar": "avatars/p-nol-26017755.jpg",
+   "avatar_kind": "poster",
+   "poster_portrait": true,
+   "platforms": [
+    {
+     "source": "NOL World",
+     "url": "https://world.nol.com/en/ticket/places/25000691/products/26017755",
+     "id": "nol-26017755",
+     "sold_out": false,
+     "price_from": null
+    }
+   ],
+   "hidden": null,
+   "news_added": null,
+   "added_status": null,
+   "sale_state": "GENERAL_SALE_ANNOUNCED",
+   "sale_evidence": [
+    {
+     "src": "NOL World 售票轮次",
+     "text": "开票",
+     "time": "2026-12-16 19:00"
     }
    ]
   },
@@ -4281,6 +4189,68 @@
    ]
   },
   {
+   "id": "nol-26017699",
+   "country": "KR",
+   "source": "NOL World",
+   "name": "ALPHA DRIVE ONE 1ST ANNIVERSARY 〈ALLYZ BASECAMP〉",
+   "artist": null,
+   "type": "팬미팅",
+   "venue": "Coex Artium WOORI BANK Hall",
+   "city": "Seoul",
+   "dates": [
+    "2027-01-17"
+   ],
+   "sales": [
+    {
+     "name": "开票",
+     "start": "2027-01-18 22:59",
+     "end": null,
+     "queue": null,
+     "available": true,
+     "code_required": false,
+     "url": "https://world.nol.com/en/ticket/places/26001235/products/26017699"
+    }
+   ],
+   "tiers": [
+    {
+     "name": "RESERVED SEAT",
+     "price": "₩33,000"
+    }
+   ],
+   "limit": null,
+   "sold_out": false,
+   "url": "https://world.nol.com/en/ticket/places/26001235/products/26017699",
+   "first_seen": "2026-12-16 03:38",
+   "seat_maps": [],
+   "artist_name": "ALPHA DRIVE ONE",
+   "fans": 4280,
+   "region": "K-pop",
+   "poster_img": "avatars/p-nol-26017699.jpg",
+   "avatar": "avatars/a-bce13c3845ac.jpg",
+   "avatar_kind": "artist",
+   "poster_portrait": true,
+   "platforms": [
+    {
+     "source": "NOL World",
+     "url": "https://world.nol.com/en/ticket/places/26001235/products/26017699",
+     "id": "nol-26017699",
+     "sold_out": false,
+     "price_from": null
+    }
+   ],
+   "hidden": null,
+   "news_added": null,
+   "added_status": null,
+   "sale_state": "GENERAL_SALE_ANNOUNCED",
+   "sale_evidence": [
+    {
+     "src": "NOL World 售票轮次",
+     "text": "开票",
+     "time": "2027-01-18 22:59"
+    }
+   ]
+  },
+  {
    "id": "fantopia-4gnif3bo",
    "country": "MY",
    "source": "Fantopia",
@@ -4828,7 +4798,7 @@
     "maps/fantopia-nm86rcy7/ce67a3f4-2c76-4a67-a37a-d03d5b838d6c.png"
    ],
    "notes": {
-    "官方说明": "en 王翊恩「LISTEN」世界巡回演唱会—新加坡站\n\n\n有些心情说不出口，却能在一首歌里找到共鸣。那些曾在耳机里反复播放、陪你度过无数日夜的旋律，这一次，让我们在现场一起唱。\n\n\n2027 年 1 月 24 日，中国新生代实力唱将 en 王翊恩将携全新「LISTEN」世界巡回演唱会来到圣淘沙名胜世界会议中心，与狮城歌迷共赴一场充满音乐与情感的现场之约。\n\n\n全新巡演主题「LISTEN」以音乐为核心，延续王翊恩通过歌曲传递情感、陪伴听众的音乐理念。演唱会不仅是一场音乐演出，更希望通过每一首歌曲，让观众感受旋律背后的故事与情感，在音乐中找到共鸣。\n\n\n从「你好，en 」到全新的「LISTEN」世界巡回演唱会，王翊恩将再次以音乐与歌迷分享他的成长与创作。此次演唱会将在舞台视觉设计、音响配置及曲目编排等方面带来全新呈现，为现场观众打造更丰富、更具沉浸感的视听体验。\n\n\n演唱会也将带来多首深受歌迷喜爱的代表作品，包括《嚣张》《暗示分离》及《云水谣》等。王翊恩将以深情细腻的歌声，通过熟悉的旋律与动人的演绎，与现场歌迷分享音乐中的喜怒哀乐，让这场新加坡之约成为彼此共同珍藏的美好回忆。\n\n\n这一次，把耳机里的 en，留在现场的回忆里。"
+    "官方说明": "👉 en 王翊恩 新加坡站官方周边商品\n\n\n\n\nen 王翊恩「LISTEN」世界巡回演唱会—新加坡站\n\n\n有些心情说不出口，却能在一首歌里找到共鸣。那些曾在耳机里反复播放、陪你度过无数日夜的旋律，这一次，让我们在现场一起唱。\n\n\n2027 年 1 月 24 日，中国新生代实力唱将 en 王翊恩将携全新「LISTEN」世界巡回演唱会来到圣淘沙名胜世界会议中心，与狮城歌迷共赴一场充满音乐与情感的现场之约。\n\n\n全新巡演主题「LISTEN」以音乐为核心，延续王翊恩通过歌曲传递情感、陪伴听众的音乐理念。演唱会不仅是一场音乐演出，更希望通过每一首歌曲，让观众感受旋律背后的故事与情感，在音乐中找到共鸣。\n\n\n从「你好，en 」到全新的「LISTEN」世界巡回演唱会，王翊恩将再次以音乐与歌迷分享他的成长与创作。此次演唱会将在舞台视觉设计、音响配置及曲目编排等方面带来全新呈现，为现场观众打造更丰富、更具沉浸感的视听体验。\n\n\n演唱会也将带来多首深受歌迷喜爱的代表作品，包括《嚣张》《暗示分离》及《云水谣》等。王翊恩将以深情细腻的歌声，通过熟悉的旋律与动人的演绎，与现场歌迷分享音乐中的喜怒哀乐，让这场新加坡之约成为彼此共同珍藏的美好回忆。\n\n\n这一次，把耳机里的 en，留在现场的回忆里。"
    },
    "price_from": "S$ 108.00",
    "limit": null,
@@ -5074,7 +5044,9 @@
    "hidden": null,
    "news_added": null,
    "added_status": null,
-   "sale_state": "GENERAL_SALE_ANNOUNCED",
+   "opened_at": "2026-12-15 19:00",
+   "opened_approx": false,
+   "sale_state": "ON_SALE",
    "sale_evidence": [
     {
      "src": "NOL World 售票轮次",
@@ -6080,7 +6052,7 @@
    "url": "https://www.fantopia.io/events-tickets?eventsKey=jppf48k0",
    "first_seen": "2026-12-08 19:00",
    "artist_name": "TAEYEON",
-   "fans": 153476,
+   "fans": 153585,
    "region": "K-pop",
    "poster_img": "avatars/p-fantopia-jppf48k0.jpg",
    "avatar": "avatars/a-f61a768b2013.jpg",
@@ -6330,28 +6302,25 @@
    ],
    "sales": [
     {
-     "name": "2027/03/13 5PM",
+     "name": "开售",
      "start": "2026-12-15 12:00",
      "end": null,
      "queue": null,
      "available": true,
-     "code_required": true,
+     "code_required": false,
+     "url": "https://www.fantopia.io/events-tickets?eventsKey=95okuk3b"
+    },
+    {
+     "name": "2027/03/13 5PM",
+     "start": "2026-12-16 12:00",
+     "end": null,
+     "queue": null,
+     "available": true,
+     "code_required": false,
      "url": "https://www.fantopia.io/events-tickets?eventsKey=95okuk3b"
     }
    ],
    "tiers": [
-    {
-     "name": "PS1",
-     "price": "RM 898"
-    },
-    {
-     "name": "PS2",
-     "price": "RM 798"
-    },
-    {
-     "name": "PS3",
-     "price": "RM 698"
-    },
     {
      "name": "VIP STANDING L",
      "price": "RM 1,098"
@@ -6363,6 +6332,18 @@
     {
      "name": "VIP SEATED",
      "price": "RM 1,098"
+    },
+    {
+     "name": "PS1",
+     "price": "RM 898"
+    },
+    {
+     "name": "PS2",
+     "price": "RM 798"
+    },
+    {
+     "name": "PS3",
+     "price": "RM 698"
     },
     {
      "name": "PS4",
@@ -6389,11 +6370,11 @@
    },
    "price_from": "RM 398.00",
    "limit": null,
-   "sold_out": true,
+   "sold_out": false,
    "url": "https://www.fantopia.io/events-tickets?eventsKey=95okuk3b",
    "first_seen": "2026-12-08 19:00",
    "artist_name": "TOMORROW X TOGETHER",
-   "fans": 940796,
+   "fans": 942824,
    "region": "K-pop",
    "poster_img": "avatars/p-fantopia-95okuk3b.jpg",
    "avatar": "avatars/a-05509e4345b8.jpg",
@@ -6404,7 +6385,7 @@
      "source": "Fantopia",
      "url": "https://www.fantopia.io/events-tickets?eventsKey=95okuk3b",
      "id": "fantopia-95okuk3b",
-     "sold_out": true,
+     "sold_out": false,
      "price_from": "RM 398.00"
     }
    ],
@@ -6413,11 +6394,16 @@
    "added_status": null,
    "opened_at": "2026-12-15 12:00",
    "opened_approx": false,
-   "sale_state": "SOLD_OUT",
+   "sale_state": "GENERAL_SALE_ANNOUNCED",
    "sale_evidence": [
     {
      "src": "Fantopia 售票轮次",
      "text": "2027/03/13 5PM",
+     "time": "2026-12-16 12:00"
+    },
+    {
+     "src": "Fantopia 售票轮次",
+     "text": "开售",
      "time": "2026-12-15 12:00"
     }
    ]
@@ -8264,6 +8250,140 @@
  ],
  "leads": [
   {
+   "id": "news-b552977319f5b2fe",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "OtakuKart",
+   "title": "KIIRAS Sells Out First Solo Malaysia Fan Concert in Just 10 Minutes - OtakuKart",
+   "text": null,
+   "time": "2026-12-16 02:45",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONS00SlM3cU9UckNXaWl2cWVjR2VCbTBsQV9HYkRKLWszZXdQV0hoSndvdTY0Wk12ak41dDRianhpWGpiaTFOeVJYUjdnVE5OYm9Db3lYSVhZQTFYRFNSdXRQZG5vMnp1NEJJVDBXZlROWk1Mby1pX0FHeGhxSkcweVVqbm15YXR2aVhEUjRzU3NETHNn?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-16 03:38",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-63b4b26e2c34e7a5",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Vietnam.vn",
+   "title": "Kegembiraan penonton pertama yang memiliki tiket untuk Konsert V 2026. - Vietnam.vn",
+   "text": null,
+   "time": "2026-12-16 00:43",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSGI4QTdvSEJIaDFDVlJ0NFRFSVE3T25wWC1LZ01PeUwxUEg4d1lVaGhMLTZ1eXNaMmRpb1M2Z090ZmtWVmgtcG9LemQ3MDlmM0RVdVhSN3l3VFFHUEVHTXB5d0J4cEpnU3JUOEk0Q1publdhVnZ5WHg5V3pmVEluQXhJcDQ2aUZidWlRQ3RoNzQ?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-16 03:38",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-f2dca8810f8d937d",
+   "kind": "新闻",
+   "country": "SG",
+   "from": "FZINE Singapore",
+   "title": "Here’s The Setlist For BTS’ World Tour Arirang Comeback Concert - FZINE Singapore",
+   "text": null,
+   "time": "2026-12-15 23:37",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yZFJ6cS1wblM3b3FEa3FNTjAybzB2LUJJYUkwTzZkTXJLOFFNMWwyQ1ktSm1GbEhQSW9NY2huWGNKTWZSNHB5cTh0TDUxVDJxT3hJMWtVVjM1eUZxUHY2SFpIVTdsM3pMMUZaRA?oc=5",
+   "hints": [],
+   "first_seen": "2026-11-05 03:49",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "artist": "B.T.S",
+   "artist_fans": 4570,
+   "artist_region": "K-pop",
+   "artist_photo": "avatars/a-f6ff067421fb.jpg",
+   "hidden": null,
+   "listed": false
+  },
+  {
+   "id": "news-397dfbde9d4db732",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Berita Harian",
+   "title": "Penaja tarik diri, Konsert Lagenda Nasyid tetap diteruskan - Berita Harian",
+   "text": null,
+   "time": "2026-12-15 20:57",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdi0wajQ2R0h6MWhGTVRuZnhuNHYyX3hfNjNZSURudXV4Zk5xcm12TjhRXzJBTVFEOUhqNHNIZHMwYjNrNTBCTWU4dzdqXzlqalBaZG1NdEFnandLMG5TUjBydVhZaFBydl9Ea2VKZE5RSnFvNWRiejltZXhiQTBQQm5yeUI4SXpsRVJobURCSl9lWER0NHY1c05MTExmWS00U2J0SjI5Tk45QUtvRjY4TlJoNDNmY29xSkMyaV82TdIBvwFBVV95cUxQdi0wajQ2R0h6MWhGTVRuZnhuNHYyX3hfNjNZSURudXV4Zk5xcm12TjhRXzJBTVFEOUhqNHNIZHMwYjNrNTBCTWU4dzdqXzlqalBaZG1NdEFnandLMG5TUjBydVhZaFBydl9Ea2VKZE5RSnFvNWRiejltZXhiQTBQQm5yeUI4SXpsRVJobURCSl9lWER0NHY1c05MTExmWS00U2J0SjI5Tk45QUtvRjY4TlJoNDNmY29xSkMyaV82TQ?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-16 03:38",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-c0657b31506c8f3b",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Harian Metro",
+   "title": "Konsert Lagenda Nasyid Malaysia tetap jalan, penaja utama tarik diri - Harian Metro",
+   "text": null,
+   "time": "2026-12-15 20:13",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTlHa2MyLUU4dnhHOXlFTFluYUpPYjhBa3BDenZXeldET3NaeUEzS3JLS2gwSFJKSkE0RTQ1MDV1czBhUmV1M1NZeXNEUmJDbXNQZ19LLWs1QlZ1WFp1WlpaM2wxVnJXVzV0emJ4ZWhvZTRKRW5xYU9MV3NFcEp1V2JKbm8xMkwzTG10bXdVSHZIZmJhQ1FJc05FMWJsZzhQZzJrNi1oVkwyR092ZjFVTVAzZnhwbEIzdnpReU95em00SndY0gHEAUFVX3lxTFBpOUdrYzItRTh2eEc5eUVMWW5hSk9iOEFrcEN6dld6V0RPc1p5QTNLcktLaDBIUkpKQTRFNDUwNXVzMGFSZXUzU1l5c0RSYkNtc1BnX0stazVCVnVYWnVaWlozbDFWcldXNXR6YnhlaG9lNEpFbnFhT0xXc0VwSnVXYkpubzEyTDNMbXRtd1VIdkhmYmFDUUlzTkUxYmxnOFBnMms2LWhWTDJHT3ZmMVVNUDNmeHBsQjN2elF5T3l6bTRKd1g?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-16 03:38",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
+   "id": "news-4031e60129f06ec0",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "光华日报",
+   "title": "一场BTS演唱会，给大马上的经济课 - 光华日报",
+   "text": null,
+   "time": "2026-12-15 20:09",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPN2lhZnJhTXRfLS1DbVBOMk0tZ0tnR0VKMDlNRkU4aENFRUJfZVhXUnNxanJNdV9janAwOXI0YWNYM0FON0xSc0JKd0JvSnFDR0IzYVEtNnJ5NHp0UWMteGVPdVRqMGpjbnNabzg1YXZBZWhDb0NQcGgtbVhvVWxDMlNsSTJfbEhzTFlfU3QybXc5bmxlZmVFcG9rbXhMV0tnM3RtaFAtWVBHQndaazRDVWJOV1VrRTYxYXpXQTAtYUNuLUhKMzVvVWljanlVNWNQY3l6UjZyamRmcDBUandHaklOYjJaMEc5enhodUZUTU0yZndyMUNhT1FhRQ?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-16 03:38",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "artist": "B.T.S",
+   "artist_fans": 4570,
+   "artist_region": "K-pop",
+   "artist_photo": "avatars/a-f6ff067421fb.jpg",
+   "hidden": null,
+   "listed": false
+  },
+  {
+   "id": "news-0d4e0009dec2b353",
+   "kind": "新闻",
+   "country": "SG",
+   "from": "https://www.misslobang.com/",
+   "title": "BTS Singapore Last-Minute Tickets: $248 CAT 3 Seats Released for All 4 Shows - https://www.misslobang.com/",
+   "text": null,
+   "time": "2026-12-15 18:13",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWhJc2tXV3JHR2lhNVVuOHBnZEZ5YUYzOFk0NXg1MUhYNjFEaTl1Ymw0eFpfYjEtOS05b3NGYnFWLVlXN0RLR0xMQ0ViYkZoMVU4cDhYbXJuOUxFWHdzSjJkTXJNc3FsWlVqUjdmd3loTVppcHdsOXIySzE0Y0dwM0RPWWN4SFhiaGpJ?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-16 03:38",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
    "id": "news-564c00df36f10d56",
    "kind": "新闻",
    "country": "MY",
@@ -8282,6 +8402,24 @@
    "listed": false
   },
   {
+   "id": "news-c76ac708cf03b83c",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Howl.Link",
+   "title": "\"AKU CINTA KAMU♥\" 방탄소년단 지민 11년만 말레이시아 공연 9만 2천 관객 '열광'💜✨🎤 - Howl.Link",
+   "text": null,
+   "time": "2026-12-15 17:33",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GNVJjYXZXUkU0SWRUYmRuY2htS3lOOHMwS19TODFHZVgyZEFUMjU5QUVXUmR2a0JvY2E0?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-16 03:38",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
    "id": "news-c6b3cc7818391fec",
    "kind": "新闻",
    "country": "MY",
@@ -8289,7 +8427,7 @@
    "title": "Power Bank Explodes at BTS Concert Attended by 92,000 Fans in Malaysia - KbizoOm",
    "text": null,
    "time": "2026-12-15 16:45",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBOVnFOb05yQnctczFfb2VrMUIwQXZ3NGZpRlFuNXZ2ZGQ5Ym9LUDlhQmNUMm1mZzRsSTNVUHJ3d01aSms?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGt0bjA0Mkd2OGd3dkV5QTZOVFFoQzBQdHlyb0F0VG9hMGJGOFdmdnRDTWVSMkJna0dKTDdVTjJocHdlVDI5V09ZM1pzd3JVZEFsVUZXMkJWSXdEOVhqSmZnZEZ5THdWQkxrR01rVjMxMkUxVHVKeV9QdTN4M3dwQw?oc=5",
    "hints": [],
    "first_seen": "2026-12-15 18:07",
    "matches": [],
@@ -8428,6 +8566,28 @@
    "listed": false
   },
   {
+   "id": "news-40da2c2bd0e0bb1f",
+   "kind": "新闻",
+   "country": "SG",
+   "from": "NYLON SINGAPORE",
+   "title": "The ARMY Guide: Everything Samsung Galaxy is bringing to BTS WORLD TOUR ‘ARIRANG’ in Singapore - NYLON SINGAPORE",
+   "text": null,
+   "time": "2026-12-15 13:56",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSU9HMHB6ajQ4UjcyUzgtSlB6aDQ4Yk9mVDVSa1hIVDc3a3ppZWx2TEM5bHgzaWVSeU5PS0Ewel9IWFB0WTJhWHBWVlZONTN3VnZaNEY4eFZnR1REbTh5M3Nya05vRy1LaEMyMVFLZnZleDVzTURiT0hOR2Z1UzZuaTY5VmFxcDduQ3dNaDdMOC00VmRwZ2FRTmlHcmFrbWwyaE9pdjh3UDY5NWhpaTFKb2VzSQ?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-16 03:38",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "artist": "B.T.S",
+   "artist_fans": 4570,
+   "artist_region": "K-pop",
+   "artist_photo": "avatars/a-f6ff067421fb.jpg",
+   "hidden": null,
+   "listed": false
+  },
+  {
    "id": "news-3b639d2ac0d6d66d",
    "kind": "新闻",
    "country": "MY",
@@ -8466,6 +8626,44 @@
    "platforms": [],
    "hidden": null,
    "listed": true
+  },
+  {
+   "id": "news-5af743c8d5cf33aa",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "马来西亚东方日报",
+   "title": "A-Lin吉隆坡演唱会惊喜释票 歌迷把握最后购票机会 - 马来西亚东方日报",
+   "text": null,
+   "time": "2026-12-15 13:39",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MVU5TRUx6Q2NpbVFleXVia3pNMldKNUZUdnYwVW1xajJBQkNMR3YtYzd6dmo3SHFjNTZxMW9EX1owQThqY1hjUENIRktxVU80MUxzMzRGUlBtQVdvOTBvMDRsV0lGN2tTajIyRGJ3RkVzQlJsT0ctWA?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-16 03:38",
+   "matches": [
+    "fantopia-vuvk8zlu"
+   ],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": null,
+   "listed": true
+  },
+  {
+   "id": "news-666a1ea5ede76553",
+   "kind": "新闻",
+   "country": "SG",
+   "from": "TripZilla",
+   "title": "BTS Singapore Concert Transport Guide 2026: Free Shuttle Buses, Bicycle Rentals and Grab Promo Codes - TripZilla",
+   "text": null,
+   "time": "2026-12-15 13:36",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenNSVUdZMDBwRFlYVmJidlI4Zm8xenhfaHVVUWUwM2dOcXhIRVI0NGxGT3JPbjBqMWNYakNZbm5qTmE2LXo4SFowN0NvTEVCcjhBVnlraFRnaUZQeHVLYTRmTE81S2w4VXBoN2FOQ2dLOVdsZVNMWHlrU3psaVQzN3ljQUdYd19U?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-16 03:38",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
   },
   {
    "id": "news-555080edf6f6926d",
@@ -8692,28 +8890,6 @@
    "listed": false
   },
   {
-   "id": "news-f2dca8810f8d937d",
-   "kind": "新闻",
-   "country": "SG",
-   "from": "FZINE Singapore",
-   "title": "Here’s The Setlist For BTS’ World Tour Arirang Comeback Concert - FZINE Singapore",
-   "text": null,
-   "time": "2026-12-15 11:05",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yZFJ6cS1wblM3b3FEa3FNTjAybzB2LUJJYUkwTzZkTXJLOFFNMWwyQ1ktSm1GbEhQSW9NY2huWGNKTWZSNHB5cTh0TDUxVDJxT3hJMWtVVjM1eUZxUHY2SFpIVTdsM3pMMUZaRA?oc=5",
-   "hints": [],
-   "first_seen": "2026-11-05 03:49",
-   "matches": [],
-   "sale_times": [],
-   "status": "rumor",
-   "platforms": [],
-   "artist": "B.T.S",
-   "artist_fans": 4570,
-   "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg",
-   "hidden": null,
-   "listed": false
-  },
-  {
    "id": "news-3c257195f94f31f6",
    "kind": "新闻",
    "country": "MY",
@@ -8761,7 +8937,7 @@
    "title": "BTS 공연 특수 타고 말레이시아 공략…K-푸드 수출도 달궜다 - 식약일보",
    "text": null,
    "time": "2026-12-15 10:13",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wbEloVXpoU25HVmF3Vk0wd2JwMmFTZTJpX0xQSFlRUUhJVjM4TWgyOXlEMTVDQVZOQ1Zr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1SV1NuYm1UdG8yeGdmZFJ6dnhSVmlCQThHNzJfcERFam9pZjM3V1lxdVRKQ3JEc182MDEyNjZwbFU?oc=5",
    "hints": [],
    "first_seen": "2026-12-15 18:07",
    "matches": [],
@@ -9845,7 +10021,7 @@
    "title": "Siti Nordiana tampil mohon maaf, ubati kecewa dengan konsert baharu - Harian Metro",
    "text": null,
    "time": "2026-12-13 21:41",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObXVWVFJwaHQyRlFvYTZlOFpSRXRVOWt4eG1tNzBEOFpyNC1tV1pCY2sydWV2ZVdGeGVxVldaRlVXSWJVTzVxdVF0Nlk0dklnWHFydHBMTE9mRXBmMFVOeWlZanVyckRFLWxuTEpKQy1OeU1fSXlNQng3dlczXzA2ZGZpNlZ2M1VWdUVGWDYyaHFEREZHZVFOZTRUaVoyeWpHQXRjQnM3UEhEbHpqY2JYTUU5cWNGMmV1Nmh2Y2FzMmZIREZmcmowdUJDcFUzc0RM0gHDAUFVX3lxTE5RMmN0amtpSlpXdnRNSm1IYmJ6em84YTJZUTVnSndSNWhqYXJNeU40VUZ2Y3poaHEtU1A2QnFBRUVWeVd5NE5zTy12Z2RiWmhseVNoLURGZjBBenNBblFNdzZMR1BYOHlDZDdNdk9ybnFJWGFMTDYwV3Foa21RR1RzQXJjc0lxSEQxNHNYT3U0TllLYjk4cW1mcldieE9NendySzV1c1BMTlNiV200b0pXTEVGZkJEX0F1OE5FZGtBNmI1OA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTJjdGpraUpaV3Z0TUptSGJienpvOGEyWVE1Z0p3UjVoamFyTXlONFVGdmN6aGhxLVNQNkJxQUVFVnlXeTROc08tdmdkYlpobHlTaC1ERmYwQXpzQW5RTXc2TEdQWDh5Q2Q3TXZPcm5xSVhhTEw2MFdxaGttUUdUc0FyY3NJcUhEMTRzWE91NE5ZS2I5OHFtZnJXYnhPTXp3cks1dXNQTE5TYldtNG9KV0xFRmZCRF9BdThORWRrQTZiNTjSAcMBQVVfeXFMTlEyY3Rqa2lKWld2dE1KbUhiYnp6bzhhMllRNWdKd1I1aGphck15TjRVRnZjemhocS1TUDZCcUFFRVZ5V3k0TnNPLXZnZGJaaGx5U2gtREZmMEF6c0FuUU13NkxHUFg4eUNkN012T3JucUlYYUxMNjBXcWhrbVFHVHNBcmNzSXFIRDE0c1hPdTROWUtiOThxbWZyV2J4T016d3JLNXVzUExOU2JXbTRvSldMRUZmQkRfQXU4TkVka0E2YjU4?oc=5",
    "hints": [],
    "first_seen": "2026-12-14 11:49",
    "matches": [
@@ -9865,19 +10041,19 @@
    "title": "BTS concerts in Malaysia spark debate over dedicated Muslim prayer spaces; 'performative' claims fuel Islamophobia row - Indiatimes",
    "text": null,
    "time": "2026-12-13 21:04",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYnFELWpMcUIwcmh3UnFlQ1BIN2xZX2E1Z0JCWEpGc3Q2TVF0ZDNXaVFuUU85NHF1ZnFzcXlVeUt4SWgzSGVuWno4RDQwZ0FSU1pVWVpEeHhuUkdjRlRqSnVLRmRWSXlhSDBfUU5GYkMtbks1ck9uWXlwRU1YQVJPaHV4STNaYmlLVlFIN0JWcG5rOTdTMVE1ZlRfU2lnUlVmd3haQVVYLWN1bklQUFFCTjh3VkljRE1RNVlONkUzSS02R19wdm14S0RtYXZVT242dklGQ3A2WFJXMGJsLXlMSlVEdDFWb0I1X0VhTmxkOWppRVNjNDV2UmdvQUhmTlVGWEl1T29Bdm1UczRDX1Zj0gGPAkFVX3lxTFBicUQtakxxQjByaHdScWVDUEg3bFlfYTVnQkJYSkZzdDZNUXRkM1dpUW5RTzk0cXVmcXNxeVV5S3hJaDNIZW5aejhENDBnQVJTWlVZWkR4eG5SR2NGVGpKdUtGZFZJeWFIMF9RTkZiQy1uSzVyT25ZeXBFTVhBUk9odXhJM1piaUtWUUg3QlZwbms5N1MxUTVmVF9TaWdSVWZ3eFpBVVgtY3VuSVBQUUJOOHdWSWNETVE1WU42RTNJLTZHX3B2bXhLRG1hdlVPbjZ2SUZDcDZYUlcwYmwteUxKVUR0MVZvQjVfRWFObGQ5amlFU2M0NXZSZ29BSGZOVUZYSXVPb0F2bVRzNENfVmM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYzB0QzV3eWlBY1ZJNFc5RU9IQm9nNTlsTTlhTUdSM3l2NXRWaEQ5NjdmQktxbmJXV1FCbHQxeVZ0YTRNX1I5QkM2VmxuOXdYMklzXy1ZRjRMZVBON2c3UDl4WnVWR2toaGUzRU9hRmFwbV9GdUlVMDFTQkFHNEdTSFBZOXctVXZSal80R29obHllV0d5ZDFUdmt0R3lGMFNRYnVCWlpidWVvZEZtcExjNGtHai1Kb0Fsa0trZGxxdDFtdGExNjUxX2JHeTlWaVhOWjZxUlRHTHRGblNKZmxJM1d5TkhIVmVOeGkyZUp6R1JjVWthSFlFRmVCTmprLXhNS0x2bUtGNVdvd9IBjwJBVV95cUxQYnFELWpMcUIwcmh3UnFlQ1BIN2xZX2E1Z0JCWEpGc3Q2TVF0ZDNXaVFuUU85NHF1ZnFzcXlVeUt4SWgzSGVuWno4RDQwZ0FSU1pVWVpEeHhuUkdjRlRqSnVLRmRWSXlhSDBfUU5GYkMtbks1ck9uWXlwRU1YQVJPaHV4STNaYmlLVlFIN0JWcG5rOTdTMVE1ZlRfU2lnUlVmd3haQVVYLWN1bklQUFFCTjh3VkljRE1RNVlONkUzSS02R19wdm14S0RtYXZVT242dklGQ3A2WFJXMGJsLXlMSlVEdDFWb0I1X0VhTmxkOWppRVNjNDV2UmdvQUhmTlVGWEl1T29Bdm1UczRDX1Zj?oc=5",
    "hints": [],
    "first_seen": "2026-12-13 21:35",
    "matches": [],
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
-   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
-   "listed": false,
    "artist": "Muslim",
    "artist_fans": 223869,
    "artist_region": "其他",
-   "artist_photo": "avatars/a-f356e2476aee.jpg"
+   "artist_photo": "avatars/a-f356e2476aee.jpg",
+   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
+   "listed": false
   },
   {
    "id": "news-e849cdb14f8e5c6e",
@@ -10300,6 +10476,28 @@
    "listed": false
   },
   {
+   "id": "news-11a94a12d5c0d0a8",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Utusan Malaysia",
+   "title": "Saya sudah sedia mahu nyanyi – Khai Bahar terkilan konsert batal - Utusan Malaysia",
+   "text": null,
+   "time": "2026-12-13 13:30",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdXdhMUcxMFZqOUIwY1YwdjlHYUI3R2RIM2tYTnNJRzRWdy1jOGJkbXRNYjJfdFh6SHdIajg1akJwdDVCcVhjc05zMlRCSG5HLVpTT0RJS0JodTZYZ201VnppNVRZU3gwOWkzSUVBLVlQVkQzV05DMlNrVGpvc3BLRXFVVWxmZG8wN3AwVjd0TkpjT1hNVGNmWUdyUElfcmJRSDR1c212NnY?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-16 03:38",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "artist": "Khai Bahar",
+   "artist_fans": 1664,
+   "artist_region": "其他",
+   "artist_photo": "avatars/a-f9700b111e53.jpg",
+   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
+   "listed": false
+  },
+  {
    "id": "news-d6515eb71f6a368c",
    "kind": "新闻",
    "country": "MY",
@@ -10554,12 +10752,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": null,
+   "listed": false,
    "artist": "B.T.S",
    "artist_fans": 4570,
    "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg",
-   "hidden": null,
-   "listed": false
+   "artist_photo": "avatars/a-f6ff067421fb.jpg"
   },
   {
    "id": "news-5c78a2fc591db1aa",
@@ -10656,12 +10854,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": null,
+   "listed": false,
    "artist": "K-Pop",
    "artist_fans": 13460,
    "artist_region": "欧美",
-   "artist_photo": "avatars/a-8ba66569d830.jpg",
-   "hidden": null,
-   "listed": false
+   "artist_photo": "avatars/a-8ba66569d830.jpg"
   },
   {
    "id": "news-c5a882b9f1e53bca",
@@ -10678,12 +10876,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
+   "listed": false,
    "artist": "Cakra Khan",
    "artist_fans": 9192,
    "artist_region": "其他",
-   "artist_photo": "avatars/a-f66fc676fdf0.jpg",
-   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
-   "listed": false
+   "artist_photo": "avatars/a-f66fc676fdf0.jpg"
   },
   {
    "id": "news-8b53f578c00287dd",
@@ -10700,12 +10898,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
+   "listed": false,
    "artist": "Khai Bahar",
    "artist_fans": 1664,
    "artist_region": "其他",
-   "artist_photo": "avatars/a-f9700b111e53.jpg",
-   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
-   "listed": false
+   "artist_photo": "avatars/a-f9700b111e53.jpg"
   },
   {
    "id": "news-c08d697048d6f92a",
@@ -10722,12 +10920,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": null,
+   "listed": false,
    "artist": "B.T.S",
    "artist_fans": 4570,
    "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg",
-   "hidden": null,
-   "listed": false
+   "artist_photo": "avatars/a-f6ff067421fb.jpg"
   },
   {
    "id": "news-b409f7f29fc10f23",
@@ -10762,12 +10960,12 @@
    "sale_times": [],
    "status": "onsale",
    "platforms": [],
+   "hidden": "贴文说已经开卖或售罄",
+   "listed": false,
    "artist": "B.T.S",
    "artist_fans": 4570,
    "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg",
-   "hidden": "贴文说已经开卖或售罄",
-   "listed": false
+   "artist_photo": "avatars/a-f6ff067421fb.jpg"
   },
   {
    "id": "news-1040833f50b3c13b",
@@ -10784,12 +10982,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": null,
+   "listed": false,
    "artist": "B.T.S",
    "artist_fans": 4570,
    "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg",
-   "hidden": null,
-   "listed": false
+   "artist_photo": "avatars/a-f6ff067421fb.jpg"
   },
   {
    "id": "news-7c5999c6e016aa1c",
@@ -10918,12 +11116,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
-   "hidden": null,
-   "listed": false,
    "artist": "B.T.S",
    "artist_fans": 4570,
    "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg"
+   "artist_photo": "avatars/a-f6ff067421fb.jpg",
+   "hidden": null,
+   "listed": false
   },
   {
    "id": "news-015fe812b845ea9b",
@@ -11137,7 +11335,7 @@
    "title": "한류뉴스 11년 만의 귀환에 하늘길부터 보랏빛 열기… 방탄소년단(BTS) 말레이시아 공연 앞둔 팬덤 문화의 명과 암 - 뉴스케이",
    "text": null,
    "time": "2026-12-12 13:20",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yLWl1MU9fd19hOHpKQ3BTVU1wY0VmcER4YXU2bC10Rm5CNm1YUWxmOG15VjdBd04wOFJWd3VsREVaV3I1ZHdPMFNnWEl1T1N1Q280aVZoMExJQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tZGZfbGw5WWpibkR2SUVBUmJBb0JCLUNLbjN1eUt0UlFVZW9CYm1OODBPVGFocHlFcG5udEt5YmNhcG90azVmRmFCT084dTIzZlVOUGdnWkIydw?oc=5",
    "hints": [],
    "first_seen": "2026-12-12 13:55",
    "matches": [],
@@ -12642,12 +12840,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
-   "hidden": null,
+   "hidden": "Google 新闻查证不到马来西亚的相关报导",
    "listed": false,
-   "artist": "B.T.S",
-   "artist_fans": 4570,
-   "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg"
+   "artist": "Jana",
+   "artist_fans": 25344,
+   "artist_region": "欧美",
+   "artist_photo": "avatars/a-a2468f28b1ed.jpg"
   },
   {
    "id": "news-6cc68c92a2df6cda",
@@ -13520,12 +13718,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": null,
+   "listed": false,
    "artist": "B.T.S",
    "artist_fans": 4570,
    "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg",
-   "hidden": null,
-   "listed": false
+   "artist_photo": "avatars/a-f6ff067421fb.jpg"
   },
   {
    "id": "news-40945f6239cdf94e",
@@ -13586,12 +13784,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": null,
+   "listed": false,
    "artist": "B.T.S",
    "artist_fans": 4570,
    "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg",
-   "hidden": null,
-   "listed": false
+   "artist_photo": "avatars/a-f6ff067421fb.jpg"
   },
   {
    "id": "news-04e89d40f88e5d50",
@@ -13886,8 +14084,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
-   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
-   "listed": false
+   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
+   "listed": false,
+   "artist": "BTS World",
+   "artist_fans": 14894,
+   "artist_region": "其他",
+   "artist_photo": "avatars/a-1d5eef1d7e78.jpg"
   },
   {
    "id": "news-6eaed59358a6e578",
@@ -13926,12 +14128,12 @@
    "matches": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": null,
+   "listed": false,
    "artist": "RAIN",
    "artist_fans": 17000,
    "artist_region": "K-pop",
-   "artist_photo": "avatars/a-fbec17cb2fcb.jpg",
-   "hidden": null,
-   "listed": false
+   "artist_photo": "avatars/a-fbec17cb2fcb.jpg"
   },
   {
    "id": "news-a702348628e58228",
@@ -22285,202 +22487,6 @@
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WTUw4UGJfbWVmT1JUUjNSMWJza3p2alRpMHYxSW9yWFg5U3d5MVZKek9kVGcyemU3NF9HcWF0dXBWdVVmV2lV?oc=5",
    "hints": [],
    "first_seen": "2026-11-19 15:40",
-   "matches": [],
-   "sale_times": [],
-   "status": "rumor",
-   "platforms": [],
-   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
-   "listed": false
-  },
-  {
-   "id": "news-c72a2d3e23cd9598",
-   "kind": "新闻",
-   "country": "MY",
-   "from": "Star Planet",
-   "title": "09 Jan: NCT 127 5TH TOUR ‘NEO CITY: KUALA LUMPUR – THE REDLINE’ - Star Planet",
-   "text": null,
-   "time": "2026-11-15 23:59",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ic0w1cWZQZVp3SlExcmU3THQwM1Yya0dNLWlUZ0s0R1EyMG1IZjNwTVN6blFLcmFMUGd4TUV1bVdzNEFEX3RRSjFiRVFmMHd4emcxS2ZsRQ?oc=5",
-   "hints": [],
-   "first_seen": "2026-11-18 05:00",
-   "matches": [],
-   "sale_times": [],
-   "status": "rumor",
-   "platforms": [],
-   "hidden": null,
-   "listed": false,
-   "artist": "NCT",
-   "artist_fans": 118334,
-   "artist_region": "K-pop",
-   "artist_photo": "avatars/a-e913063e9679.jpg"
-  },
-  {
-   "id": "news-c7ef9f33cd98a8b7",
-   "kind": "新闻",
-   "country": "MY",
-   "from": "东方日报 娱乐",
-   "title": "郑斌彦2027贺岁歌MV藏彩蛋　预告明年办10周年巡演",
-   "text": "（吉隆坡15日讯）凭借贺岁歌打响知名度的“节庆歌手”郑斌彦，今在校园为羊年贺岁歌曲《小小羊儿过年啦！》及《升职加薪啦！》举办发布会，率先首播歌曲MV。郑斌彦透露今年3月抚养他长大的奶奶过世，故MV中收录了他与奶奶的珍贵合照，结尾也以飞蛾呈现奶奶身影，希望借此传达至亲离开后，会以另一种形式守护所爱的人，也感慨说道： “人生总是充满遗憾。” 郑斌彦、刘伊幸、王希豪及王将伟在现场首唱《小小羊儿过年啦！》，没想到郑斌彦竟因抢拍而笑场！ 从2018年进军贺岁歌曲市场，明年将迈入第十年，郑斌彦笑言，此生最大...",
-   "time": "2026-11-15 16:35",
-   "url": "https://www.orientaldaily.com.my/news/entertainment/2026/11/15/863196",
-   "hints": [],
-   "sale_times": [],
-   "first_seen": "2026-11-16 02:55",
-   "matches": [],
-   "status": "rumor",
-   "platforms": [],
-   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
-   "listed": false
-  },
-  {
-   "id": "news-2d9f50a88bec0bb1",
-   "kind": "新闻",
-   "country": "MY",
-   "from": "The Malaysian Reserve",
-   "title": "EcoWorld Starburst Concert 2026 brings two nights of music and community to Eco Radiance - The Malaysian Reserve",
-   "text": null,
-   "time": "2026-11-15 15:10",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbHhkNjFtb1dRTUlIT3ZoYk1hWF9PMkJDNUxRZHpVRW1XRTZzTGNjMnhhUHNPQ3R4M2hZUkVoUmctYUVOSVdwZVl4NEVkbnJJS2hpTkpNelZVUTRIejQ1VmNkdWs0dVZQdVJ4c0xmSElmdXJLNkVLaFBuM1BIS3dib2pCdFpEa1VuVmZkOTNiT2gzQThFUjZTbEVzdGlKNFZRQUkzMGJmRzJEWDJndTM4WWdCMnpmWjdpNUoxaDhnQjVVVDJra2hVZVFSbmo?oc=5",
-   "hints": [],
-   "first_seen": "2026-11-16 02:55",
-   "matches": [],
-   "sale_times": [],
-   "status": "rumor",
-   "platforms": [],
-   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
-   "listed": false
-  },
-  {
-   "id": "news-b691bb6c97655ad3",
-   "kind": "新闻",
-   "country": "MY",
-   "from": "The Sun Malaysia",
-   "title": "NCT 127 announces long-awaited debut concert in Malaysia - The Sun Malaysia",
-   "text": null,
-   "time": "2026-11-15 13:54",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vSXA1SkdESHlqRkJMb0gyTnZZdDVGVHY0OFNoZndyVmhLNlE3c0J5WjdvQ1M3UU9hNmJEN21vNUVUdWNoaHo0UnNkR0dyVmlUVExvNjlaZG1xYmFnRWVLUWFGeXVKNGlDTUFtZTVPNUo2QQ?oc=5",
-   "hints": [],
-   "first_seen": "2026-11-19 04:38",
-   "matches": [],
-   "sale_times": [],
-   "status": "rumor",
-   "platforms": [],
-   "hidden": null,
-   "listed": false,
-   "artist": "NCT",
-   "artist_fans": 118334,
-   "artist_region": "K-pop",
-   "artist_photo": "avatars/a-e913063e9679.jpg"
-  },
-  {
-   "id": "news-786ff1e6e5ff54f0",
-   "kind": "新闻",
-   "country": "SG",
-   "from": "(x)clusive.sg",
-   "title": "(x)clusive!: izna Set the Tempo with Their WHO DAT GIRL? Concert in Singapore - (x)clusive.sg",
-   "text": null,
-   "time": "2026-11-15 11:43",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Mdm5HY3FKQjRtVTBzS2RPai1fUzVvUGx0bmFtenZCQ2I1VE1lcDVnSTBxeU84UHZQYTRvX1BKTm4xbzdBZS1FTUxVWTJ6SWExVkZRd1Zzcm0wUGJPT0wtUlhnZzUxVlBPQ0RaYWFVU3NUUQ?oc=5",
-   "hints": [],
-   "first_seen": "2026-11-16 02:55",
-   "matches": [],
-   "sale_times": [],
-   "status": "rumor",
-   "platforms": [],
-   "hidden": null,
-   "listed": false,
-   "artist": "Tempo",
-   "artist_fans": 23197,
-   "artist_region": "欧美",
-   "artist_photo": "avatars/a-65e336e20c50.jpg"
-  },
-  {
-   "id": "news-30316e741a0773e9",
-   "kind": "新闻",
-   "country": "MY",
-   "from": "诗华日报",
-   "title": "邱锋泽吉隆坡开唱有求必应 粉丝敲碗点歌全满足再加码限定惊喜！ - 诗华日报",
-   "text": null,
-   "time": "2026-11-15 10:17",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaZEtlNVRKVFVLUWd1WXNGR1luRzRhWW9ZbndyV3V3MllWR3lkZVRHWnJNbWsxNmgwNHlEOGNQYlRRRUFrRDZ1SkZiQk0wQQ?oc=5",
-   "hints": [],
-   "first_seen": "2026-11-15 14:46",
-   "matches": [],
-   "sale_times": [],
-   "status": "rumor",
-   "platforms": [],
-   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
-   "listed": false
-  },
-  {
-   "id": "news-dce586e756ce95ce",
-   "kind": "新闻",
-   "country": "MY",
-   "from": "马来西亚东方日报",
-   "title": "邱锋泽吉隆坡开唱有求必应 粉丝敲碗点歌全满足再加码限定惊喜！ - 马来西亚东方日报",
-   "text": null,
-   "time": "2026-11-15 10:00",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jalZROFI4akZrWTZQUkpDQkpDaWx0eTJjdUlDWFRtcE9EWEQ2R212RTFoRjVWX3JpVEZFa3FFVzJRZ3pWbXJjZlBMeEJSRWdYUzdoeDVHYzN3UTNOTWRSMjd6WVNYUnJZdDBoUHBIVTc3RWYtZm1LWQ?oc=5",
-   "hints": [],
-   "first_seen": "2026-11-15 14:46",
-   "matches": [],
-   "sale_times": [],
-   "status": "rumor",
-   "platforms": [],
-   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
-   "listed": false
-  },
-  {
-   "id": "news-c91109004e8fcf89",
-   "kind": "新闻",
-   "country": "MY",
-   "from": "东方日报 娱乐",
-   "title": "邱锋泽吉隆坡开唱有求必应　粉丝敲碗点歌全满足再加码限定惊喜！",
-   "text": "（吉隆坡15日讯）邱锋泽首度以个人之姿登上吉隆坡舞台，举办《2026 邱锋泽 Feng Ze Bend The Lines Concert》，作为巡演今年的最终站，他特别加码献唱《星海》、《脱臼》等歌曲赠予大马粉丝，不仅多次满足粉丝“敲碗点歌歌单”，当粉丝大胆高喊“脱掉！脱掉！”时，他也笑著接招喊：“好！今天一件一件慢慢脱！”一句话瞬间点燃全场！ 这次的演唱会场馆能与粉丝近距离互动，邱锋泽可是事事有回应，一一完成粉丝的许愿！ 邱锋泽《Bend The Lines》巡演从台湾、新加坡、澳门一路唱到...",
-   "time": "2026-11-15 10:00",
-   "url": "https://www.orientaldaily.com.my/news/entertainment/2026/11/15/863073",
-   "hints": [],
-   "sale_times": [],
-   "first_seen": "2026-11-15 14:46",
-   "matches": [],
-   "status": "rumor",
-   "platforms": [],
-   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
-   "listed": false
-  },
-  {
-   "id": "news-2140f63fd85d4e3d",
-   "kind": "新闻",
-   "country": "SG",
-   "from": "아세안익스프레스",
-   "title": "12월 싱가포르는 ‘BTS 테마파크’다! 월드투어 4회공연 아미들 집결 - 아세안익스프레스",
-   "text": null,
-   "time": "2026-11-15 06:49",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nTTBBc1l0dDBKdEgzWDE1Szg3Vlg5cDFadkhpTWQ3SE9GR3R1MlZ1N3czV3VfaDlybktCcUFBRHdlbzdYYVVHRF9qX3ZBNFNKb19jdk51WUxsRzlZUllLcUFTeVp5QWFm?oc=5",
-   "hints": [],
-   "first_seen": "2026-11-15 14:46",
-   "matches": [],
-   "sale_times": [],
-   "status": "rumor",
-   "platforms": [],
-   "hidden": null,
-   "listed": false,
-   "artist": "B.T.S",
-   "artist_fans": 4570,
-   "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg"
-  },
-  {
-   "id": "news-6ca259330d431811",
-   "kind": "新闻",
-   "country": "MY",
-   "from": "华人头条",
-   "title": "周兴哲吉隆坡开唱首晚宠粉无极限 感性告白：大马在我心中有特别位置 - 华人头条",
-   "text": null,
-   "time": "2026-11-15 00:16",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHJSbUNOTHBUOVB0MDNYNEVLT2dfYkNzakt6SmlfeHV4d2hiaWJwbV9Nc2Z0MzdwMjk2TVJIeTZBRmd3NklUMnpHYU16cUJIU2o0aTlBazdaQ1FfYU9EbnpyZ2Q0ZnJBR0R3Z283bGZoRjRGNXQ3bERNN3dqQ3UwQnZfYWgyYzdo?oc=5",
-   "hints": [],
-   "first_seen": "2026-11-15 14:46",
    "matches": [],
    "sale_times": [],
    "status": "rumor",
