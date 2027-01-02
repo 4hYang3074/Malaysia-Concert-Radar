@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 03:56",
+ "generated_at": "2027-01-02 14:43",
  "health": {
   "GoLive": {
    "ok": true,
@@ -31,7 +31,7 @@
   },
   "Google News": {
    "ok": true,
-   "count": 48,
+   "count": 41,
    "error": null
   },
   "东方日报 娱乐": {
@@ -204,6 +204,25 @@
     "KR"
    ]
   },
+  "Failure": {
+   "checked": "2027-01-02",
+   "country": "MY",
+   "deep": false,
+   "soldout_news": null,
+   "opened_news": null,
+   "count": 1,
+   "top": [
+    {
+     "title": "Police to summon Dongker concert organiser over crowd control failure - The Sun Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2lNUkg5SnBVMVg0WG9WRUlFMklGeW1zSmV6ZjVRdVlybmpVZnlZWWJXaVVaRWhndGVJdFBseEtxdXlrQTdkVks4T3BpZ1BWVVNKQ2F1aDA1cERhQzJ4X0RfMTVXTlJ3bDV3RkV0c2RaTVNlRWJaTlE1NUMzaGJXMEVYQ01LQWUwX3VaSmdaRmtna2laQmlFcU1pc1lCU25ZZ1N5QmlQOVQ3eWc?oc=5",
+     "time": "2027-01-01"
+    }
+   ],
+   "platforms": [],
+   "sale_times": [],
+   "added": false,
+   "added_news": null
+  },
   "B.T.S": {
    "checked": "2027-01-02",
    "country": "MY",
@@ -276,25 +295,6 @@
     "MY",
     "KR"
    ]
-  },
-  "Failure": {
-   "checked": "2027-01-02",
-   "country": "MY",
-   "deep": false,
-   "soldout_news": null,
-   "opened_news": null,
-   "count": 1,
-   "top": [
-    {
-     "title": "Police to summon Dongker concert organiser over crowd control failure - The Sun Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2lNUkg5SnBVMVg0WG9WRUlFMklGeW1zSmV6ZjVRdVlybmpVZnlZWWJXaVVaRWhndGVJdFBseEtxdXlrQTdkVks4T3BpZ1BWVVNKQ2F1aDA1cERhQzJ4X0RfMTVXTlJ3bDV3RkV0c2RaTVNlRWJaTlE1NUMzaGJXMEVYQ01LQWUwX3VaSmdaRmtna2laQmlFcU1pc1lCU25ZZ1N5QmlQOVQ3eWc?oc=5",
-     "time": "2027-01-01"
-    }
-   ],
-   "platforms": [],
-   "sale_times": [],
-   "added": false,
-   "added_news": null
   },
   "F.A.N.S.": {
    "checked": "2027-01-02",
@@ -2545,17 +2545,26 @@
    ]
   },
   "izna": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 6,
+   "count": 7,
    "top": [
     {
      "title": "2026-2027 izna Concert Tour",
      "url": "https://www.etix.my/Event/SNTIZ26",
      "time": "",
+     "web": true,
+     "countries": [
+      "MY"
+     ]
+    },
+    {
+     "title": "izna 马来西亚演唱会2026｜已结束 - KL Concert",
+     "url": "https://klconcert.com/zh-cn/concert/izna-who-dat-girl-concert-tour",
+     "time": "5天前",
      "web": true,
      "countries": [
       "MY"
@@ -2569,22 +2578,15 @@
      "countries": [
       "MY"
      ]
-    },
-    {
-     "title": "izna 马来西亚演唱会2026｜已结束 - KL Concert",
-     "url": "https://klconcert.com/zh-cn/concert/izna-who-dat-girl-concert-tour",
-     "time": "3天前",
-     "web": true,
-     "countries": [
-      "MY"
-     ]
     }
    ],
-   "platforms": [],
+   "platforms": [
+    "NOL World (Interpark)"
+   ],
    "sale_times": [],
    "added": false,
    "added_news": null,
-   "web_count": 8,
+   "web_count": 9,
    "countries": [
     "MY",
     "KR",
@@ -2592,12 +2594,12 @@
    ]
   },
   "Tiffany": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 6,
+   "count": 7,
    "top": [
     {
      "title": "Tiffany returns for her first solo Singapore concert in February 2027, 40 years after ‘I Think We’re Alone Now’ - Bandwagon",
@@ -2636,19 +2638,19 @@
    "sale_times": [],
    "added": false,
    "added_news": null,
-   "web_count": 6,
+   "web_count": 7,
    "countries": [
     "SG",
     "TH"
    ]
   },
   "EDGE": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 15,
+   "count": 13,
    "top": [
     {
      "title": "Thai baht hits 20-month low on foreign outflows, tourism drag - The Edge Malaysia",
@@ -2666,15 +2668,6 @@
      "time": "2026-12-04"
     },
     {
-     "title": "Opinion: Concert season brings serious waste challenges ...",
-     "url": "https://theedgemalaysia.com/node/818197",
-     "time": "2026年9月15日",
-     "web": true,
-     "countries": [
-      "MY"
-     ]
-    },
-    {
      "title": "en 王翊恩「LISTEN」世界巡回演唱会",
      "url": "https://www.rwgenting.com/zh_cn/entertainment/shows-and-events.html",
      "time": "",
@@ -2684,12 +2677,21 @@
      ]
     },
     {
-     "title": "Geek Speak: Get up close and virtual",
-     "url": "https://theedgemalaysia.com/node/708647",
-     "time": "2024年4月22日",
+     "title": "SC rules EPF, Batu Kawan not presumed to act in concert ...",
+     "url": "https://theedgemalaysia.com/node/828546",
+     "time": "2026年12月4日",
      "web": true,
      "countries": [
       "MY"
+     ]
+    },
+    {
+     "title": "Diamond Edge World Tour",
+     "url": "https://en.wikipedia.org/wiki/Diamond_Edge_World_Tour",
+     "time": "",
+     "web": true,
+     "countries": [
+      "KR"
      ]
     }
    ],
@@ -2697,7 +2699,7 @@
    "sale_times": [],
    "added": false,
    "added_news": null,
-   "web_count": 5,
+   "web_count": 4,
    "countries": [
     "MY",
     "KR",
@@ -2705,13 +2707,23 @@
    ]
   },
   "Jennifer Lopez": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 1,
+   "count": 2,
    "top": [
+    {
+     "title": "J Lo sizzles and dazzles in KL 'Dance Again' concert",
+     "url": "https://theedgemalaysia.com/article/j-lo-sizzles-and-dazzles-kl-%E2%80%98dance-again%E2%80%99-concert",
+     "time": "2012年12月3日",
+     "web": true,
+     "countries": [
+      "MY",
+      "SG"
+     ]
+    },
     {
      "title": "Jennifer Lopez live in Malaysia | Music in Kuala Lumpur",
      "url": "https://www.timeout.com/kuala-lumpur/music/jennifer-lopez-live-in-malaysia",
@@ -2729,15 +2741,6 @@
      "countries": [
       "SG"
      ]
-    },
-    {
-     "title": "Jennifer Lopez Live In Singapore",
-     "url": "https://www.facebook.com/events/gardens-by-the-bay/jennifer-lopez-live-in-singapore/126216857528333/",
-     "time": "",
-     "web": true,
-     "countries": [
-      "SG"
-     ]
     }
    ],
    "platforms": [
@@ -2746,14 +2749,14 @@
    "sale_times": [],
    "added": false,
    "added_news": null,
-   "web_count": 4,
+   "web_count": 5,
    "countries": [
     "SG",
     "MY"
    ]
   },
   "李荣浩": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -2813,7 +2816,7 @@
    ]
   },
   "H.E.A.T": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -2862,14 +2865,15 @@
    "sale_times": [],
    "added": false,
    "added_news": null,
-   "web_count": 5,
+   "web_count": 6,
    "countries": [
     "SG",
-    "MY"
+    "MY",
+    "TH"
    ]
   },
   "TOMORROW X TOGETHER": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -2898,7 +2902,7 @@
    "added_news": null
   },
   "Westlife": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": {
@@ -2911,7 +2915,7 @@
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVFBZSDluRG03bFRwQTdQVFlSQzN0VmtfMXV5VGZPcW9oU0hnMHpsMnRpQjI3ejhwalMxbFpPQkM4ejZpallmdG1qaGxOVndFWFp3NXk0WUF1MzR6bVp5RG14blpzeEhjSVlyNmt0RjZzY2NxN2hBQVQ4bGN5VEh2LTZoOUwzamkxVXM5QkxDajVQdTNUQW5maWdxT1ZIRmJCb0FpV2V3dF9OUEdQYTBOZFgyR1N4TjNpTXkxeUE1RF9PSkg2SWRnQ1ZkQUk5eUVCS3dPYkpMaTNuNlVjR2VmLWtjUllJZw?oc=5",
     "time": "2019-04-14"
    },
-   "count": 16,
+   "count": 17,
    "top": [
     {
      "title": "Westlife heads to KL for January 2027 concert - The Sun Malaysia",
@@ -2935,7 +2939,7 @@
    "added_news": null
   },
   "EXO": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -2968,7 +2972,7 @@
    "added_news": null
   },
   "Blue": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -2986,7 +2990,7 @@
      "time": "2026-10-05"
     },
     {
-     "title": "British Boyband Blue To Return To Malaysia For 25th Anniversary Concert - hype.my",
+     "title": "British Boyband Blue To Return To Malaysia For 25th Anniversary Concert - Hype.MY",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNFNvQTVPTHJMSkpPVm9BMHBQYVA4amtWckkxUy1pbzduckFhMzBVTU1MU3pIN0FtU2FUQXRlVGpKMGdPREpveGJFQXhQWWJTajc5TmFBSHo2ck5TQlRXTFh0VW5ReWpLM3JHTE1LYXdocGl3ZktNNHFCUlZqZUZMMFpQVm5yMFdHbzk5cmJqMHBnZw?oc=5",
      "time": "2025-10-30"
     }
@@ -2997,12 +3001,12 @@
    "added_news": null
   },
   "Jay Chou": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
    "opened_news": null,
-   "count": 22,
+   "count": 25,
    "top": [
     {
      "title": "Jay Chou concert at Bukit Jalil on 23 January has tickets from RM388 - Citizens Journal Malaysia",
@@ -3026,7 +3030,7 @@
    "added_news": null
   },
   "Steve Gadd": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -3039,7 +3043,7 @@
    "added_news": null
   },
   "One Love": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -3052,7 +3056,7 @@
    "added_news": null
   },
   "Young K": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -3081,7 +3085,7 @@
    "added_news": null
   },
   "颜人中": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -3110,7 +3114,7 @@
    "added_news": null
   },
   "en王翊恩": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -3123,7 +3127,7 @@
    "added_news": null
   },
   "那些年的歌4 演唱會 Songs": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -3136,7 +3140,7 @@
    "added_news": null
   },
   "SENGAT SELATAN\" SPIDER": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -3149,7 +3153,7 @@
    "added_news": null
   },
   "接驳巴士": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -3162,7 +3166,7 @@
    "added_news": null
   },
   "JessC \"My Style\"     in Kuching 钟洁希": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -3175,7 +3179,7 @@
    "added_news": null
   },
   "演唱会 Songs That Keep Us Together": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -3188,7 +3192,7 @@
    "added_news": null
   },
   "TREVOR 郭家瑋": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -3201,7 +3205,7 @@
    "added_news": null
   },
   "世上只有妈妈好 演唱会 A": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "SG",
    "deep": false,
    "soldout_news": null,
@@ -3214,7 +3218,7 @@
    "added_news": null
   },
   "巫启贤 “ALL   BEST” 40周年金曲世界巡回演唱会 Eric Moo": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "country": "MY",
    "deep": false,
    "soldout_news": null,
@@ -9402,6 +9406,60 @@
  ],
  "leads": [
   {
+   "id": "news-8a6e6ee4d5673489",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "马来西亚东方日报",
+   "title": "【好康】下载东方APP 赢取《梁·定·好时光》云顶世界演唱会门票！ - 马来西亚东方日报",
+   "text": null,
+   "time": "2027-01-02 10:30",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8ycHE3T01xbGhRVmFRc3hDZUlDYlZjTTJ5V0FSY2FzZUxxQUxsNFpUN0d2UGtNV3MwUFdMcmtNdVFKT0hsQU0tWjlhUmNHRFRfcU1YRTZzQ1c0QzZyaGp1SUNaeVBMV25TcGlHS0kwOThJQ0xHV2FpUw?oc=5",
+   "hints": [],
+   "first_seen": "2027-01-02 14:43",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "不是演唱会（好康）",
+   "listed": false
+  },
+  {
+   "id": "news-3811a0fcfc7db231",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "东方日报 娱乐",
+   "title": "【好康】下载东方APP　赢取《梁·定·好时光》云顶世界演唱会门票！",
+   "text": "（吉隆坡2日讯）香港实力派歌手梁汉文与两届TVB“视后”胡定欣将首度携手登上云顶世界云星剧场舞台，于2027年1月23日举行《梁·定·好时光》云顶世界演唱会，两人除了将献唱多首经典金曲，也会带来合唱环节，与歌迷共度温馨音乐之夜。TVB视后胡定欣早于在演艺事业上成绩斐然，凭借《鬼同你OT》及《城寨英雄》连续两年荣膺《万千星辉颁奖典礼》最佳女主角，成为两届视后，但音乐始终是她演艺生涯中不可或缺的一部分。多年来，她曾为多部电视剧献声，包括《我有我美丽》、《无悔无愧》及《明月与海》，也最近推出个人专辑《...",
+   "time": "2027-01-02 10:30",
+   "url": "https://www.orientaldaily.com.my/news/entertainment/2027/01/02/874392",
+   "hints": [],
+   "sale_times": [],
+   "first_seen": "2027-01-02 14:43",
+   "matches": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "不是演唱会（好康）",
+   "listed": false
+  },
+  {
+   "id": "news-c9e3aaca9a526bb8",
+   "kind": "新闻",
+   "country": "SG",
+   "from": "CBC뉴스",
+   "title": "QWER, 홍콩서 2027년 새해 첫 투어 포문…싱가포르로 열기 잇는다 - CBC뉴스",
+   "text": null,
+   "time": "2027-01-02 09:39",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oendZb2JOV29WcnBDSHp5TzlvOU5QMlJYbEZtd0dMakdtX0lWSlpqT0haWFBvT1RYb1hfVFdfTjhZWHN6Nnh4RE5DS28yQzJ0T3Nzc0xiRnlhTTVreTZ4QmtzaTJuSmdC?oc=5",
+   "hints": [],
+   "first_seen": "2027-01-02 14:43",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
    "id": "news-5f0c88724ebf65ed",
    "kind": "新闻",
    "country": "MY",
@@ -9452,12 +9510,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
+   "listed": false,
    "artist": "Road",
    "artist_fans": 5393,
    "artist_region": "其他",
-   "artist_photo": "avatars/a-4adfa5797f24.jpg",
-   "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
-   "listed": false
+   "artist_photo": "avatars/a-4adfa5797f24.jpg"
   },
   {
    "id": "news-f06538c611dfdb47",
@@ -9498,9 +9556,49 @@
    "platforms": [],
    "artist": "Earth",
    "artist_fans": 10341,
-   "artist_region": "华语",
+   "artist_region": "欧美",
    "artist_photo": "avatars/a-44d476274f1e.jpg",
    "hidden": null,
+   "listed": false
+  },
+  {
+   "id": "news-cf70294be03e069e",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "The Sun Malaysia",
+   "title": "Police to summon Dongker concert organiser over crowd control failure - The Sun Malaysia",
+   "text": null,
+   "time": "2027-01-01 11:04",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2lNUkg5SnBVMVg0WG9WRUlFMklGeW1zSmV6ZjVRdVlybmpVZnlZWWJXaVVaRWhndGVJdFBseEtxdXlrQTdkVks4T3BpZ1BWVVNKQ2F1aDA1cERhQzJ4X0RfMTVXTlJ3bDV3RkV0c2RaTVNlRWJaTlE1NUMzaGJXMEVYQ01LQWUwX3VaSmdaRmtna2laQmlFcU1pc1lCU25ZZ1N5QmlQOVQ3eWc?oc=5",
+   "hints": [],
+   "first_seen": "2026-12-31 14:46",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "artist": "Failure",
+   "artist_fans": 7617,
+   "artist_region": "欧美",
+   "artist_photo": "avatars/a-d68049bb8545.jpg",
+   "hidden": null,
+   "listed": false
+  },
+  {
+   "id": "news-be9bbbae36c9617e",
+   "kind": "新闻",
+   "country": "SG",
+   "from": "Howl.link",
+   "title": "Doh Kyung Soo’s DAY OFF tour: mobile tickets in Singapore and international booking for Tokyo - Howl.link",
+   "text": null,
+   "time": "2027-01-01 08:00",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Rdk14U3VYOVBrWFBhMDUtd09TWDFOU2tEOTYyRjAzMmNUTFNCUDE0LWJxNmc4a1YtRnRv?oc=5",
+   "hints": [],
+   "first_seen": "2027-01-02 14:43",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
    "listed": false
   },
   {
@@ -9563,28 +9661,6 @@
    "artist_region": "其他",
    "artist_photo": "avatars/a-f42343e88594.jpg",
    "hidden": "歌手类别：其他（只看K-pop、华语、欧美）",
-   "listed": false
-  },
-  {
-   "id": "news-cf70294be03e069e",
-   "kind": "新闻",
-   "country": "MY",
-   "from": "The Sun Malaysia",
-   "title": "Police to summon Dongker concert organiser over crowd control failure - The Sun Malaysia",
-   "text": null,
-   "time": "2027-01-01 03:04",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2lNUkg5SnBVMVg0WG9WRUlFMklGeW1zSmV6ZjVRdVlybmpVZnlZWWJXaVVaRWhndGVJdFBseEtxdXlrQTdkVks4T3BpZ1BWVVNKQ2F1aDA1cERhQzJ4X0RfMTVXTlJ3bDV3RkV0c2RaTVNlRWJaTlE1NUMzaGJXMEVYQ01LQWUwX3VaSmdaRmtna2laQmlFcU1pc1lCU25ZZ1N5QmlQOVQ3eWc?oc=5",
-   "hints": [],
-   "first_seen": "2026-12-31 14:46",
-   "matches": [],
-   "sale_times": [],
-   "status": "rumor",
-   "platforms": [],
-   "artist": "Failure",
-   "artist_fans": 7617,
-   "artist_region": "欧美",
-   "artist_photo": "avatars/a-d68049bb8545.jpg",
-   "hidden": null,
    "listed": false
   },
   {
@@ -9854,6 +9930,24 @@
    "listed": false
   },
   {
+   "id": "news-f2b968de04f22989",
+   "kind": "新闻",
+   "country": "MY",
+   "from": "Newswav",
+   "title": "How 2026 become one of Malaysia’s biggest year in concerts and music festivals - Newswav",
+   "text": null,
+   "time": "2026-12-31 13:00",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOenhkUUs4SVJuRTc1cW56TmtOYTdBLUZtdUc5dW5nYlY4VWxhTmNMVE9iN0FpcXFPTUJOOHVpYWhFSlVoX0lDaW9BZXFNcUlTU2loUnd2bHdkVWRDaEZ0Tm1iYlJlbEVJT2NUbVNRUUg2Y0pLTk1GTTY2em43TUJFd3NhVFJMbmhSSTIwUjl0SVBmODRfNGdQWmk2UGFWc1cyX3ZfamJUVUJubVNpS3l0SUNjWGVDbW8?oc=5",
+   "hints": [],
+   "first_seen": "2027-01-02 14:43",
+   "matches": [],
+   "sale_times": [],
+   "status": "rumor",
+   "platforms": [],
+   "hidden": "认不出是哪位明星（待人工或 AI 分析）",
+   "listed": false
+  },
+  {
    "id": "news-d1783b359a7ee820",
    "kind": "新闻",
    "country": "MY",
@@ -10118,12 +10212,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": null,
+   "listed": false,
    "artist": "B.T.S",
    "artist_fans": 4570,
    "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg",
-   "hidden": null,
-   "listed": false
+   "artist_photo": "avatars/a-f6ff067421fb.jpg"
   },
   {
    "id": "news-7252c501baddf9a5",
@@ -10140,12 +10234,12 @@
    "sale_times": [],
    "status": "rumor",
    "platforms": [],
+   "hidden": null,
+   "listed": false,
    "artist": "B.T.S",
    "artist_fans": 4570,
    "artist_region": "K-pop",
-   "artist_photo": "avatars/a-f6ff067421fb.jpg",
-   "hidden": null,
-   "listed": false
+   "artist_photo": "avatars/a-f6ff067421fb.jpg"
   },
   {
    "id": "news-21a0722a3eb5f483",
